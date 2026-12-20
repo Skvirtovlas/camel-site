@@ -1,10 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="14" fill="#0e3a6b"/>
-<g fill="#c99a2e">
-<path d="M10 40c0-6 3-9 7-9 1-6 3-9 6-9s5 3 6 8c1-5 3-8 6-8s5 4 6 10c2 0 4-1 5-4l3-9c1-3 4-3 5 0l1 3-2 1-2 7c-1 4-3 7-6 9v1H10z"/>
-<rect x="14" y="39" width="4" height="15" rx="2"/>
-<rect x="21" y="39" width="4" height="14" rx="2"/>
-<rect x="34" y="39" width="4" height="14" rx="2"/>
-<rect x="41" y="39" width="4" height="15" rx="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<rect width="200" height="200" rx="44" fill="#0e3a6b"/>
+<!-- neck + head -->
+<path fill="#d9a35c" d="M118 200 C116 180 112 165 100 152 C88 146 74 140 64 128 C52 122 42 112 40 100 C34 94 30 80 34 66 C38 50 52 40 70 38 C92 36 112 40 128 48 C142 52 154 60 160 74 C166 86 168 100 166 118 C164 140 160 170 164 200 Z"/>
+<!-- ear -->
+<path fill="#c98f47" d="M150 66 C158 52 172 50 176 58 C180 68 170 82 160 86 Z"/>
+<!-- mouth opening -->
+<path fill="#5a2a1a" d="M44 96 C56 104 72 108 92 104 C88 116 76 124 64 122 C54 118 46 108 44 96 Z"/>
+<!-- teeth -->
+<g fill="#f6ecd2">
+<path d="M52 100 l6 2 -1 7 -5 -2z"/><path d="M60 103 l7 1 -1 7 -6 -1z"/><path d="M69 104 l7 0 0 7 -6 0z"/><path d="M78 103 l7 -1 1 6 -7 1z"/>
 </g>
+<!-- upper lip highlight -->
+<path d="M40 70 C48 82 62 90 82 92" fill="none" stroke="#b97c3a" stroke-width="3" stroke-linecap="round"/>
+<!-- nostril -->
+<path d="M48 50 C56 46 66 46 72 50" fill="none" stroke="#7a4a24" stroke-width="4" stroke-linecap="round"/>
+<!-- eye -->
+<ellipse cx="128" cy="82" rx="10" ry="8" fill="#2b1a10"/>
+<circle cx="131" cy="79" r="2.5" fill="#fff"/>
+<path d="M116 74 l-4 -6 M122 71 l-2 -7 M129 70 l0 -7 M136 71 l2 -6" stroke="#2b1a10" stroke-width="2.4" stroke-linecap="round"/>
+<!-- cheek line -->
+<path d="M96 112 C104 120 112 124 122 124" fill="none" stroke="#b97c3a" stroke-width="3" stroke-linecap="round"/>
 </svg>
