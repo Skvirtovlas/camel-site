@@ -112,7 +112,6 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <a href="#story"><span class="u">Історія</span><span class="r">История</span><span class="e">Our story</span></a>
 <a href="#research"><span class="u">Дослідження</span><span class="r">Исследования</span><span class="e">Research</span></a>
 <a href="#camels"><span class="u">Про верблюдів</span><span class="r">О верблюдах</span><span class="e">About camels</span></a>
-<a href="#care"><span class="u">Утримання</span><span class="r">Содержание</span><span class="e">Care</span></a>
 <a href="#projects"><span class="u">Проєкти</span><span class="r">Проекты</span><span class="e">Projects</span></a>
 <a href="#about"><span class="u">Про нас</span><span class="r">О нас</span><span class="e">About us</span></a>
 <a href="#news"><span class="u">Новини</span><span class="r">Новости</span><span class="e">News</span></a>
@@ -201,11 +200,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <div class="fact"><b>40+</b><span class="u">Років може прожити верблюд. Дає молоко, вовну й може возити вантаж.</span><span class="r">Лет может прожить верблюд. Даёт молоко, шерсть и может возить груз.</span><span class="e">Years a camel can live. It gives milk and wool and can carry loads.</span></div>
 </div>
 <p class="note" style="margin-top:14px"><span class="u">Цифри приблизні, за загальновідомими даними про двогорбих верблюдів.</span><span class="r">Цифры приблизительные, по общеизвестным данным о двугорбых верблюдах.</span><span class="e">Figures are approximate, based on commonly cited data on Bactrian camels.</span></p>
-</div></section>
-
-<section id="care"><div class="w">
-<div class="crumb"><span class="u">Утримання</span><span class="r">Содержание</span><span class="e">Care</span></div>
-<h2><span class="u">Як ми утримуємо Каліму</span><span class="r">Как мы содержим Калиму</span><span class="e">How we keep Kalima</span></h2>
+<h3 id="care" style="margin-top:48px"><span class="u">Як ми утримуємо Каліму</span><span class="r">Как мы содержим Калиму</span><span class="e">How we keep Kalima</span></h3>
 <p><span class="u">Наш досвід показує: верблюд — одна з найневибагливіших тварин для українського клімату. Головне — не «берегти» його так, як корову.</span><span class="r">Наш опыт показывает: верблюд — одно из самых неприхотливых животных для украинского климата. Главное — не «беречь» его так, как корову.</span><span class="e">Our experience shows that a camel is one of the least demanding animals for Ukraine's climate. The key is not to "protect" it the way you would a cow.</span></p>
 <div class="facts">
 <div class="fact"><b><span class="u">Мороз</span><span class="r">Мороз</span><span class="e">Frost</span></b><span class="u">Морозу верблюд не боїться: взимку в нього відростає густа вовна, і він спокійно почувається на снігу.</span><span class="r">Мороза верблюд не боится: зимой у него отрастает густая шерсть, и он спокойно чувствует себя на снегу.</span><span class="e">Camels are not afraid of frost: they grow a thick winter coat and are comfortable in the snow.</span></div>
@@ -314,7 +309,7 @@ const btns=[...document.querySelectorAll('.lang button')];
 const titles={uk:'Верблюдівництво України',ru:'Верблюдоводство Украины',en:'Camel farming in Ukraine'};
 const pages=[...document.querySelectorAll('main section')].map(s=>s.id);
 function lang(l){document.body.className=l==='uk'?'':l;document.documentElement.lang=l;document.title=titles[l];btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false'));try{localStorage.setItem('lang',l)}catch(e){}}
-function show(){let id=(location.hash||'#home').slice(1);if(id==='contact'||id==='press')id='about';if(!pages.includes(id))id='home';document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});window.scrollTo(0,0)}
+function show(){let id=(location.hash||'#home').slice(1);if(id==='contact'||id==='press')id='about';if(id==='care')id='camels';if(!pages.includes(id))id='home';document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});window.scrollTo(0,0)}
 btns.forEach(b=>b.addEventListener('click',()=>lang(b.dataset.l)));
 window.addEventListener('hashchange',show);
 let s='uk';try{s=localStorage.getItem('lang')||'uk'}catch(e){}
