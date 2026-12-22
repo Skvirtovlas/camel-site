@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Створено build.py. Редагуйте src/site.txt -->
 <html lang="uk">
 <head>
 <meta charset="utf-8">
@@ -6,22 +7,28 @@
 <meta name="claude:search" content="Official-style website about starting camel farming in Ukraine, with tabs for the home page, the story of the first camel Kalima, facts about camels, future projects like caravan routes and a camel post, photos and contacts. Clean white layout with deep blue and gold, real photos of a white Bactrian camel behind a wooden fence. Switches between Ukrainian, Russian, English and Portuguese.">
 <meta name="description" content="Верблюдівництво України — створюємо нову галузь з нуля: верблюдиця Каліма, поле на Поліссі, Караванні шляхи України та Верблюжа пошта.">
 <link rel="canonical" href="https://camel.in.ua/">
+<link rel="alternate" hreflang="uk" href="https://camel.in.ua/">
+<link rel="alternate" hreflang="ru" href="https://camel.in.ua/ru/">
+<link rel="alternate" hreflang="en" href="https://camel.in.ua/en/">
+<link rel="alternate" hreflang="pt" href="https://camel.in.ua/pt/">
+<link rel="alternate" hreflang="x-default" href="https://camel.in.ua/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Верблюдівництво України", "alternateName": ["Верблюдоводство Украины", "Camel Farming Ukraine", "Criação de Camelos da Ucrânia", "camel.in.ua"], "url": "https://camel.in.ua/", "inLanguage": "uk"}</script>
+<script>(function(){var P={ru:'/ru/',en:'/en/',pt:'/pt/'},s='';try{s=localStorage.getItem('lang-choice')||''}catch(e){}
+if(s!=='uk'&&!P[s]){if(/bot|crawl|spider/i.test(navigator.userAgent))s='uk';else s=(navigator.languages||[navigator.language||'']).map(function(x){return x.slice(0,2).toLowerCase()}).filter(function(x){return x==='uk'||P[x]})[0]||'en'}
+if(P[s])location.replace(P[s]+location.search+location.hash)})()</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Верблюдівництво України">
 <meta property="og:url" content="https://camel.in.ua/">
 <meta property="og:title" content="Верблюдівництво України">
-<meta property="og:description" content="Створюємо нову галузь з нуля — з верблюдиці Каліми та поля на Поліссі. Караванні шляхи України та Верблюжа пошта.">
+<meta property="og:description" content="Верблюдівництво України — створюємо нову галузь з нуля: верблюдиця Каліма, поле на Поліссі, Караванні шляхи України та Верблюжа пошта.">
 <meta property="og:image" content="https://camel.in.ua/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Верблюдиця Каліма і вівчарка Макс біля огорожі; напис «Верблюдівництво України»">
 <meta property="og:locale" content="uk_UA">
-<meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:locale:alternate" content="en_US">
-<meta property="og:locale:alternate" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -50,11 +57,11 @@ body:not(.pt) .pt,body.pt .u,body.pt .r,body.pt .e,body:not(.ru):not(.en) .r,bod
 #lb-lang[aria-expanded=true]{background:rgba(255,255,255,.14)}
 #m-lang{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(10,25,50,.22);padding:6px}
 #m-lang[hidden]{display:none}
-#m-lang button{display:flex;justify-content:space-between;width:100%;min-height:46px;align-items:center;padding:0 12px;border:0;border-radius:6px;color:var(--ink);font-weight:500;font-size:16px;text-align:left}
-#m-lang button:hover{background:var(--soft)}
-#m-lang button[aria-pressed=true]{color:var(--blue);font-weight:600}
-#m-lang button[aria-pressed=true]::after{content:"✓";color:var(--gold)}
-.lang button:focus-visible,.tabs a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#m-lang a{text-decoration:none;display:flex;justify-content:space-between;width:100%;min-height:46px;align-items:center;padding:0 12px;border:0;border-radius:6px;color:var(--ink);font-weight:500;font-size:16px;text-align:left}
+#m-lang a:hover{background:var(--soft)}
+#m-lang a[aria-current]{color:var(--blue);font-weight:600}
+#m-lang a[aria-current]::after{content:"✓";color:var(--gold)}
+.lang button:focus-visible,.lang a:focus-visible,.tabs a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 
 .tabs{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
 .tabs .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
@@ -133,158 +140,158 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <body>
 <header class="top"><div class="w">
 <a class="brand" href="#home">
-<img class="mark" src="logo.png" style="border-radius:50%" width="40" height="40" alt="">
-<span><b><span class="u">Верблюдівництво України</span><span class="r">Верблюдоводство Украины</span><span class="e">Camel Farming Ukraine</span><span class="pt">Criação de Camelos da Ucrânia</span></b><small>camel.in.ua</small></span>
+<img class="mark" src="/logo.png" style="border-radius:50%" width="40" height="40" alt="">
+<span><b><span class="u">Верблюдівництво України</span></b><small>camel.in.ua</small></span>
 </a>
 <div class="lang"><button id="lb-lang" type="button" aria-expanded="false" aria-controls="m-lang" aria-label="Мова / Language"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.5 4 5.6 4 9.2s-1.4 6.7-4 9.2c-2.6-2.5-4-5.6-4-9.2s1.4-6.7 4-9.2z"/></svg><span id="c-lang">UA</span></button>
-<div id="m-lang" role="group" aria-label="Мова / Language" hidden><button type="button" id="l-uk" data-l="uk" lang="uk" aria-pressed="true">Українська</button><button type="button" id="l-ru" data-l="ru" lang="ru" aria-pressed="false">Русский</button><button type="button" id="l-en" data-l="en" lang="en" aria-pressed="false">English</button><button type="button" id="l-pt" data-l="pt" lang="pt" aria-pressed="false">Português</button></div></div>
+<div id="m-lang" role="group" aria-label="Мова / Language" hidden><a href="/" hreflang="uk" lang="uk" id="l-uk" aria-current="true" data-l="uk">Українська</a><a href="/ru/" hreflang="ru" lang="ru" id="l-ru" data-l="ru">Русский</a><a href="/en/" hreflang="en" lang="en" id="l-en" data-l="en">English</a><a href="/pt/" hreflang="pt" lang="pt" id="l-pt" data-l="pt">Português</a></div></div>
 </div></header>
 
 <nav class="tabs" aria-label="Розділи"><div class="w">
-<a href="#home"><span class="u">Головна</span><span class="r">Главная</span><span class="e">Home</span><span class="pt">Início</span></a>
-<a href="#research"><span class="u">Дослідження</span><span class="r">Исследования</span><span class="e">Research</span><span class="pt">Investigação</span></a>
-<a href="#camels"><span class="u">Про верблюдів</span><span class="r">О верблюдах</span><span class="e">About camels</span><span class="pt">Sobre os camelos</span></a>
-<a href="#about"><span class="u">Про нас</span><span class="r">О нас</span><span class="e">About us</span><span class="pt">Sobre nós</span></a>
+<a href="#home"><span class="u">Головна</span></a>
+<a href="#research"><span class="u">Дослідження</span></a>
+<a href="#camels"><span class="u">Про верблюдів</span></a>
+<a href="#about"><span class="u">Про нас</span></a>
 </div></nav>
 
 <main>
 <section id="home"><div class="w">
 <div class="hero">
 <div>
-<h1><span class="u">Верблюдівництво в Україні починається тут</span><span class="r">Верблюдоводство в Украине начинается здесь</span><span class="e">Camel farming in Ukraine starts here</span><span class="pt">A criação de camelos da Ucrânia começa aqui</span></h1>
-<p><span class="u">В Україні ще немає галузі верблюдівництва. Ми створюємо її з нуля — з однієї верблюдиці на ім'я Каліма та поля на Поліссі.</span><span class="r">В Украине ещё нет отрасли верблюдоводства. Мы создаём её с нуля — с одной верблюдицы по имени Калима и поля на Полесье.</span><span class="e">Ukraine has no camel farming industry yet. We are building it from scratch, starting with one camel named Kalima and a field in Polissia.</span><span class="pt">Na Ucrânia ainda não existe um setor de criação de camelos. Estamos a criá-lo do zero, a partir de uma camela chamada Kalima e de um campo na Polésia.</span></p>
-<a class="btn" href="#story"><span class="u">Як усе почалося</span><span class="r">Как всё началось</span><span class="e">How it began</span><span class="pt">Como tudo começou</span></a><a class="btn alt" href="#projects"><span class="u">Наші проєкти</span><span class="r">Наши проекты</span><span class="e">Our projects</span><span class="pt">Os nossos projetos</span></a>
+<h1><span class="u">Верблюдівництво України починається тут</span></h1>
+<p><span class="u">В Україні ще немає галузі верблюдівництва. Ми створюємо її з нуля — з однієї верблюдиці на ім'я Каліма та поля на Поліссі.</span></p>
+<a class="btn" href="#story"><span class="u">Як усе почалося</span></a><a class="btn alt" href="#projects"><span class="u">Наші проєкти</span></a>
 <div class="figs">
-<div><b>1</b><span><span class="u">верблюдиця Каліма</span><span class="r">верблюдица Калима</span><span class="e">camel, Kalima</span><span class="pt">camela, Kalima</span></span></div>
-<div><b><span class="u">Полісся</span><span class="r">Полесье</span><span class="e">Polissia</span><span class="pt">Polésia</span></b><span><span class="u">наше поле</span><span class="r">наше поле</span><span class="e">our field</span><span class="pt">o nosso campo</span></span></div>
-<div><b>4</b><span><span class="u">напрями розвитку</span><span class="r">направления развития</span><span class="e">directions of work</span><span class="pt">áreas de trabalho</span></span></div>
+<div><b>1</b><span><span class="u">верблюдиця Каліма</span></span></div>
+<div><b><span class="u">Полісся</span></b><span><span class="u">наше поле</span></span></div>
+<div><b>4</b><span><span class="u">напрями розвитку</span></span></div>
 </div>
 </div>
-<img src="lucky-landing.jpg" width="900" height="1200" alt="Ворон Лакі сідає між горбами верблюдиці Каліми, під нею сидить вівчарка Макс">
+<img src="/lucky-landing.jpg" width="900" height="1200" alt="Ворон Лакі сідає між горбами верблюдиці Каліми, під нею сидить вівчарка Макс">
 </div>
 </div>
 <div class="band" style="margin-top:clamp(32px,5vw,64px);padding-block:clamp(32px,5vw,56px)"><div class="w">
-<h2><span class="u">Чим ми займаємось</span><span class="r">Чем мы занимаемся</span><span class="e">What we do</span><span class="pt">O que fazemos</span></h2>
+<h2><span class="u">Чим ми займаємось</span></h2>
 <div class="dirs">
-<div class="dir"><h3><span class="u">Науково-дослідна робота</span><span class="r">Научно-исследовательская работа</span><span class="e">Research work</span><span class="pt">Trabalho de investigação</span></h3><p><span class="u">Синтез ворона, собаки й верблюда під наглядом людини — чотири компоненти, які в природі дуже рідко перетинаються разом.</span><span class="r">Синтез ворона, собаки и верблюда под наблюдением человека — четыре компонента, которые в природе очень редко пересекаются вместе.</span><span class="e">A synthesis of raven, dog and camel under human supervision: four components that very rarely come together in nature.</span><span class="pt">Uma síntese de corvo, cão e camelo sob supervisão humana: quatro componentes que muito raramente se encontram na natureza.</span></p><a href="#research"><span class="u">Дослідження →</span><span class="r">Исследования →</span><span class="e">Research →</span><span class="pt">Investigação →</span></a></div>
-<div class="dir"><h3><span class="u">Галузь верблюдівництва</span><span class="r">Отрасль верблюдоводства</span><span class="e">A camel farming industry</span><span class="pt">Um setor de criação de camelos</span></h3><p><span class="u">Вчимося утримувати й доглядати верблюдів в українському кліматі та ділимося досвідом.</span><span class="r">Учимся содержать верблюдов и ухаживать за ними в украинском климате и делимся опытом.</span><span class="e">Learning to keep and care for camels in Ukraine's climate, and sharing what we learn.</span><span class="pt">Aprendemos a manter camelos e a cuidar deles no clima da Ucrânia e partilhamos a nossa experiência.</span></p><a href="#camels"><span class="u">Про верблюдів →</span><span class="r">О верблюдах →</span><span class="e">About camels →</span><span class="pt">Sobre os camelos →</span></a></div>
-<div class="dir"><h3><span class="u">Караванні шляхи України</span><span class="r">Караванные пути Украины</span><span class="e">Caravan routes of Ukraine</span><span class="pt">Rotas de caravanas da Ucrânia</span></h3><p><span class="u">Подорож на верблюдах до Карпат — караван через усю країну.</span><span class="r">Путешествие на верблюдах в Карпаты — караван через всю страну.</span><span class="e">A camel journey to the Carpathians: a caravan across the country.</span><span class="pt">Uma viagem de camelo até aos Cárpatos: uma caravana através do país.</span></p><a href="#projects"><span class="u">Детальніше →</span><span class="r">Подробнее →</span><span class="e">Learn more →</span><span class="pt">Saber mais →</span></a></div>
-<div class="dir"><h3><span class="u">Верблюжа пошта</span><span class="r">Верблюжья почта</span><span class="e">Camel post</span><span class="pt">Correio de camelo</span></h3><p><span class="u">Українська народна пошта: листи й посилки, які доставляє караван.</span><span class="r">Украинская народная почта: письма и посылки, которые доставляет караван.</span><span class="e">Ukrainian People's Post: letters and parcels carried by caravan.</span><span class="pt">Correio Popular Ucraniano: cartas e encomendas levadas por uma caravana.</span></p><a href="#projects"><span class="u">Детальніше →</span><span class="r">Подробнее →</span><span class="e">Learn more →</span><span class="pt">Saber mais →</span></a></div>
+<div class="dir"><h3><span class="u">Науково-дослідна робота</span></h3><p><span class="u">Синтез ворона, собаки й верблюда під наглядом людини — чотири компоненти, які в природі дуже рідко перетинаються разом.</span></p><a href="#research"><span class="u">Дослідження →</span></a></div>
+<div class="dir"><h3><span class="u">Галузь верблюдівництва</span></h3><p><span class="u">Вчимося утримувати й доглядати верблюдів в українському кліматі та ділимося досвідом.</span></p><a href="#camels"><span class="u">Про верблюдів →</span></a></div>
+<div class="dir"><h3><span class="u">Караванні шляхи України</span></h3><p><span class="u">Подорож на верблюдах до Карпат — караван через усю країну.</span></p><a href="#projects"><span class="u">Детальніше →</span></a></div>
+<div class="dir"><h3><span class="u">Верблюжа пошта</span></h3><p><span class="u">Українська народна пошта: листи й посилки, які доставляє караван.</span></p><a href="#projects"><span class="u">Детальніше →</span></a></div>
 </div>
 </div></div>
 </section>
 
 <section id="research"><div class="w">
-<div class="crumb"><span class="u">Дослідження</span><span class="r">Исследования</span><span class="e">Research</span><span class="pt">Investigação</span></div>
-<h2><span class="u">Синтез: ворон, собака, верблюд і людина</span><span class="r">Синтез: ворон, собака, верблюд и человек</span><span class="e">Synthesis: raven, dog, camel and human</span><span class="pt">Síntese: corvo, cão, camelo e ser humano</span></h2>
-<p><span class="u">Насамперед ми займаємося науково-дослідною роботою. Ворон, собака, верблюд і людина — чотири компоненти, які в природі дуже рідко перетинаються разом. Ми спостерігаємо, як вони синтезуються в одну родину під наглядом людини: хто з ким дружить, хто як грається і як вони взаємодіють між собою.</span><span class="r">Прежде всего мы занимаемся научно-исследовательской работой. Ворон, собака, верблюд и человек — четыре компонента, которые в природе очень редко пересекаются вместе. Мы наблюдаем, как они синтезируются в одну семью под наблюдением человека: кто с кем дружит, кто как играет и как они взаимодействуют между собой.</span><span class="e">First and foremost, we do research. Raven, dog, camel and human are four components that very rarely come together in nature. We observe how they synthesise into one family under human supervision: who befriends whom, how each of them plays, and how they interact with one another.</span><span class="pt">Acima de tudo, fazemos investigação. Corvo, cão, camelo e ser humano são quatro componentes que muito raramente se encontram na natureza. Observamos como se sintetizam numa só família sob supervisão humana: quem faz amizade com quem, como brinca cada um e como interagem entre si.</span></p>
+<div class="crumb"><span class="u">Дослідження</span></div>
+<h2><span class="u">Синтез: ворон, собака, верблюд і людина</span></h2>
+<p><span class="u">Насамперед ми займаємося науково-дослідною роботою. Ворон, собака, верблюд і людина — чотири компоненти, які в природі дуже рідко перетинаються разом. Ми спостерігаємо, як вони синтезуються в одну родину під наглядом людини: хто з ким дружить, хто як грається і як вони взаємодіють між собою.</span></p>
 <div class="two">
 <div>
-<h3><span class="u">Наша родина зараз</span><span class="r">Наша семья сейчас</span><span class="e">Our family now</span><span class="pt">A nossa família hoje</span></h3>
+<h3><span class="u">Наша родина зараз</span></h3>
 <ol class="tl">
-<li><p><span class="u"><b>Каліма</b> — двогорба верблюдиця.</span><span class="r"><b>Калима</b> — двугорбая верблюдица.</span><span class="e"><b>Kalima</b>, a Bactrian camel.</span><span class="pt"><b>Kalima</b>, uma camela-bactriana.</span></p></li>
-<li><p><span class="u"><b>Макс</b> — німецька вівчарка. Охороняє Лакі ще відтоді, як той був пташеням.</span><span class="r"><b>Макс</b> — немецкая овчарка. Охраняет Лаки ещё с тех пор, как тот был птенцом.</span><span class="e"><b>Max</b>, a German Shepherd. He has guarded Lucky since Lucky was a chick.</span><span class="pt"><b>Max</b>, um pastor-alemão. Protege o Lucky desde que este era uma cria.</span></p></li>
-<li><p><span class="u"><b>Лакі</b> — ворон. Вигодуваний людиною, вважає Макса братом і сідає Калімі між горбами.</span><span class="r"><b>Лаки</b> — ворон. Выкормлен человеком, считает Макса братом и садится Калиме между горбами.</span><span class="e"><b>Lucky</b>, a raven. Hand-raised, he sees Max as his brother and lands between Kalima's humps.</span><span class="pt"><b>Lucky</b>, um corvo. Criado à mão, vê o Max como um irmão e pousa entre as bossas da Kalima.</span></p></li>
-<li><p><span class="u">білий кіт <b>Блек</b> і хом'ячки <b>Містер</b> та <b>Дося</b>.</span><span class="r">белый кот <b>Блэк</b> и хомячки <b>Мистер</b> и <b>Дося</b>.</span><span class="e">Black, a white cat, and the hamsters <b>Mister</b> and <b>Dosya</b>.</span><span class="pt">Black, um gato branco, e os hamsters <b>Mister</b> e <b>Dosya</b>.</span></p></li>
+<li><p><span class="u"><b>Каліма</b> — двогорба верблюдиця.</span></p></li>
+<li><p><span class="u"><b>Макс</b> — німецька вівчарка. Охороняє Лакі ще відтоді, як той був пташеням.</span></p></li>
+<li><p><span class="u"><b>Лакі</b> — ворон. Вигодуваний людиною, вважає Макса братом і сідає Калімі між горбами.</span></p></li>
+<li><p><span class="u">білий кіт <b>Блек</b> і хом'ячки <b>Містер</b> та <b>Дося</b>.</span></p></li>
 </ol>
 </div>
 <div>
-<h3><span class="u">Родина зростає</span><span class="r">Семья растёт</span><span class="e">The family is growing</span><span class="pt">A família está a crescer</span></h3>
+<h3><span class="u">Родина зростає</span></h3>
 <ol class="tl">
-<li><p><span class="u"><b>Другий верблюд.</b> Руслан Скороход вирушив до Азії на пошуки верблюда, а також щоб перейняти досвід ведення караванів. Запланований шлях — набратися досвіду з верблюдами, найімовірніше в Монголії, і повернутися вже верхи на верблюді. Потім — заїхати додому, забрати Каліму й вирушити далі караваном. Другий верблюд — для розведення й майбутніх караванних шляхів. Руслан ще в дорозі.</span><span class="r"><b>Второй верблюд.</b> Руслан Скороход отправился в Азию на поиски верблюда, а также чтобы перенять опыт ведения караванов. Запланированный путь — набраться опыта с верблюдами, скорее всего в Монголии, и вернуться уже верхом на верблюде. Потом — заехать домой, забрать Калиму и отправиться дальше караваном. Второй верблюд — для разведения и будущих караванных путей. Руслан ещё в пути.</span><span class="e"><b>A second camel.</b> Ruslan Skorokhod has set off to Asia in search of a camel and to learn how caravans are led. The planned route: gain experience with camels, most likely in Mongolia, and come back riding a camel. Then stop at home, pick up Kalima and set off further as a caravan. The second camel is for breeding and for our future caravan routes. He is still on the road.</span><span class="pt"><b>Um segundo camelo.</b> Ruslan Skorokhod partiu para a Ásia à procura de um camelo e para aprender a conduzir caravanas. O percurso previsto: ganhar experiência com camelos, muito provavelmente na Mongólia, e regressar montado num camelo. Depois, passar por casa, buscar a Kalima e seguir caminho em caravana. O segundo camelo destina-se à reprodução e às nossas futuras rotas de caravanas. O Ruslan ainda está a caminho.</span></p></li>
-<li><p><span class="u"><b>Навесні — друга ворона,</b> самка.</span><span class="r"><b>Весной — вторая ворона,</b> самка.</span><span class="e"><b>In spring, a second raven,</b> a female.</span><span class="pt"><b>Na primavera, um segundo corvo,</b> uma fêmea.</span></p></li>
-<li><p><span class="u"><b>Друга собака.</b></span><span class="r"><b>Вторая собака.</b></span><span class="e"><b>A second dog.</b></span><span class="pt"><b>Um segundo cão.</b></span></p></li>
-<li><p><span class="u"><b>Кішечка</b> — пара для нашого кота Блека. А хом'ячки розмножуються самі.</span><span class="r"><b>Кошечка</b> — пара для нашего кота Блэка. А хомячки размножаются сами.</span><span class="e"><b>A female cat</b> to join Black, our cat. The hamsters are already breeding on their own.</span><span class="pt"><b>Uma gata</b> para fazer companhia ao nosso gato Black. Os hamsters já se reproduzem sozinhos.</span></p></li>
+<li><p><span class="u"><b>Другий верблюд.</b> Руслан Скороход вирушив до Азії на пошуки верблюда, а також щоб перейняти досвід ведення караванів. Запланований шлях — набратися досвіду з верблюдами, найімовірніше в Монголії, і повернутися вже верхи на верблюді. Потім — заїхати додому, забрати Каліму й вирушити далі караваном. Другий верблюд — для розведення й майбутніх караванних шляхів. Руслан ще в дорозі.</span></p></li>
+<li><p><span class="u"><b>Навесні — друга ворона,</b> самка.</span></p></li>
+<li><p><span class="u"><b>Друга собака.</b></span></p></li>
+<li><p><span class="u"><b>Кішечка</b> — пара для нашого кота Блека. А хом'ячки розмножуються самі.</span></p></li>
 </ol>
 </div>
 </div>
-<p class="note"><span class="u">Що більша родина, то цікавіше спостерігати, як складаються стосунки між її мешканцями. Ділитимемося спостереженнями на сайті та в наших відео.</span><span class="r">Чем больше семья, тем интереснее наблюдать, как складываются отношения между её обитателями. Будем делиться наблюдениями на сайте и в наших видео.</span><span class="e">The bigger the family, the more interesting it is to see how relationships form between its members. We will share our observations here and in our videos.</span><span class="pt">Quanto maior é a família, mais interessante é ver como se formam as relações entre os seus membros. Vamos partilhar as nossas observações aqui e nos nossos vídeos.</span></p>
+<p class="note"><span class="u">Що більша родина, то цікавіше спостерігати, як складаються стосунки між її мешканцями. Ділитимемося спостереженнями на сайті та в наших відео.</span></p>
 </div></section>
 
 <section id="camels"><div class="w">
-<div class="crumb"><span class="u">Про верблюдів</span><span class="r">О верблюдах</span><span class="e">About camels</span><span class="pt">Sobre os camelos</span></div>
-<h2><span class="u">Чому верблюд витримає українську зиму</span><span class="r">Почему верблюд выдержит украинскую зиму</span><span class="e">Why a camel can handle a Ukrainian winter</span><span class="pt">Porque é que um camelo aguenta o inverno ucraniano</span></h2>
-<p><span class="u">Каліма — двогорба верблюдиця (бактріан). Цей вид пристосований до суворого континентального клімату.</span><span class="r">Калима — двугорбая верблюдица (бактриан). Этот вид приспособлен к суровому континентальному климату.</span><span class="e">Kalima is a two-humped Bactrian camel, a species adapted to harsh continental climates.</span><span class="pt">A Kalima é uma camela-bactriana, de duas bossas, uma espécie adaptada a climas continentais rigorosos.</span></p>
+<div class="crumb"><span class="u">Про верблюдів</span></div>
+<h2><span class="u">Чому верблюд витримає українську зиму</span></h2>
+<p><span class="u">Каліма — двогорба верблюдиця (бактріан). Цей вид пристосований до суворого континентального клімату.</span></p>
 <div class="facts">
-<div class="fact"><b>−40°C</b><span class="u">Двогорбі верблюди родом зі степів Центральної Азії, де морози сильніші за наші. Взимку в них відростає густа вовна.</span><span class="r">Двугорбые верблюды родом из степей Центральной Азии, где морозы сильнее наших. Зимой у них отрастает густая шерсть.</span><span class="e">Bactrian camels come from the Central Asian steppe, where winters are harsher than ours. They grow a thick winter coat.</span><span class="pt">Os camelos-bactrianos vêm das estepes da Ásia Central, onde os invernos são mais rigorosos do que os nossos. Criam uma pelagem espessa para o inverno.</span></div>
-<div class="fact"><b><span class="u">Жир</span><span class="r">Жир</span><span class="e">Fat</span><span class="pt">Gordura</span></b><span class="u">У горбах не вода, а жир — запас енергії на голодні часи.</span><span class="r">В горбах не вода, а жир — запас энергии на голодные времена.</span><span class="e">The humps hold fat, not water: an energy store for lean times.</span><span class="pt">As bossas guardam gordura, não água: uma reserva de energia para os tempos difíceis.</span></div>
-<div class="fact"><b>~100 <span class="u">л</span><span class="r">л</span><span class="e">L</span><span class="pt">L</span></b><span class="u">Приблизно стільки води верблюд може випити за раз після довгої перерви.</span><span class="r">Примерно столько воды верблюд может выпить за раз после долгого перерыва.</span><span class="e">About how much water a camel can drink in one go after a long gap.</span><span class="pt">É aproximadamente a água que um camelo pode beber de uma só vez após uma longa pausa.</span></div>
-<div class="fact"><b>40+</b><span class="u">Років може прожити верблюд. Дає молоко, вовну й може возити вантаж.</span><span class="r">Лет может прожить верблюд. Даёт молоко, шерсть и может возить груз.</span><span class="e">Years a camel can live. It gives milk and wool and can carry loads.</span><span class="pt">Anos que um camelo pode viver. Dá leite e lã e pode transportar carga.</span></div>
+<div class="fact"><b>−40°C</b><span class="u">Двогорбі верблюди родом зі степів Центральної Азії, де морози сильніші за наші. Взимку в них відростає густа вовна.</span></div>
+<div class="fact"><b><span class="u">Жир</span></b><span class="u">У горбах не вода, а жир — запас енергії на голодні часи.</span></div>
+<div class="fact"><b>~100 <span class="u">л</span></b><span class="u">Приблизно стільки води верблюд може випити за раз після довгої перерви.</span></div>
+<div class="fact"><b>40+</b><span class="u">Років може прожити верблюд. Дає молоко, вовну й може возити вантаж.</span></div>
 </div>
-<p class="note" style="margin-top:14px"><span class="u">Цифри приблизні, за загальновідомими даними про двогорбих верблюдів.</span><span class="r">Цифры приблизительные, по общеизвестным данным о двугорбых верблюдах.</span><span class="e">Figures are approximate, based on commonly cited data on Bactrian camels.</span><span class="pt">Os números são aproximados e baseiam-se em dados correntes sobre os camelos-bactrianos.</span></p>
-<h3 id="care" style="margin-top:48px"><span class="u">Як ми утримуємо Каліму</span><span class="r">Как мы содержим Калиму</span><span class="e">How we keep Kalima</span><span class="pt">Como cuidamos da Kalima</span></h3>
-<p><span class="u">Наш досвід показує: верблюд — одна з найневибагливіших тварин для українського клімату. Головне — не «берегти» його так, як корову.</span><span class="r">Наш опыт показывает: верблюд — одно из самых неприхотливых животных для украинского климата. Главное — не «беречь» его так, как корову.</span><span class="e">Our experience shows that a camel is one of the least demanding animals for Ukraine's climate. The key is not to "protect" it the way you would a cow.</span><span class="pt">A nossa experiência mostra que o camelo é um dos animais menos exigentes para o clima da Ucrânia. O essencial é não o «proteger» como se faz com uma vaca.</span></p>
+<p class="note" style="margin-top:14px"><span class="u">Цифри приблизні, за загальновідомими даними про двогорбих верблюдів.</span></p>
+<h3 id="care" style="margin-top:48px"><span class="u">Як ми утримуємо Каліму</span></h3>
+<p><span class="u">Наш досвід показує: верблюд — одна з найневибагливіших тварин для українського клімату. Головне — не «берегти» його так, як корову.</span></p>
 <div class="facts">
-<div class="fact"><b><span class="u">Мороз</span><span class="r">Мороз</span><span class="e">Frost</span><span class="pt">Frio</span></b><span class="u">Морозу верблюд не боїться: взимку в нього відростає густа вовна, і він спокійно почувається на снігу.</span><span class="r">Мороза верблюд не боится: зимой у него отрастает густая шерсть, и он спокойно чувствует себя на снегу.</span><span class="e">Camels are not afraid of frost: they grow a thick winter coat and are comfortable in the snow.</span><span class="pt">Os camelos não têm medo do frio: criam uma pelagem espessa para o inverno e sentem-se bem na neve.</span></div>
-<div class="fact"><b><span class="u">Спека</span><span class="r">Жара</span><span class="e">Heat</span><span class="pt">Calor</span></b><span class="u">Літню спеку двогорбі верблюди теж переносять легко — влітку вони линяють.</span><span class="r">Летнюю жару двугорбые верблюды тоже переносят легко — летом они линяют.</span><span class="e">Bactrian camels handle summer heat easily too; they shed their coat in summer.</span><span class="pt">Os camelos-bactrianos também suportam bem o calor do verão: nessa altura perdem a pelagem espessa.</span></div>
-<div class="fact"><b><span class="u">Без сараю</span><span class="r">Без сарая</span><span class="e">No barn</span><span class="pt">Sem estábulo</span></b><span class="u">Тримати верблюда в сараї чи іншому закритому приміщенні не можна: у замкнутому просторі в нього падає імунітет.</span><span class="r">Держать верблюда в сарае или другом закрытом помещении нельзя: в замкнутом пространстве у него падает иммунитет.</span><span class="e">Do not keep a camel in a barn or any closed building: in an enclosed space its immunity drops.</span><span class="pt">Não se deve manter um camelo num estábulo nem em qualquer edifício fechado: em espaços fechados, a sua imunidade baixa.</span></div>
-<div class="fact"><b><span class="u">Навіс</span><span class="r">Навес</span><span class="e">Shelter</span><span class="pt">Abrigo</span></b><span class="u">Досить навісу, під яким можна сховатися від дощу й снігу. Решту часу — відкритий вигул.</span><span class="r">Достаточно навеса, под которым можно спрятаться от дождя и снега. Всё остальное время — открытый выгул.</span><span class="e">A simple roof to hide from rain and snow is enough. The rest of the time: an open paddock.</span><span class="pt">Basta um telheiro para se proteger da chuva e da neve. No resto do tempo, um cercado ao ar livre.</span></div>
+<div class="fact"><b><span class="u">Мороз</span></b><span class="u">Морозу верблюд не боїться: взимку в нього відростає густа вовна, і він спокійно почувається на снігу.</span></div>
+<div class="fact"><b><span class="u">Спека</span></b><span class="u">Літню спеку двогорбі верблюди теж переносять легко — влітку вони линяють.</span></div>
+<div class="fact"><b><span class="u">Без сараю</span></b><span class="u">Тримати верблюда в сараї чи іншому закритому приміщенні не можна: у замкнутому просторі в нього падає імунітет.</span></div>
+<div class="fact"><b><span class="u">Навіс</span></b><span class="u">Досить навісу, під яким можна сховатися від дощу й снігу. Решту часу — відкритий вигул.</span></div>
 </div>
-<p class="note" style="margin-top:14px"><span class="u">Це наш власний досвід утримання Каліми.</span><span class="r">Это наш собственный опыт содержания Калимы.</span><span class="e">This is our own experience of keeping Kalima.</span><span class="pt">Esta é a nossa própria experiência a cuidar da Kalima.</span></p>
+<p class="note" style="margin-top:14px"><span class="u">Це наш власний досвід утримання Каліми.</span></p>
 </div></section>
 
 <section id="about"><div class="w">
-<div class="crumb"><span class="u">Про нас</span><span class="r">О нас</span><span class="e">About us</span><span class="pt">Sobre nós</span></div>
-<nav class="subnav" aria-label="Розділи сторінки"><a href="#who"><span class="u">Хто ми</span><span class="r">Кто мы</span><span class="e">Who we are</span><span class="pt">Quem somos</span></a><a href="#story"><span class="u">Історія</span><span class="r">История</span><span class="e">Our story</span><span class="pt">A nossa história</span></a><a href="#projects"><span class="u">Що далі</span><span class="r">Что дальше</span><span class="e">What's next</span><span class="pt">O que se segue</span></a><a href="#news"><span class="u">Новини</span><span class="r">Новости</span><span class="e">News</span><span class="pt">Notícias</span></a><a href="#media"><span class="u">Фото й відео</span><span class="r">Фото и видео</span><span class="e">Photos & video</span><span class="pt">Fotos e vídeos</span></a><a href="#tales"><span class="u">Казки</span><span class="r">Сказки</span><span class="e">Tales</span><span class="pt">Contos</span></a><a href="#contact"><span class="u">Контакти</span><span class="r">Контакты</span><span class="e">Contact</span><span class="pt">Contactos</span></a><a href="#press"><span class="u">Для ЗМІ</span><span class="r">Для СМИ</span><span class="e">Press</span><span class="pt">Imprensa</span></a></nav>
-<h2 id="who"><span class="u">Перші верблюдівники України</span><span class="r">Первые верблюдоводы Украины</span><span class="e">Ukraine's first camel farmers</span><span class="pt">Os primeiros criadores de camelos da Ucrânia</span></h2>
-<figure style="margin:8px 0 28px"><img src="team.jpg" width="1400" height="1050" alt="Максим Краснокутський і Руслан Скороход з верблюдицею Калімою" style="border-radius:8px;width:100%;max-width:900px"><figcaption class="cap"><span class="u">Максим Краснокутський і Руслан Скороход з Калімою</span><span class="r">Максим Краснокутский и Руслан Скороход с Калимой</span><span class="e">Maksym Krasnokutskyi and Ruslan Skorokhod with Kalima</span><span class="pt">Maksym Krasnokutskyi e Ruslan Skorokhod com a Kalima</span></figcaption></figure>
+<div class="crumb"><span class="u">Про нас</span></div>
+<nav class="subnav" aria-label="Розділи сторінки"><a href="#who"><span class="u">Хто ми</span></a><a href="#story"><span class="u">Історія</span></a><a href="#projects"><span class="u">Що далі</span></a><a href="#news"><span class="u">Новини</span></a><a href="#media"><span class="u">Фото й відео</span></a><a href="#tales"><span class="u">Казки</span></a><a href="#contact"><span class="u">Контакти</span></a><a href="#press"><span class="u">Для ЗМІ</span></a></nav>
+<h2 id="who"><span class="u">Перші верблюдівники України</span></h2>
+<figure style="margin:8px 0 28px"><img src="/team.jpg" width="1400" height="1050" alt="Максим Краснокутський і Руслан Скороход з верблюдицею Калімою" style="border-radius:8px;width:100%;max-width:900px"><figcaption class="cap"><span class="u">Максим Краснокутський і Руслан Скороход з Калімою</span></figcaption></figure>
 <div class="two">
 <div>
-<p><span class="u">Ми — Максим Краснокутський і Руслан Скороход. Саме ми придумали назву «Верблюдівництво України» і вирішили створити в країні нову галузь.</span><span class="r">Мы — Максим Краснокутский и Руслан Скороход. Это мы придумали название «Верблюдівництво України» и решили создать в стране новую отрасль.</span><span class="e">We are Maksym Krasnokutskyi and Ruslan Skorokhod. We came up with the name «Верблюдівництво України» (Camel Farming of Ukraine) and set out to create a new industry in the country.</span><span class="pt">Somos Maksym Krasnokutskyi e Ruslan Skorokhod. Fomos nós que criámos o nome «Верблюдівництво України» (Criação de Camelos da Ucrânia) e decidimos lançar um novo setor no país.</span></p>
-<p><span class="u">Насамперед ми займаємося науково-дослідною роботою: синтезом ворона, собаки й верблюда під наглядом людини. Це чотири компоненти — ворон, собака, верблюд і людина, — які в природі дуже рідко перетинаються разом. У нас вони живуть поруч: верблюдиця Каліма, вівчарка Макс і ворон Лакі виросли разом.</span><span class="r">Прежде всего мы занимаемся научно-исследовательской работой: синтезом ворона, собаки и верблюда под наблюдением человека. Это четыре компонента — ворон, собака, верблюд и человек, — которые в природе очень редко пересекаются вместе. У нас они живут рядом: верблюдица Калима, овчарка Макс и ворон Лаки выросли вместе.</span><span class="e">First and foremost, we do research work: a synthesis of raven, dog and camel under human supervision. These are four components (raven, dog, camel and human) that very rarely come together in nature. Here they live side by side: Kalima the camel, Max the shepherd dog and Lucky the raven grew up together.</span><span class="pt">Acima de tudo, fazemos trabalho de investigação: uma síntese de corvo, cão e camelo sob supervisão humana. São quatro componentes (corvo, cão, camelo e ser humano) que muito raramente se encontram na natureza. Aqui vivem lado a lado: a camela Kalima, o pastor-alemão Max e o corvo Lucky cresceram juntos.</span></p>
-<p><span class="u">Верблюди в Україні траплялися й раніше — у зоопарках чи поодиноких господарствах. Але так масштабно до нас ніхто не мислив: ми будуємо не просто ферму, а цілу галузь — від утримання й розведення до караванних шляхів і верблюжої пошти.</span><span class="r">Верблюды в Украине встречались и раньше — в зоопарках или в отдельных хозяйствах. Но так масштабно до нас никто не мыслил: мы строим не просто ферму, а целую отрасль — от содержания и разведения до караванных путей и верблюжьей почты.</span><span class="e">Camels have appeared in Ukraine before, in zoos or on single farms. But no one had thought on this scale: we are building not just a farm but a whole industry, from keeping and breeding to caravan routes and a camel post.</span><span class="pt">Já houve camelos na Ucrânia, em jardins zoológicos ou em explorações isoladas. Mas ninguém tinha pensado a esta escala: não estamos a construir apenas uma quinta, mas todo um setor, da manutenção e reprodução às rotas de caravanas e ao correio de camelo.</span></p>
+<p><span class="u">Ми — Максим Краснокутський і Руслан Скороход. Саме ми придумали назву «Верблюдівництво України» і вирішили створити в країні нову галузь.</span></p>
+<p><span class="u">Насамперед ми займаємося науково-дослідною роботою: синтезом ворона, собаки й верблюда під наглядом людини. Це чотири компоненти — ворон, собака, верблюд і людина, — які в природі дуже рідко перетинаються разом. У нас вони живуть поруч: верблюдиця Каліма, вівчарка Макс і ворон Лакі виросли разом.</span></p>
+<p><span class="u">Верблюди в Україні траплялися й раніше — у зоопарках чи поодиноких господарствах. Але так масштабно до нас ніхто не мислив: ми будуємо не просто ферму, а цілу галузь — від утримання й розведення до караванних шляхів і верблюжої пошти.</span></p>
 </div>
 <div>
-<h3><span class="u">Каліма вчиться</span><span class="r">Калима учится</span><span class="e">Kalima is learning</span><span class="pt">A Kalima está a aprender</span></h3>
+<h3><span class="u">Каліма вчиться</span></h3>
 <ol class="tl">
-<li><p><span class="u">Ходить за нами куди завгодно.</span><span class="r">Ходит за нами куда угодно.</span><span class="e">She follows us anywhere.</span><span class="pt">Segue-nos para todo o lado.</span></p></li>
-<li><p><span class="u">Лягає й встає за командою.</span><span class="r">Ложится и встаёт по команде.</span><span class="e">She lies down and stands up on command.</span><span class="pt">Deita-se e levanta-se à ordem.</span></p></li>
-<li><p><span class="u">Наступного року починаємо потроху обкатувати її під сідло.</span><span class="r">В следующем году начинаем понемногу объезжать её под седло.</span><span class="e">Next year we will start gently training her to be ridden.</span><span class="pt">No próximo ano começaremos, aos poucos, a habituá-la à sela.</span></p></li>
+<li><p><span class="u">Ходить за нами куди завгодно.</span></p></li>
+<li><p><span class="u">Лягає й встає за командою.</span></p></li>
+<li><p><span class="u">Наступного року починаємо потроху обкатувати її під сідло.</span></p></li>
 </ol>
 </div>
 </div>
-<h3 id="story" style="margin-top:48px"><span class="u">Чотири знаки за один день</span><span class="r">Четыре знака за один день</span><span class="e">Four signs in one day</span><span class="pt">Quatro sinais num só dia</span></h3>
-<p><span class="u">Ми не планували займатися верблюдами. Нас переконали знаки.</span><span class="r">Мы не планировали заниматься верблюдами. Нас убедили знаки.</span><span class="e">We never planned to keep camels. The signs convinced us.</span><span class="pt">Não tínhamos planeado criar camelos. Foram os sinais que nos convenceram.</span></p>
+<h3 id="story" style="margin-top:48px"><span class="u">Чотири знаки за один день</span></h3>
+<p><span class="u">Ми не планували займатися верблюдами. Нас переконали знаки.</span></p>
 <div class="two">
 <ol class="tl">
-<li><h3><span class="u">Пісня і сигарета</span><span class="r">Песня и сигарета</span><span class="e">A song and a cigarette</span><span class="pt">Uma canção e um cigarro</span></h3><p><span class="u">Києвом гуляли двоє друзів. У одного грала пісня про солдатський «Кемел». А другий саме курив Camel з верблюдом на пачці.</span><span class="r">По Киеву гуляли два друга. У одного играла песня про солдатский «Кэмел». А другой как раз курил Camel с верблюдом на пачке.</span><span class="e">Two friends were walking through Kyiv. One of them was playing a song about a soldier's Camel cigarettes. The other was smoking a Camel at that very moment, the one with the camel on the pack.</span><span class="pt">Dois amigos passeavam por Kiev. No telemóvel de um tocava uma canção sobre o «Camel» de um soldado. O outro fumava, nesse preciso momento, um Camel, com o camelo no maço.</span></p></li>
-<li><h3><span class="u">Верблюд біля дитсадка</span><span class="r">Верблюд у детского сада</span><span class="e">A camel by the kindergarten</span><span class="pt">Um camelo junto ao jardim de infância</span></h3><p><span class="u">За хвилину вони проходили повз дитячий садок — а там фігура верблюда в повний зріст. Два горби — дві ідеї, що зійшлися в одну. Рішення було прийняте: треба купити верблюда.</span><span class="r">Через минуту они проходили мимо детского садика — а там фигура верблюда в полный рост. Два горба — две идеи, сошедшиеся в одну. Решение было принято: нужно купить верблюда.</span><span class="e">A minute later they passed a kindergarten with a life-size camel statue. Two humps: two ideas coming together as one. The decision was made: buy a camel.</span><span class="pt">Um minuto depois passaram por um jardim de infância com uma figura de camelo em tamanho real. Duas bossas: duas ideias que se juntaram numa só. A decisão estava tomada: comprar um camelo.</span></p></li>
-<li><h3><span class="u">Кава вдома</span><span class="r">Кофе дома</span><span class="e">Coffee at home</span><span class="pt">Café em casa</span></h3><p><span class="u">Вдома глянули на пачку кави, яку п'ємо щодня, — і там намальований верблюд. Сумнівів не залишилось.</span><span class="r">Дома посмотрели на пачку кофе, который пьём каждый день, — и на ней нарисован верблюд. Сомнений не осталось.</span><span class="e">Back home, we looked at the coffee we drink every day. There was a camel on the pack. No doubts left.</span><span class="pt">Em casa, olhámos para o pacote do café que bebemos todos os dias, e lá estava desenhado um camelo. Não restaram dúvidas.</span></p><img src="coffee.jpg" width="675" height="900" alt="Пачка кави Cafés Pozo з верблюдом" style="max-width:220px"></li>
-<li><h3><span class="u">Приїзд Каліми</span><span class="r">Приезд Калимы</span><span class="e">Kalima arrives</span><span class="pt">A chegada da Kalima</span></h3><p><span class="u">Знайшли заводчика, дочекалися, поки нам підготують верблюдицю й привезуть. Привезли її просто в поле на нашій ділянці на Поліссі, серед поля й дерев, і почали будувати навколо неї огорожу.</span><span class="r">Нашли заводчика, дождались, пока нам подготовят верблюдицу и привезут. Привезли её прямо в поле на нашем участке на Полесье, среди поля и деревьев, и начали строить вокруг неё ограду.</span><span class="e">We found a breeder and waited for our camel to be ready and delivered. We brought her straight into the field on our land in Polissia, among fields and trees, and started building a fence around her.</span><span class="pt">Encontrámos um criador e esperámos até que a nossa camela estivesse pronta e fosse entregue. Trouxemo-la diretamente para o campo, no nosso terreno na Polésia, entre campos e árvores, e começámos a construir uma cerca à sua volta.</span></p></li>
-<li><h3><span class="u">Нова галузь</span><span class="r">Новая отрасль</span><span class="e">A new industry</span><span class="pt">Um novo setor</span></h3><p><span class="u">Шукаючи інформацію, ми зрозуміли: верблюдівництва в Україні немає. Значить, будемо першими.</span><span class="r">Ища информацию, мы поняли: верблюдоводства в Украине нет. Значит, будем первыми.</span><span class="e">While searching for information, we realised Ukraine has no camel farming at all. So we will be the first.</span><span class="pt">Ao procurar informação, percebemos que na Ucrânia não existe criação de camelos. Então, seremos os primeiros.</span></p></li>
+<li><h3><span class="u">Пісня і сигарета</span></h3><p><span class="u">Києвом гуляли двоє друзів. У одного грала пісня про солдатський «Кемел». А другий саме курив Camel з верблюдом на пачці.</span></p></li>
+<li><h3><span class="u">Верблюд біля дитсадка</span></h3><p><span class="u">За хвилину вони проходили повз дитячий садок — а там фігура верблюда в повний зріст. Два горби — дві ідеї, що зійшлися в одну. Рішення було прийняте: треба купити верблюда.</span></p></li>
+<li><h3><span class="u">Кава вдома</span></h3><p><span class="u">Вдома глянули на пачку кави, яку п'ємо щодня, — і там намальований верблюд. Сумнівів не залишилось.</span></p><img src="/coffee.jpg" width="675" height="900" alt="Пачка кави Cafés Pozo з верблюдом" style="max-width:220px"></li>
+<li><h3><span class="u">Приїзд Каліми</span></h3><p><span class="u">Знайшли заводчика, дочекалися, поки нам підготують верблюдицю й привезуть. Привезли її просто в поле на нашій ділянці на Поліссі, серед поля й дерев, і почали будувати навколо неї огорожу.</span></p></li>
+<li><h3><span class="u">Нова галузь</span></h3><p><span class="u">Шукаючи інформацію, ми зрозуміли: верблюдівництва в Україні немає. Значить, будемо першими.</span></p></li>
 </ol>
-<figure style="margin:24px 0 0"><img src="kalima2.jpg" width="675" height="900" alt="Каліма в перші дні біля нової огорожі" style="border-radius:8px"><figcaption class="cap"><span class="u">Перші дні Каліми в нас</span><span class="r">Первые дни Калимы у нас</span><span class="e">Kalima's first days with us</span><span class="pt">Os primeiros dias da Kalima connosco</span></figcaption></figure>
+<figure style="margin:24px 0 0"><img src="/kalima2.jpg" width="675" height="900" alt="Каліма в перші дні біля нової огорожі" style="border-radius:8px"><figcaption class="cap"><span class="u">Перші дні Каліми в нас</span></figcaption></figure>
 </div>
-<h3 id="projects" style="margin-top:48px"><span class="u">Що далі</span><span class="r">Что дальше</span><span class="e">What's next</span><span class="pt">O que se segue</span></h3>
-<div class="proj"><h3><span class="u">Галузь верблюдівництва</span><span class="r">Отрасль верблюдоводства</span><span class="e">A camel farming industry</span><span class="pt">Um setor de criação de camelos</span></h3><p><span class="u">Ділитися досвідом утримання, розведення й догляду, щоб верблюди з'являлися в інших господарствах України.</span><span class="r">Делиться опытом содержания, разведения и ухода, чтобы верблюды появлялись в других хозяйствах Украины.</span><span class="e">Sharing what we learn about keeping, breeding and caring for camels so other Ukrainian farms can follow.</span><span class="pt">Partilhar a experiência de manter, reproduzir e cuidar de camelos, para que apareçam também noutras quintas da Ucrânia.</span></p></div>
-<div class="proj"><h3><span class="u">Караванні шляхи України</span><span class="r">Караванные пути Украины</span><span class="e">Caravan routes of Ukraine</span><span class="pt">Rotas de caravanas da Ucrânia</span></h3><p><span class="u">Подорож на верблюдах до Карпат — справжній караван через усю країну.</span><span class="r">Путешествие на верблюдах в Карпаты — настоящий караван через всю страну.</span><span class="e">A journey by camel to the Carpathians: a real caravan across the country.</span><span class="pt">Uma viagem de camelo até aos Cárpatos: uma verdadeira caravana através de todo o país.</span></p></div>
-<div class="proj"><h3><span class="u">Верблюжа пошта</span><span class="r">Верблюжья почта</span><span class="e">Camel post</span><span class="pt">Correio de camelo</span></h3>
-<p class="quote"><span class="u">«Легкою ходою з України на весь світ. Кожен лист дійде.»</span><span class="r">«Лёгкой поступью из Украины на весь мир. Каждое письмо дойдёт.»</span><span class="e">“With a light step from Ukraine to the whole world. Every letter will arrive.”</span><span class="pt">«Com passo leve, da Ucrânia para o mundo inteiro. Cada carta chegará.»</span></p>
-<p><span class="u">Українська народна пошта: листи й посилки, які доставляє караван. Деталі згодом.</span><span class="r">Украинская народная почта: письма и посылки, которые доставляет караван. Подробности позже.</span><span class="e">Ukrainian People's Post: letters and parcels delivered by caravan. Details coming later.</span><span class="pt">Correio Popular Ucraniano: cartas e encomendas entregues por uma caravana. Mais pormenores em breve.</span></p></div>
-<h3 id="news" style="margin-top:48px"><span class="u">Новини</span><span class="r">Новости</span><span class="e">News</span><span class="pt">Notícias</span></h3>
+<h3 id="projects" style="margin-top:48px"><span class="u">Що далі</span></h3>
+<div class="proj"><h3><span class="u">Галузь верблюдівництва</span></h3><p><span class="u">Ділитися досвідом утримання, розведення й догляду, щоб верблюди з'являлися в інших господарствах України.</span></p></div>
+<div class="proj"><h3><span class="u">Караванні шляхи України</span></h3><p><span class="u">Подорож на верблюдах до Карпат — справжній караван через усю країну.</span></p></div>
+<div class="proj"><h3><span class="u">Верблюжа пошта</span></h3>
+<p class="quote"><span class="u">«Легкою ходою з України на весь світ. Кожен лист дійде.»</span></p>
+<p><span class="u">Українська народна пошта: листи й посилки, які доставляє караван. Деталі згодом.</span></p></div>
+<h3 id="news" style="margin-top:48px"><span class="u">Новини</span></h3>
 <ol class="tl">
-<li><h3><span class="u">Грудень 2026 · Руслан вирушив до Азії</span><span class="r">Декабрь 2026 · Руслан отправился в Азию</span><span class="e">December 2026 · Ruslan sets off to Asia</span><span class="pt">Dezembro de 2026 · O Ruslan partiu para a Ásia</span></h3><p><span class="u">Руслан Скороход поїхав до Азії на пошуки верблюда, а також щоб перейняти досвід ведення караванів: навчитися водити караван і привезти другого верблюда. Верблюди розмножуватимуться — так почнеться справжнє верблюдівництво України й наші караванні шляхи. Запланований шлях — найімовірніше через Монголію, а повернутися вже верхи на верблюді, забрати Каліму й вирушити далі караваном. Руслан ще в дорозі — стежте за новинами.</span><span class="r">Руслан Скороход поехал в Азию на поиски верблюда, а также чтобы перенять опыт ведения караванов: научиться водить караван и привезти второго верблюда. Верблюды будут размножаться — так начнётся настоящее верблюдоводство Украины и наши караванные пути. Запланированный путь — скорее всего через Монголию, а вернуться уже верхом на верблюде, забрать Калиму и отправиться дальше караваном. Руслан ещё в пути — следите за новостями.</span><span class="e">Ruslan Skorokhod has gone to Asia in search of a camel and to learn how caravans are led: he will train as a caravan leader and bring back a second camel. The camels will breed, and that is how real camel farming in Ukraine and our caravan routes will begin. The planned route most likely runs through Mongolia; he means to come back riding a camel, pick up Kalima and travel on as a caravan. He is still on the road: stay tuned.</span><span class="pt">Ruslan Skorokhod foi à Ásia à procura de um camelo e para aprender a conduzir caravanas: quer formar-se como guia de caravana e trazer um segundo camelo. Os camelos vão reproduzir-se, e assim começarão a verdadeira criação de camelos da Ucrânia e as nossas rotas de caravanas. O percurso previsto passa muito provavelmente pela Mongólia; tenciona regressar montado num camelo, buscar a Kalima e seguir caminho em caravana. O Ruslan ainda está a caminho: acompanhe as notícias.</span></p><p><a href="#research"><span class="u">Наше дослідження →</span><span class="r">Наше исследование →</span><span class="e">Our research →</span><span class="pt">A nossa investigação →</span></a></p></li>
-<li><h3><span class="u">20 грудня 2026 · Стаття у Вікіпедії</span><span class="r">20 декабря 2026 · Статья в Википедии</span><span class="e">20 December 2026 · Wikipedia article</span><span class="pt">20 de dezembro de 2026 · Artigo na Wikipédia</span></h3><p><span class="u">В українській Вікіпедії з'явилася стаття «Верблюдівництво України» — про історію верблюдів на наших землях і сучасне становлення галузі.</span><span class="r">В украинской Википедии появилась статья «Верблюдівництво України» — об истории верблюдов на наших землях и современном становлении отрасли.</span><span class="e">Ukrainian Wikipedia now has an article «Верблюдівництво України» on the history of camels in Ukraine and the industry taking shape today.</span><span class="pt">A Wikipédia em ucraniano tem agora um artigo, «Верблюдівництво України», sobre a história dos camelos nas nossas terras e o setor que hoje se está a formar.</span></p><p><a href="https://uk.wikipedia.org/wiki/Верблюдівництво_України"><span class="u">Читати статтю →</span><span class="r">Читать статью →</span><span class="e">Read the article →</span><span class="pt">Ler o artigo →</span></a></p></li>
-<li><h3><span class="u">20 грудня 2026 · Новий сайт</span><span class="r">20 декабря 2026 · Новый сайт</span><span class="e">20 December 2026 · New website</span><span class="pt">20 de dezembro de 2026 · Novo site</span></h3><p><span class="u">Запустили оновлений сайт camel.in.ua трьома мовами.</span><span class="r">Запустили обновлённый сайт camel.in.ua на трёх языках.</span><span class="e">We launched the new camel.in.ua website in three languages.</span><span class="pt">Lançámos o novo site camel.in.ua em três línguas.</span></p></li>
+<li><h3><span class="u">Грудень 2026 · Руслан вирушив до Азії</span></h3><p><span class="u">Руслан Скороход поїхав до Азії на пошуки верблюда, а також щоб перейняти досвід ведення караванів: навчитися водити караван і привезти другого верблюда. Верблюди розмножуватимуться — так почнеться справжнє верблюдівництво України й наші караванні шляхи. Запланований шлях — найімовірніше через Монголію, а повернутися вже верхи на верблюді, забрати Каліму й вирушити далі караваном. Руслан ще в дорозі — стежте за новинами.</span></p><p><a href="#research"><span class="u">Наше дослідження →</span></a></p></li>
+<li><h3><span class="u">20 грудня 2026 · Стаття у Вікіпедії</span></h3><p><span class="u">В українській Вікіпедії з'явилася стаття «Верблюдівництво України» — про історію верблюдів на наших землях і сучасне становлення галузі.</span></p><p><a href="https://uk.wikipedia.org/wiki/Верблюдівництво_України"><span class="u">Читати статтю →</span></a></p></li>
+<li><h3><span class="u">20 грудня 2026 · Новий сайт</span></h3><p><span class="u">Запустили оновлений сайт camel.in.ua трьома мовами.</span></p></li>
 </ol>
-<h3 id="media" style="margin-top:56px"><span class="u">Фото й відео</span><span class="r">Фото и видео</span><span class="e">Photos &amp; video</span><span class="pt">Fotos e vídeos</span></h3>
-<h3 style="margin-top:8px"><span class="u">Одна дружна родина</span><span class="r">Одна дружная семья</span><span class="e">One friendly family</span><span class="pt">Uma família unida</span></h3>
-<p><span class="u">Верблюдиця Каліма, вівчарка Макс і ворон Лакі виросли разом і живуть однією дружною родиною: Лакі катається на спині в Каліми, ганяється з Максом, а Каліма спокійно спостерігає за їхніми іграми.</span><span class="r">Верблюдица Калима, овчарка Макс и ворон Лаки выросли вместе и живут одной дружной семьёй: Лаки катается на спине у Калимы, гоняется с Максом, а Калима спокойно наблюдает за их играми.</span><span class="e">Kalima the camel, Max the shepherd dog and Lucky the raven grew up together and live as one friendly family: Lucky rides on Kalima's back, plays chase with Max, and Kalima calmly watches their games.</span><span class="pt">A camela Kalima, o pastor-alemão Max e o corvo Lucky cresceram juntos e vivem como uma família unida: o Lucky passeia no dorso da Kalima e brinca à apanhada com o Max, e a Kalima observa calmamente as brincadeiras deles.</span></p>
+<h3 id="media" style="margin-top:56px"><span class="u">Фото й відео</span></h3>
+<h3 style="margin-top:8px"><span class="u">Одна дружна родина</span></h3>
+<p><span class="u">Верблюдиця Каліма, вівчарка Макс і ворон Лакі виросли разом і живуть однією дружною родиною: Лакі катається на спині в Каліми, ганяється з Максом, а Каліма спокійно спостерігає за їхніми іграми.</span></p>
 <div class="gal">
-<figure><img src="kalima1.jpg" width="825" height="1100" alt="Каліма дивиться в камеру" loading="lazy"><figcaption><span class="u">Перші дні в нас</span><span class="r">Первые дни у нас</span><span class="e">First days with us</span><span class="pt">Primeiros dias connosco</span></figcaption></figure>
-<figure><img src="kalima2.jpg" width="675" height="900" alt="Каліма біля огорожі" loading="lazy"><figcaption><span class="u">Біля нової огорожі</span><span class="r">У новой ограды</span><span class="e">By the new fence</span><span class="pt">Junto à nova cerca</span></figcaption></figure>
-<figure><img src="lucky-landing.jpg" width="900" height="1200" alt="Ворон Лакі сідає між горбами Каліми, під нею сидить пес Макс" loading="lazy"><figcaption><span class="u">Лакі заходить на посадку між горбами Каліми, а Макс чекає внизу</span><span class="r">Лаки заходит на посадку между горбами Калимы, а Макс ждёт внизу</span><span class="e">Lucky coming in to land between Kalima's humps while Max waits below</span><span class="pt">O Lucky prestes a pousar entre as bossas da Kalima, enquanto o Max espera em baixo</span></figcaption></figure>
-<figure><img src="family-all.jpg" width="900" height="1200" alt="Ворон Лакі на рукавиці, верблюдиця Каліма і вівчарка Макс разом" loading="lazy"><figcaption><span class="u">Уся родина разом: Лакі, Каліма і Макс</span><span class="r">Вся семья вместе: Лаки, Калима и Макс</span><span class="e">The whole family together: Lucky, Kalima and Max</span><span class="pt">Toda a família junta: Lucky, Kalima e Max</span></figcaption></figure>
-<figure><img src="lucky-kalima.jpg" width="1400" height="1156" alt="Ворон Лакі розправив крила між горбами Каліми" loading="lazy" style="aspect-ratio:auto"><figcaption><span class="u">Ворон Лакі на огорожі між горбами Каліми</span><span class="r">Ворон Лаки на ограде между горбами Калимы</span><span class="e">Lucky the raven on the fence between Kalima's humps</span><span class="pt">O corvo Lucky na cerca, entre as bossas da Kalima</span></figcaption></figure>
-<figure><img src="family-young.jpg" width="1400" height="1095" alt="Каліма, вівчарка Макс і ворон Лакі біля огорожі" loading="lazy" style="aspect-ratio:auto"><figcaption><span class="u">Каліма, пес Макс і ворон Лакі — тут усі ще зовсім малі</span><span class="r">Калима, пёс Макс и ворон Лаки — здесь все ещё совсем маленькие</span><span class="e">Kalima, Max the dog and Lucky the raven, all still very young here</span><span class="pt">A Kalima, o cão Max e o corvo Lucky, aqui todos ainda muito pequenos</span></figcaption></figure>
-<figure><img src="max-kalima.jpg" width="1400" height="989" alt="Пес Макс і Каліма відпочивають поруч біля огорожі" loading="lazy" style="aspect-ratio:auto"><figcaption><span class="u">Макс і Каліма відпочивають поруч</span><span class="r">Макс и Калима отдыхают рядом</span><span class="e">Max and Kalima resting side by side</span><span class="pt">O Max e a Kalima a descansar lado a lado</span></figcaption></figure>
-<figure><img src="coffee.jpg" width="675" height="900" alt="Пачка кави з верблюдом" loading="lazy"><figcaption><span class="u">Та сама пачка кави</span><span class="r">Та самая пачка кофе</span><span class="e">The coffee pack itself</span><span class="pt">O tal pacote de café</span></figcaption></figure>
+<figure><img src="/kalima1.jpg" width="825" height="1100" alt="Каліма дивиться в камеру" loading="lazy"><figcaption><span class="u">Перші дні в нас</span></figcaption></figure>
+<figure><img src="/kalima2.jpg" width="675" height="900" alt="Каліма біля огорожі" loading="lazy"><figcaption><span class="u">Біля нової огорожі</span></figcaption></figure>
+<figure><img src="/lucky-landing.jpg" width="900" height="1200" alt="Ворон Лакі сідає між горбами Каліми, під нею сидить пес Макс" loading="lazy"><figcaption><span class="u">Лакі заходить на посадку між горбами Каліми, а Макс чекає внизу</span></figcaption></figure>
+<figure><img src="/family-all.jpg" width="900" height="1200" alt="Ворон Лакі на рукавиці, верблюдиця Каліма і вівчарка Макс разом" loading="lazy"><figcaption><span class="u">Уся родина разом: Лакі, Каліма і Макс</span></figcaption></figure>
+<figure><img src="/lucky-kalima.jpg" width="1400" height="1156" alt="Ворон Лакі розправив крила між горбами Каліми" loading="lazy" style="aspect-ratio:auto"><figcaption><span class="u">Ворон Лакі на огорожі між горбами Каліми</span></figcaption></figure>
+<figure><img src="/family-young.jpg" width="1400" height="1095" alt="Каліма, вівчарка Макс і ворон Лакі біля огорожі" loading="lazy" style="aspect-ratio:auto"><figcaption><span class="u">Каліма, пес Макс і ворон Лакі — тут усі ще зовсім малі</span></figcaption></figure>
+<figure><img src="/max-kalima.jpg" width="1400" height="989" alt="Пес Макс і Каліма відпочивають поруч біля огорожі" loading="lazy" style="aspect-ratio:auto"><figcaption><span class="u">Макс і Каліма відпочивають поруч</span></figcaption></figure>
+<figure><img src="/coffee.jpg" width="675" height="900" alt="Пачка кави з верблюдом" loading="lazy"><figcaption><span class="u">Та сама пачка кави</span></figcaption></figure>
 </div>
-<p style="margin-top:24px"><a class="btn" href="https://www.tiktok.com/@ya.kalima/video/7374882664068697349"><span class="u">Відео: Каліма в полі, травень 2024</span><span class="r">Видео: Калима в поле, май 2024</span><span class="e">Video: Kalima in the field, May 2024</span><span class="pt">Vídeo: a Kalima no campo, maio de 2024</span></a></p>
-<h3 id="tales" style="margin-top:56px"><span class="u">Казки про Каліму та її родину</span><span class="r">Сказки о Калиме и её семье</span><span class="e">Tales of Kalima and her family</span><span class="pt">Contos sobre a Kalima e a sua família</span></h3>
-<p><span class="u">Тут живуть казки про верблюдицю Каліму, вівчарку Макса, ворона Лакі, хранителя Полісся Василіска та всіх, хто поруч із ними. Казки для дітей і дорослих — про дружбу, караванні шляхи і верблюжу пошту.</span><span class="r">Здесь живут сказки о верблюдице Калиме, овчарке Максе, вороне Лаки, хранителе Полесья Василиске и всех, кто рядом с ними. Сказки для детей и взрослых — о дружбе, караванных путях и верблюжьей почте.</span><span class="e">This is the home of tales about Kalima the camel, Max the shepherd dog, Lucky the raven, Vasylisk the guardian of Polissia and everyone around them. Stories for children and grown-ups about friendship, caravan routes and the camel post.</span><span class="pt">Aqui vivem os contos sobre a camela Kalima, o pastor-alemão Max, o corvo Lucky, Vasylisk, o guardião da Polésia, e todos os que os rodeiam. Contos para crianças e adultos, sobre a amizade, as rotas de caravanas e o correio de camelo.</span></p>
+<p style="margin-top:24px"><a class="btn" href="https://www.tiktok.com/@ya.kalima/video/7374882664068697349"><span class="u">Відео: Каліма в полі, травень 2024</span></a></p>
+<h3 id="tales" style="margin-top:56px"><span class="u">Казки про Каліму та її родину</span></h3>
+<p><span class="u">Тут живуть казки про верблюдицю Каліму, вівчарку Макса, ворона Лакі, хранителя Полісся Василіска та всіх, хто поруч із ними. Казки для дітей і дорослих — про дружбу, караванні шляхи і верблюжу пошту.</span></p>
 <details class="tale" id="tale-lehkoyu-khodoyu">
-<summary><h3><span class="u">Легкою ходою</span><span class="r">Лёгкою ходою</span><span class="e">With a Light Step</span><span class="pt">Com Passo Leve</span></h3><p><span class="u">Казка, яку спершу написали, а потім прожили</span><span class="r">Сказка, которую сначала написали, а потом прожили</span><span class="e">A tale that was first written and then lived</span><span class="pt">Um conto que primeiro foi escrito e depois vivido</span></p><b class="more"><span class="u">Читати казку</span><span class="r">Читать сказку</span><span class="e">Read the tale</span><span class="pt">Ler o conto</span></b><b class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Close</span><span class="pt">Fechar</span></b></summary>
+<summary><h3><span class="u">Легкою ходою</span></h3><p><span class="u">Казка, яку спершу написали, а потім прожили</span></p><b class="more"><span class="u">Читати казку</span></b><b class="less"><span class="u">Згорнути</span></b></summary>
 <div class="txt">
 <div class="u" lang="uk">
 <h4>I. Подих</h4>
@@ -368,256 +375,10 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>А над усією цією дорогою, від ліхтаря до океану, стоїть тихий погляд Василіска. Хранителі нікуди не йдуть. Тому каравани доходять.</p>
 <p>Кажуть, ця казка спершу була написана. А потім прожита.</p>
 </div>
-<div class="r" lang="ru">
-<h4>I. Вздох</h4>
-<p>Есть на Полесье такие места, куда туман приходит не утром, а когда сам захочет. Он стелется между старыми деревьями, трогает траву белыми пальцами и слушает. Говорят, он запоминает каждое слово, сказанное там вслух, и потом, через сто лет, возвращает его тому, кому оно было нужно.</p>
-<p>В таком месте жил парень по имени Миролюб, по прозванию Скороход. Жил и живёт. Ноги у него были лёгкие, а сердце беспокойное, как у тех, кто родился вестником. Бабушки говорили: в ночь, когда он родился, над хатой пролетела птица и не отбросила тени.</p>
-<p>Был у него друг Максим, хранитель места. Есть люди, которые владеют землёй, а есть те, кого земля выбирает сама. Максим был из вторых. Он знал, где под травой спит родник, какое дерево болеет, а какое видит сны. Когда он шёл полем, травы перед ним расступались, а за ним снова смыкались, будто прикрывая дорогу от чужих глаз.</p>
-<p>А над ними обоими был третий — Василиск, хранитель всего Полесья. Он был здесь главным ещё до того, как в лесу появились первые тропы. С виду человек как человек, только сосны при нём стояли прямее, а туман ложился к его ногам, как старый пёс. В чужих краях боятся взгляда василиска: говорят, он обращает в камень. На Полесье знают правду: каменеет только зло. А доброму человеку под этим взглядом спокойно, как в детстве у тёплой печи.</p>
-<p>Миролюб берёг дорогу. Максим берёг место. А Василиск берёг их обоих.</p>
-<p>И была у них верблюдица Калима. Двугорбая, белая, спокойная. В её глазах стояла степь, но не та, что на картинках, а настоящая, древняя, с ковылём до неба и ветром, который помнит копыта первых караванов. Кто смотрел Калиме в глаза слишком долго, начинал слышать далёкий звон колокольчиков.</p>
-<p>Когда она впервые ступила на эту землю, Василиск сам вышел к ней из тумана. Они долго смотрели друг на друга, и никто не отвёл глаз. Потом он положил ладонь ей на лоб и сказал лесу: «Своя». И с той ночи ни волк, ни гроза не подходили к её полю.</p>
-<p>Однажды ночью, в самую длинную ночь года, когда звёзды висят так низко, что задевают верхушки сосен, Калима подошла к Миролюбу, положила тяжёлую голову ему на плечо и вздохнула.</p>
-<p>И в этом вздохе было всё. Шорох песка в пустыне, которой она никогда не видела. Песня кочевника у костра. Тоска по той, кто ещё не родился, и по тому, кто уже ждёт.</p>
-<p>Миролюб понял без слов: ей нужна пара. И найти её можно только там, откуда пришли её предки. На Востоке, где солнце каждое утро выходит из-за края земли.</p>
-<p>А ещё он увидел то, чего не видел никто: из груди Калимы тянулась тонкая серебряная нить. Она уходила в темноту на Восток, а другим концом — на Запад, туда, где кончается суша. Нить дрожала, как струна, которую тронули, но ещё не начали играть.</p>
-<p>— Ты видишь? — спросил он Максима.</p>
-<p>Максим долго смотрел в темноту. Потом сказал:</p>
-<p>— Вижу. Это дорога. Она тебя позвала. Иди. Я сберегу место.</p>
-<p>Тут туман у ограды раздвинулся, и вышел Василиск. Шагов его никто не слышал.</p>
-<p>— А я присмотрю за всеми вами, — сказал он. — Кто уходит с Полесья с добром, тот от меня не уходит. Хоть на край земли.</p>
-<p>И вложил Миролюбу в руку узелок с горстью полесской земли. Земля была тёплой.</p>
-<h4>II. Вестник</h4>
-<p>И Миролюб пошёл. Вернее, побежал. Ведь он был скороход, вестник, королевский почтальон тех королевств, которых нет на картах. Бежал он так легко, что не оставлял следов, а роса на траве после него оставалась целой.</p>
-<p>Побежал он по свету разносить весть: скоро придёт Калима. Скоро выходит караван. Лёгкою ходою из Полесья на весь мир.</p>
-<p>И странное дело: там, где он пробегал, людям в ту же ночь снились верблюды. Белые, медленные, идущие сквозь снег и цветущие сады. Люди просыпались, не помня сна, но весь день улыбались без причины и почему-то ставили на окно лишнюю кружку воды.</p>
-<p>Но прежде чем караван тронется, дорогу нужно приготовить. Так велит самый древний закон путей, о котором знают только вестники: сначала зажги огонь там, где путь закончится, тогда дорога сама потянется к нему, как растение к свету.</p>
-<p>И первым делом Миролюб пошёл по серебряной нити на Запад, на самый край земли. В Португалию, к океану, в Назаре.</p>
-<h4>III. Край земли</h4>
-<p>Назаре — место, где океан встаёт на дыбы. Волны там бывают выше колоколен, и рыбаки говорят, что это не волны, а великаны, которые раз в год выходят посмотреть на сушу. Там серебряная нить уходила прямо в воду и терялась в пене.</p>
-<p>Миролюб нашёл на высоком берегу место для стоянки. Убрал камни, укрыл его от ветра и сложил очаг из камней, которые океан сам выбросил к его ногам: гладких, тёплых, будто их долго держали в ладонях.</p>
-<p>Но огонь не загорался. Трижды он высекал искру, и трижды ветер её гасил.</p>
-<p>Тогда к нему подошли дети, игравшие у воды. Они встали вокруг него кругом, молча, как будто знали, что делать. Самая маленькая девочка взяла его за руку и сказала:</p>
-<p>— Tu és Luciano da Paz.</p>
-<p>Ты — Лучано да Пас. Тот, кто несёт свет мира.</p>
-<p>И в ту же секунду в очаге вспыхнул огонь. Сам. Без искры.</p>
-<p>Никто этих детей не учил. Просто океан, говорят, иногда шепчет детям то, чего не слышат взрослые. А имя, данное у большой воды, — это не просто имя. Это обещание.</p>
-<p>Так у Миролюба стало два имени: одно для дороги, другое для её конца.</p>
-<h4>IV. Степь</h4>
-<p>Когда конец пути был готов и огонь в Назаре горел ровно, Миролюб повернулся спиной к океану и пошёл на Восток. Навстречу солнцу. Искать достойную пару для Калимы. И учиться караванному делу.</p>
-<p>Он прошёл великие степи, где трава поёт, когда по ней бежит ветер, и каждая травинка звучит по-своему. Спал в юртах под войлочным небом, пил чай с молоком и солью, и с каждой пиалой будто становился немного старше и немного тише. Слушал, как поют кочевники. Их песни были такими длинными, что начинались на рассвете, а заканчивались на закате, и никто не помнил, кто сложил первый куплет.</p>
-<p>А серебряная нить всё тянулась вперёд и вела его.</p>
-<h4>V. Старик</h4>
-<p>В пустыне Гоби, там, где песок хранит следы тысячелетних караванов, нить вдруг оборвалась. Просто исчезла в мареве. И из этого марева вышел старик.</p>
-<p>Лицо у него было похоже на карту дорог: каждая морщина — пройденный путь, каждый шрам — перевал. Глаза — как два колодца, на дне которых виднеются звёзды даже днём. Никто потом не мог сказать, где была его юрта и откуда он пришёл.</p>
-<p>Миролюб потянулся к узелку на груди. Полесская земля была горячей, и он понял: Василиск видит его даже здесь. Бояться нечего.</p>
-<p>— Научи меня водить караваны, — попросил Миролюб.</p>
-<p>Старик долго молчал. Так долго, что тень от бархана успела переползти через их ноги. Потом бросил в костёр горсть сухой травы, и из дыма на миг поднялись четыре силуэта: верблюд, ворон, пёс и кот.</p>
-<p>— Караван не ведут, — сказал старик. — С ним идут. Научись четырём вещам.</p>
-<p>У верблюда учись терпению. Он идёт молча и несёт ношу. Он не спешит, потому и приходит.</p>
-<p>У ворона учись видеть сверху. Тогда не потеряешь дорогу, даже когда она спрячется под песком или под снегом.</p>
-<p>У пса учись верности. Помни, кто хранит твоё место. Тебе есть куда вернуться.</p>
-<p>А у кота учись свободе. Иди своим путём и всегда возвращайся.</p>
-<p>Дым рассеялся. Четыре силуэта растаяли в воздухе. Только чёрное перо осталось лежать на песке у ног Миролюба. Он поднял его и спрятал за пазуху.</p>
-<h4>VI. Тот, кто выбрал сам</h4>
-<p>Целый год Миролюб жил среди кочевников. Учился читать следы на песке, как буквы в книге. Находить воду там, где её не видно, — по тому, как стоят травы и куда смотрят птицы. Слушать животных. А больше всего — слушать тишину, ведь в ней, говорил старик, звучит голос дороги.</p>
-<p>И однажды на рассвете, когда небо над Гоби стало розовым, как внутренность раковины, поднялся ветер. Песок закружился столбом, и из самой середины песчаной бури к Миролюбу вышел молодой верблюд. Сильный, светлый, с упрямым взглядом. В его шерсти, казалось, застряли искорки утреннего солнца. Он остановился рядом и положил голову Миролюбу на плечо — точно так, как когда-то Калима.</p>
-<p>И Миролюб снова увидел серебряную нить. Она выходила из груди молодого верблюда и тянулась на Запад, туда, где ждала Калима.</p>
-<p>Старик улыбнулся впервые за весь год:</p>
-<p>— Он выбрал тебя. Нет, не тебя. Он выбрал её. А ты только проводник. Веди его к своей Калиме.</p>
-<p>Когда Миролюб обернулся, чтобы поблагодарить, старика уже не было. Только костёр догорал, и дым уходил к небу ровным столбом, как дорожный знак.</p>
-<h4>VII. Караван мира</h4>
-<p>Так собрался караван. Шёл он через степи и горы, через реки и перевалы, и звон его колокольчиков летел впереди на целый день пути, как добрая весть.</p>
-<p>И в каждой стране люди выходили встречать его. Приносили воду и хлеб, а уходя, оставляли у дороги зажжённые свечи. Те самые люди, которым когда-то снились белые верблюды. Теперь они узнавали свой сон наяву и провожали караван дальше, оберегая. Ведь караван нёс весть: мир наступил, пришло время встречи.</p>
-<p>А по ночам, когда гасли костры, вокруг стоянки ложился туман. Посреди сухой степи — мягкий, лесной, пахнущий соснами. Ни буря, ни злой человек не могли сквозь него пройти. Люди удивлялись, откуда он взялся. А Миролюб только улыбался и трогал узелок: он знал, чей это присмотр.</p>
-<h4>VIII. Ожидание</h4>
-<p>А на Полесье Калима уже много ночей не спала. Она стояла у ограды и смотрела на Восток. Хранитель Максим каждый вечер зажигал у ворот фонарь, и тот горел до утра.</p>
-<p>А Василиск каждую ночь обходил поле по кругу, медленно, до самого рассвета. Калима слышала, как он говорит с лесом, и ей становилось легче ждать.</p>
-<p>Над полем кружил чёрный ворон. Каждое утро он прилетал откуда-то издалека, садился между горбами Калимы и говорил одно слово: «Ближе». А потом: «Ещё ближе».</p>
-<p>И вот однажды на закате ветер принёс запах степи. Тот самый, который Калима помнила, хотя никогда его не знала. Серебряная нить в её груди натянулась и зазвенела.</p>
-<p>Калима узнала свою пару издалека.</p>
-<p>Василиск поднял руку, и туман над дорогой расступился. Молодой верблюд остановился перед ним и посмотрел ему прямо в глаза. Не испугался, не отвёл взгляда.</p>
-<p>— Свой, — сказал Василиск, хранитель края.</p>
-<p>И пропустил. А Максим открыл ворота.</p>
-<h4>IX. Calima — calma</h4>
-<p>Но сказки не кончаются у ворот. Отдохнув, караван пошёл дальше. Через Карпаты, где горы укрыты облаками, как пуховыми платками. Через всю Европу, по старым дорогам и новым мостам. К океану.</p>
-<p>Калима вышла с Полесья горячим ветром — calima. Так в южных странах называют ветер, который приходит из пустыни. А в Назаре, у самой большой воды на свете, стала calma — покоем. Одна буква потерялась по дороге, как теряется всё лишнее у тех, кто долго идёт.</p>
-<p>Движение превратилось в тишину. Путь стал домом.</p>
-<p>Серебряная нить, натянутая между Полесьем и океаном, перестала дрожать. Она легла на землю и стала дорогой.</p>
-<p>Миролюб развязал узелок и высыпал горсть полесской земли у самого очага. И там, на краю океана, вдруг запахло соснами. Так Полесье дошло до большой воды.</p>
-<p>И Luciano da Paz подбросил дров в огонь, который все эти годы горел на стоянке сам, чтобы следующие караваны видели дорогу издалека.</p>
-<p>С тех пор горят два огня. Один — у моря, в Назаре. Другой — фонарь у ворот на Полесье, который хранитель так и не погасил. Говорят, их не видно глазами. Но тот, кто однажды соберётся в путь лёгкою ходою, увидит оба. И поймёт, что идти можно от одного к другому — и всегда будет куда вернуться.</p>
-<p>А над всей этой дорогой, от фонаря до океана, стоит тихий взгляд Василиска. Хранители никуда не уходят. Поэтому караваны доходят.</p>
-<p>Говорят, эта сказка сначала была написана. А потом прожита.</p>
-</div>
-<div class="e" lang="en">
-<h4>I. The Sigh</h4>
-<p>There are places in Polissia where the mist comes not in the morning but whenever it pleases. It drifts between the old trees, touches the grass with white fingers and listens. They say it remembers every word spoken aloud there, and a hundred years later returns it to the one who needed it.</p>
-<p>In such a place lived a lad named Myroliub, known as Skorokhod, the Swift Walker. He lived there, and he lives there still. His feet were light and his heart was restless, like the heart of anyone born to be a messenger. The grandmothers used to say that on the night he was born a bird flew over the house and cast no shadow.</p>
-<p>He had a friend, Maksym, the keeper of the place. There are people who own land, and there are those whom the land itself chooses. Maksym was one of the second kind. He knew where a spring slept beneath the grass, which tree was ailing and which was dreaming. When he crossed the field, the grasses parted before him and closed again behind him, as if hiding the path from strangers' eyes.</p>
-<p>And above them both there was a third: Vasylisk, the guardian of all Polissia. He was the foremost one here before the first paths ever appeared in the forest. To look at, he was a man like any other, only the pines stood straighter in his presence, and the mist lay down at his feet like an old dog. In other lands people fear a basilisk's gaze: they say it turns you to stone. In Polissia they know the truth: only evil turns to stone. But a kind person feels at peace under that gaze, as in childhood beside a warm stove.</p>
-<p>Myroliub watched over the road. Maksym watched over the place. And Vasylisk watched over them both.</p>
-<p>And they had a camel, Kalima. Two-humped, white and calm. In her eyes stood the steppe: not the one in pictures but the real one, ancient, with feather grass up to the sky and a wind that remembers the hooves of the first caravans. Whoever looked into Kalima's eyes too long began to hear the distant ringing of bells.</p>
-<p>When she first set foot on this land, Vasylisk himself came out of the mist to meet her. They looked at each other for a long time, and neither looked away. Then he laid his palm on her forehead and told the forest: “She is one of us.” And from that night neither wolf nor thunderstorm came near her field.</p>
-<p>One night, the longest night of the year, when the stars hang so low that they brush the tops of the pines, Kalima came up to Myroliub, laid her heavy head on his shoulder and sighed.</p>
-<p>And in that sigh was everything. The rustle of sand in a desert she had never seen. A nomad's song by the fire. A longing for the one not yet born, and for the one already waiting.</p>
-<p>Myroliub understood without words: she needed a mate. And he could be found only where her ancestors had come from. In the East, where every morning the sun steps out from behind the edge of the earth.</p>
-<p>And he saw something no one else had seen: from Kalima's chest stretched a thin silver thread. It ran into the darkness to the East, and its other end ran to the West, to where the land comes to an end. The thread trembled like a string that has been touched but not yet played.</p>
-<p>“Do you see it?” he asked Maksym.</p>
-<p>Maksym looked into the darkness for a long time. Then he said:</p>
-<p>“I see it. It is the road. It has called you. Go. I will keep the place.”</p>
-<p>Then the mist by the fence parted, and out came Vasylisk. No one had heard his steps.</p>
-<p>“And I will watch over all of you,” he said. “Whoever leaves Polissia with good in his heart does not leave me. Not even at the edge of the earth.”</p>
-<p>And he put into Myroliub's hand a small bundle with a handful of Polissian earth. The earth was warm.</p>
-<h4>II. The Messenger</h4>
-<p>And Myroliub went. Or rather, he ran. For he was a swift walker, a messenger, the royal postman of kingdoms that are on no map. He ran so lightly that he left no tracks, and the dew on the grass behind him stayed whole.</p>
-<p>He ran through the world carrying the news: Kalima is coming soon. The caravan is setting out soon. With a light step, from Polissia to the whole world.</p>
-<p>And a strange thing happened: wherever he passed, that same night people dreamed of camels. White, slow, walking through snow and blossoming orchards. People woke without remembering the dream, yet smiled all day for no reason, and for some reason set an extra mug of water on the windowsill.</p>
-<p>But before a caravan sets off, the road must be made ready. So says the oldest law of the ways, known only to messengers: first light a fire where the journey will end, and the road will reach towards it by itself, like a plant towards the light.</p>
-<p>And so, first of all, Myroliub followed the silver thread to the West, to the very edge of the earth. To Portugal, to the ocean, to Nazaré.</p>
-<h4>III. The Edge of the Earth</h4>
-<p>Nazaré is the place where the ocean rears up. The waves there can be taller than bell towers, and the fishermen say they are not waves but giants who come out once a year to look at the land. There the silver thread ran straight into the water and was lost in the foam.</p>
-<p>On the high shore Myroliub found a place for a camp. He cleared the stones, sheltered it from the wind and built a hearth of stones that the ocean itself had cast at his feet: smooth and warm, as if someone had held them in their palms for a long time.</p>
-<p>But the fire would not light. Three times he struck a spark, and three times the wind put it out.</p>
-<p>Then some children who had been playing by the water came up to him. They stood around him in a circle, silently, as if they knew what to do. The smallest girl took him by the hand and said:</p>
-<p>“Tu és Luciano da Paz.”</p>
-<p>You are Luciano da Paz. The one who carries the light of peace.</p>
-<p>And that very second a fire flared up in the hearth. By itself. Without a spark.</p>
-<p>No one had taught those children. It is just that the ocean, they say, sometimes whispers to children what grown-ups cannot hear. And a name given beside the great water is not just a name. It is a promise.</p>
-<p>So Myroliub came to have two names: one for the road, the other for its end.</p>
-<h4>IV. The Steppe</h4>
-<p>When the end of the journey was ready and the fire in Nazaré burned steadily, Myroliub turned his back to the ocean and went East. Towards the sun. To find a worthy mate for Kalima. And to learn the craft of the caravan.</p>
-<p>He crossed the great steppes, where the grass sings when the wind runs over it and every blade has its own voice. He slept in yurts under a sky of felt, drank tea with milk and salt, and with every bowl seemed to grow a little older and a little quieter. He listened to the nomads sing. Their songs were so long that they began at dawn and ended at sunset, and no one remembered who had made the first verse.</p>
-<p>And the silver thread kept stretching ahead and leading him.</p>
-<h4>V. The Old Man</h4>
-<p>In the Gobi Desert, where the sand keeps the tracks of thousand-year-old caravans, the thread suddenly broke off. It simply vanished in the haze. And out of that haze came an old man.</p>
-<p>His face was like a map of roads: every wrinkle a path travelled, every scar a mountain pass. His eyes were like two wells with stars at the bottom, visible even by day. Afterwards no one could say where his yurt had stood or where he had come from.</p>
-<p>Myroliub reached for the bundle at his chest. The Polissian earth was hot, and he understood: Vasylisk could see him even here. There was nothing to fear.</p>
-<p>“Teach me to lead caravans,” asked Myroliub.</p>
-<p>The old man was silent for a long time. So long that the shadow of the dune had time to creep across their feet. Then he threw a handful of dry grass into the fire, and for a moment four shapes rose from the smoke: a camel, a raven, a dog and a cat.</p>
-<p>“A caravan is not led,” said the old man. “You walk with it. Learn four things.</p>
-<p>From the camel, learn patience. He walks in silence and carries his load. He does not hurry, and that is why he arrives.</p>
-<p>From the raven, learn to see from above. Then you will not lose the road, even when it hides beneath the sand or the snow.</p>
-<p>From the dog, learn loyalty. Remember who is keeping your place. You have somewhere to return to.</p>
-<p>And from the cat, learn freedom. Go your own way, and always come back.”</p>
-<p>The smoke cleared. The four shapes melted into the air. Only a black feather was left lying on the sand at Myroliub's feet. He picked it up and tucked it inside his shirt.</p>
-<h4>VI. The One Who Chose for Himself</h4>
-<p>For a whole year Myroliub lived among the nomads. He learned to read tracks in the sand like letters in a book. To find water where none can be seen, by the way the grasses stand and where the birds are looking. To listen to animals. And most of all, to listen to silence, for in it, the old man said, sounds the voice of the road.</p>
-<p>And one day at dawn, when the sky over the Gobi had turned as pink as the inside of a seashell, the wind rose. The sand spun into a pillar, and out of the very heart of the sandstorm a young camel came to Myroliub. Strong, pale, with a stubborn gaze. Sparks of the morning sun seemed to be caught in his wool. He stopped beside Myroliub and laid his head on his shoulder, exactly as Kalima once had.</p>
-<p>And Myroliub saw the silver thread again. It came from the young camel's chest and stretched to the West, to where Kalima was waiting.</p>
-<p>The old man smiled for the first time in the whole year:</p>
-<p>“He has chosen you. No, not you. He has chosen her. You are only the guide. Take him to your Kalima.”</p>
-<p>When Myroliub turned to thank him, the old man was gone. Only the fire was burning down, and the smoke rose to the sky in a straight column, like a road sign.</p>
-<h4>VII. The Caravan of Peace</h4>
-<p>And so the caravan gathered. It crossed steppes and mountains, rivers and passes, and the ringing of its bells flew a whole day's journey ahead, like good news.</p>
-<p>And in every country people came out to meet it. They brought water and bread, and as they left they set lighted candles by the road. They were the same people who had once dreamed of white camels. Now they recognised their dream in waking life and saw the caravan on its way, watching over it. For the caravan carried the news: peace has come, and it is time to meet.</p>
-<p>And at night, when the fires went out, a mist settled around the camp. In the middle of the dry steppe it was soft, a forest mist, smelling of pines. Neither storm nor wicked man could pass through it. People wondered where it had come from. But Myroliub only smiled and touched his bundle: he knew whose watch this was.</p>
-<h4>VIII. The Waiting</h4>
-<p>And in Polissia Kalima had not slept for many nights. She stood by the fence and looked to the East. Every evening Maksym the keeper lit a lantern at the gate, and it burned until morning.</p>
-<p>And every night Vasylisk walked round the field in a circle, slowly, until dawn. Kalima could hear him talking with the forest, and the waiting grew easier.</p>
-<p>A black raven circled over the field. Every morning he flew in from somewhere far away, settled between Kalima's humps and said a single word: “Closer.” And then: “Closer still.”</p>
-<p>And one day at sunset the wind brought the smell of the steppe. The very one Kalima remembered, though she had never known it. The silver thread in her chest drew tight and began to ring.</p>
-<p>Kalima knew her mate from afar.</p>
-<p>Vasylisk raised his hand, and the mist over the road parted. The young camel stopped before him and looked him straight in the eyes. He took no fright and did not look away.</p>
-<p>“He is one of us,” said Vasylisk, the guardian of the land.</p>
-<p>And he let him pass. And Maksym opened the gate.</p>
-<h4>IX. Calima — calma</h4>
-<p>But tales do not end at the gate. Having rested, the caravan went on. Through the Carpathians, where the mountains are wrapped in clouds as in downy shawls. Across the whole of Europe, over old roads and new bridges. To the ocean.</p>
-<p>Kalima left Polissia as a hot wind: calima. That is what southern countries call the wind that comes from the desert. And in Nazaré, beside the greatest water in the world, she became calma: calm. One letter was lost along the way, as everything needless is lost by those who walk for a long time.</p>
-<p>Movement turned into silence. The road became home.</p>
-<p>The silver thread stretched between Polissia and the ocean stopped trembling. It lay down upon the earth and became a road.</p>
-<p>Myroliub untied the bundle and poured the handful of Polissian earth right beside the hearth. And there, at the edge of the ocean, the air suddenly smelled of pines. So Polissia reached the great water.</p>
-<p>And Luciano da Paz put more wood on the fire that had burned at the camp by itself all those years, so that the caravans to come could see the road from afar.</p>
-<p>Since then two fires have been burning. One is by the sea, in Nazaré. The other is the lantern at the gate in Polissia, which the keeper never put out. They say the eyes cannot see them. But whoever sets out one day with a light step will see them both. And will understand that you can walk from one to the other, and there will always be somewhere to return to.</p>
-<p>And over all that road, from the lantern to the ocean, rests the quiet gaze of Vasylisk. Guardians never go away. That is why caravans arrive.</p>
-<p>They say this tale was first written. And then lived.</p>
-</div>
-<div class="pt" lang="pt">
-<h4>I. O Suspiro</h4>
-<p>Há na Polésia lugares onde a névoa não chega de manhã, mas quando lhe apetece. Estende-se entre as velhas árvores, toca na erva com dedos brancos e escuta. Dizem que guarda cada palavra ali dita em voz alta e que depois, passados cem anos, a devolve a quem dela precisava.</p>
-<p>Num lugar assim vivia um rapaz chamado Myroliub, a quem chamavam Skorokhod, o de passo veloz. Vivia e vive ainda. Tinha os pés leves e o coração inquieto, como quem nasceu mensageiro. As avós contavam que, na noite em que nasceu, uma ave passou sobre a casa e não fez sombra.</p>
-<p>Tinha um amigo, Maksym, o guardião do lugar. Há pessoas que são donas da terra e há aquelas que a própria terra escolhe. Maksym era das segundas. Sabia onde dorme uma nascente sob a erva, que árvore está doente e qual delas sonha. Quando caminhava pelo campo, as ervas abriam-se à sua frente e voltavam a fechar-se atrás dele, como se escondessem o caminho de olhos alheios.</p>
-<p>E acima de ambos havia um terceiro: Vasylisk, o guardião de toda a Polésia. Já era ele quem mandava ali antes de surgirem na floresta os primeiros trilhos. À vista, um homem como os outros, só que os pinheiros se endireitavam na sua presença e a névoa se deitava a seus pés como um velho cão. Em terras alheias teme-se o olhar do basilisco: dizem que transforma em pedra. Na Polésia sabe-se a verdade: só o mal se torna pedra. Quem é bom sente-se em paz sob esse olhar, como na infância, junto a um fogão quente.</p>
-<p>Myroliub guardava o caminho. Maksym guardava o lugar. E Vasylisk guardava-os a ambos.</p>
-<p>E tinham uma camela, Kalima. De duas bossas, branca, serena. Nos seus olhos estava a estepe, não a dos quadros, mas a verdadeira, a antiga, com ervas até ao céu e um vento que recorda os cascos das primeiras caravanas. Quem olhasse a Kalima nos olhos demasiado tempo começava a ouvir um tilintar distante de campainhas.</p>
-<p>Quando ela pisou esta terra pela primeira vez, o próprio Vasylisk saiu da névoa ao seu encontro. Olharam-se durante muito tempo, e nenhum desviou o olhar. Depois ele pousou-lhe a palma da mão na testa e disse à floresta: «É dos nossos.» E desde essa noite nem lobo nem trovoada se aproximaram do campo dela.</p>
-<p>Certa noite, na noite mais longa do ano, quando as estrelas pendem tão baixo que roçam a copa dos pinheiros, Kalima aproximou-se de Myroliub, pousou-lhe a pesada cabeça no ombro e suspirou.</p>
-<p>E nesse suspiro estava tudo. O murmúrio da areia num deserto que ela nunca vira. A canção de um nómada junto à fogueira. A saudade de quem ainda não nasceu e de quem já espera.</p>
-<p>Myroliub compreendeu sem palavras: ela precisava de um par. E só se podia encontrá-lo no lugar de onde vieram os seus antepassados. No Oriente, onde todas as manhãs o sol sai de trás da orla da terra.</p>
-<p>E viu ainda aquilo que mais ninguém via: do peito de Kalima saía um fino fio de prata. Uma ponta perdia-se na escuridão, para Oriente, e a outra seguia para Ocidente, até onde acaba a terra firme. O fio tremia como uma corda em que alguém tocou, mas que ainda não começou a soar.</p>
-<p>— Estás a ver? — perguntou ele a Maksym.</p>
-<p>Maksym olhou longamente para a escuridão. Depois disse:</p>
-<p>— Estou. É o caminho. Chamou-te. Vai. Eu guardo o lugar.</p>
-<p>Então a névoa junto à cerca abriu-se, e dela saiu Vasylisk. Ninguém lhe ouvira os passos.</p>
-<p>— E eu velarei por todos vós — disse ele. — Quem parte da Polésia com o bem no coração não parte de mim. Nem que vá até ao fim do mundo.</p>
-<p>E pôs na mão de Myroliub uma trouxinha com um punhado de terra da Polésia. A terra estava morna.</p>
-<h4>II. O Mensageiro</h4>
-<p>E Myroliub foi. Ou melhor, correu. Pois era homem de passo veloz, mensageiro, carteiro real daqueles reinos que não vêm nos mapas. Corria tão leve que não deixava pegadas, e o orvalho na erva ficava intacto depois de ele passar.</p>
-<p>Correu pelo mundo a levar a notícia: em breve virá Kalima. Em breve partirá a caravana. Com passo leve, da Polésia para o mundo inteiro.</p>
-<p>E coisa estranha: por onde ele passava, nessa mesma noite as pessoas sonhavam com camelos. Brancos, vagarosos, a caminhar através da neve e de pomares em flor. Acordavam sem se lembrarem do sonho, mas sorriam o dia inteiro sem razão e, sem saberem porquê, punham à janela mais uma caneca de água.</p>
-<p>Mas antes de a caravana se pôr em marcha é preciso preparar o caminho. Assim manda a lei mais antiga das estradas, que só os mensageiros conhecem: primeiro acende o fogo no lugar onde o caminho acaba, e então a própria estrada se estenderá até ele, como uma planta para a luz.</p>
-<p>E, antes de mais, Myroliub seguiu o fio de prata para Ocidente, até ao próprio fim da terra. Até Portugal, até ao oceano, até à Nazaré.</p>
-<h4>III. O Fim da Terra</h4>
-<p>A Nazaré é o lugar onde o oceano se ergue. As ondas ali chegam a ser mais altas do que campanários, e os pescadores dizem que não são ondas, mas gigantes que uma vez por ano saem para ver a terra firme. Ali o fio de prata entrava pela água dentro e perdia-se na espuma.</p>
-<p>Myroliub encontrou no alto da costa um lugar para o acampamento. Tirou as pedras, abrigou-o do vento e fez uma lareira com pedras que o próprio oceano lhe lançara aos pés: lisas, mornas, como se alguém as tivesse guardado muito tempo nas mãos.</p>
-<p>Mas o fogo não pegava. Três vezes ele feriu a faísca, e três vezes o vento a apagou.</p>
-<p>Então aproximaram-se dele umas crianças que brincavam à beira da água. Puseram-se em roda à sua volta, em silêncio, como se soubessem o que fazer. A menina mais pequena deu-lhe a mão e disse:</p>
-<p>— Tu és Luciano da Paz.</p>
-<p>Luciano da Paz. Aquele que traz a luz da paz.</p>
-<p>E nesse mesmo instante o fogo acendeu-se na lareira. Sozinho. Sem faísca.</p>
-<p>Ninguém tinha ensinado aquelas crianças. É que o oceano, dizem, às vezes segreda às crianças o que os adultos não ouvem. E um nome dado junto à grande água não é apenas um nome. É uma promessa.</p>
-<p>Assim ficou Myroliub com dois nomes: um para o caminho, outro para o seu fim.</p>
-<h4>IV. A Estepe</h4>
-<p>Quando o fim do caminho ficou pronto e o fogo na Nazaré ardia sereno, Myroliub voltou costas ao oceano e partiu para Oriente. Ao encontro do sol. À procura de um par digno de Kalima. E para aprender o ofício das caravanas.</p>
-<p>Atravessou as grandes estepes, onde a erva canta quando o vento corre por ela e cada haste soa à sua maneira. Dormiu em iurtas sob um céu de feltro, bebeu chá com leite e sal, e a cada tigela parecia ficar um pouco mais velho e um pouco mais silencioso. Ouviu cantar os nómadas. As suas canções eram tão longas que começavam ao amanhecer e acabavam ao pôr do sol, e ninguém se lembrava de quem compusera a primeira estrofe.</p>
-<p>E o fio de prata continuava a estender-se à sua frente e a guiá-lo.</p>
-<h4>V. O Velho</h4>
-<p>No deserto de Gobi, onde a areia guarda as pegadas de caravanas milenares, o fio quebrou-se de repente. Desapareceu simplesmente na bruma quente. E dessa bruma saiu um velho.</p>
-<p>O rosto dele parecia um mapa de estradas: cada ruga, um caminho percorrido; cada cicatriz, um desfiladeiro. Os olhos eram como dois poços em cujo fundo se veem as estrelas até de dia. Ninguém soube depois dizer onde ficava a sua iurta nem de onde viera.</p>
-<p>Myroliub levou a mão à trouxinha que trazia ao peito. A terra da Polésia estava quente, e ele compreendeu: Vasylisk via-o mesmo ali. Não havia nada a temer.</p>
-<p>— Ensina-me a conduzir caravanas — pediu Myroliub.</p>
-<p>O velho ficou muito tempo calado. Tanto que a sombra da duna teve tempo de lhes passar por cima dos pés. Depois lançou à fogueira um punhado de erva seca, e do fumo ergueram-se por um instante quatro silhuetas: um camelo, um corvo, um cão e um gato.</p>
-<p>— Uma caravana não se conduz — disse o velho. — Caminha-se com ela. Aprende quatro coisas.</p>
-<p>Com o camelo, aprende a paciência. Ele caminha calado e leva a sua carga. Não se apressa, e por isso chega.</p>
-<p>Com o corvo, aprende a ver de cima. Assim não perderás o caminho, nem quando ele se esconder sob a areia ou sob a neve.</p>
-<p>Com o cão, aprende a lealdade. Lembra-te de quem guarda o teu lugar. Tens para onde voltar.</p>
-<p>E com o gato, aprende a liberdade. Segue o teu próprio caminho e volta sempre.</p>
-<p>O fumo dissipou-se. As quatro silhuetas desfizeram-se no ar. Só uma pena negra ficou caída na areia, aos pés de Myroliub. Ele apanhou-a e guardou-a junto ao peito.</p>
-<h4>VI. Aquele Que Escolheu por Si</h4>
-<p>Durante um ano inteiro Myroliub viveu entre os nómadas. Aprendeu a ler pegadas na areia como letras num livro. A encontrar água onde não se vê, pela forma como crescem as ervas e para onde olham as aves. A escutar os animais. E, acima de tudo, a escutar o silêncio, pois nele, dizia o velho, soa a voz do caminho.</p>
-<p>E um dia, ao amanhecer, quando o céu sobre o Gobi ficou cor-de-rosa como o interior de uma concha, levantou-se o vento. A areia rodopiou numa coluna, e do próprio centro da tempestade saiu ao encontro de Myroliub um jovem camelo. Forte, claro, de olhar teimoso. No seu pelo pareciam ter ficado presas centelhas do sol da manhã. Parou ao lado dele e pousou a cabeça no ombro de Myroliub, exatamente como Kalima fizera um dia.</p>
-<p>E Myroliub viu de novo o fio de prata. Saía do peito do jovem camelo e estendia-se para Ocidente, até onde Kalima esperava.</p>
-<p>O velho sorriu pela primeira vez em todo o ano:</p>
-<p>— Ele escolheu-te. Não, não a ti. Escolheu-a a ela. Tu és apenas o guia. Leva-o à tua Kalima.</p>
-<p>Quando Myroliub se voltou para agradecer, o velho já lá não estava. Só a fogueira se extinguia, e o fumo subia ao céu numa coluna direita, como um sinal de estrada.</p>
-<h4>VII. A Caravana da Paz</h4>
-<p>Assim se formou a caravana. Atravessou estepes e montanhas, rios e desfiladeiros, e o tilintar das suas campainhas voava à frente, a um dia inteiro de caminho, como uma boa nova.</p>
-<p>E em cada país as pessoas saíam ao seu encontro. Traziam água e pão e, ao partir, deixavam velas acesas à beira da estrada. Eram as mesmas pessoas que um dia tinham sonhado com camelos brancos. Agora reconheciam o seu sonho acordadas e acompanhavam a caravana, protegendo-a. Pois a caravana levava a notícia: chegou a paz, chegou o tempo do encontro.</p>
-<p>E à noite, quando as fogueiras se apagavam, a névoa deitava-se em redor do acampamento. No meio da estepe seca, macia, da floresta, com cheiro a pinheiro. Nem tempestade nem gente má conseguia atravessá-la. As pessoas perguntavam-se de onde teria vindo. E Myroliub só sorria e tocava na trouxinha: sabia quem velava por eles.</p>
-<h4>VIII. A Espera</h4>
-<p>E na Polésia havia já muitas noites que Kalima não dormia. Ficava junto à cerca a olhar para Oriente. O guardião Maksym acendia todas as tardes uma lanterna ao portão, e ela ardia até de manhã.</p>
-<p>E Vasylisk dava todas as noites a volta ao campo, devagar, até ao nascer do dia. Kalima ouvia-o falar com a floresta, e a espera tornava-se mais leve.</p>
-<p>Sobre o campo voava em círculos um corvo negro. Todas as manhãs chegava de algum lugar distante, pousava entre as bossas de Kalima e dizia uma só palavra: «Perto.» E depois: «Mais perto.»</p>
-<p>E eis que um dia, ao pôr do sol, o vento trouxe o cheiro da estepe. Aquele mesmo que Kalima recordava, embora nunca o tivesse conhecido. O fio de prata no seu peito esticou-se e tiniu.</p>
-<p>Kalima reconheceu o seu par ao longe.</p>
-<p>Vasylisk ergueu a mão, e a névoa sobre o caminho abriu-se. O jovem camelo parou diante dele e olhou-o bem nos olhos. Não se assustou, não desviou o olhar.</p>
-<p>— É dos nossos — disse Vasylisk, o guardião destas terras.</p>
-<p>E deixou-o passar. E Maksym abriu o portão.</p>
-<h4>IX. Calima — calma</h4>
-<p>Mas os contos não acabam ao portão. Depois de descansar, a caravana seguiu caminho. Pelos Cárpatos, onde as montanhas se cobrem de nuvens como de xailes de lã. Por toda a Europa, por velhas estradas e novas pontes. Até ao oceano.</p>
-<p>Kalima saiu da Polésia como um vento quente: calima. Assim chamam, nos países do sul, ao vento que vem do deserto. E na Nazaré, junto à maior água do mundo, tornou-se calma. Uma letra perdeu-se pelo caminho, como se perde tudo o que está a mais em quem caminha muito tempo.</p>
-<p>O movimento fez-se silêncio. O caminho fez-se casa.</p>
-<p>O fio de prata estendido entre a Polésia e o oceano deixou de tremer. Deitou-se na terra e fez-se estrada.</p>
-<p>Myroliub desatou a trouxinha e deitou o punhado de terra da Polésia mesmo junto à lareira. E ali, à beira do oceano, cheirou de repente a pinheiro. Assim a Polésia chegou à grande água.</p>
-<p>E Luciano da Paz pôs mais lenha no fogo que todos aqueles anos ardera sozinho no acampamento, para que as próximas caravanas vissem o caminho de longe.</p>
-<p>Desde então ardem dois fogos. Um, à beira-mar, na Nazaré. O outro, a lanterna ao portão, na Polésia, que o guardião nunca apagou. Dizem que os olhos não os veem. Mas quem um dia se puser a caminho com passo leve verá ambos. E compreenderá que se pode ir de um ao outro, e que haverá sempre para onde voltar.</p>
-<p>E sobre todo esse caminho, da lanterna ao oceano, repousa o olhar sereno de Vasylisk. Os guardiões nunca se vão embora. Por isso as caravanas chegam.</p>
-<p>Dizem que este conto foi primeiro escrito. E depois vivido.</p>
-</div>
 </div>
 </details>
 <details class="tale" id="tale-chotyry-znaky">
-<summary><h3><span class="u">Чотири знаки</span><span class="r">Четыре знака</span><span class="e">Four Signs</span><span class="pt">Quatro Sinais</span></h3><p><span class="u">Казка про білу верблюдицю і про те, як починаються дороги</span><span class="r">Сказка о белой верблюдице и о том, как начинаются дороги</span><span class="e">A tale of a white camel and of how roads begin</span><span class="pt">Um conto sobre a camela branca e sobre como nascem os caminhos</span></p><b class="more"><span class="u">Читати казку</span><span class="r">Читать сказку</span><span class="e">Read the tale</span><span class="pt">Ler o conto</span></b><b class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Close</span><span class="pt">Fechar</span></b></summary>
+<summary><h3><span class="u">Чотири знаки</span></h3><p><span class="u">Казка про білу верблюдицю і про те, як починаються дороги</span></p><b class="more"><span class="u">Читати казку</span></b><b class="less"><span class="u">Згорнути</span></b></summary>
 <div class="txt">
 <div class="u" lang="uk">
 <h4>I. Місто, яке шепотіло</h4>
@@ -688,243 +449,36 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Василіск підніме ліхтар, і туман розступиться.</p>
 <p>І кожен лист дійде.</p>
 </div>
-<div class="r" lang="ru">
-<h4>I. Город, который шептал</h4>
-<p>Давным-давно, а может, совсем недавно — сказки ведь не любят точных дат — по Киеву шли два друга. Был обычный день: шумели машины, спешили люди, голуби делили крошки на тротуаре. Но старые города умеют говорить. Только не словами, а знаками. И в тот день Киев решил заговорить.</p>
-<p>Говорят, раз в сто лет у города бывает такой день, когда он выбирает, кому доверить свою тайну. Он не кричит и не зовёт. Он просто раскладывает знаки на пути, как камешки через ручей, и смотрит, кто заметит.</p>
-<h4>II. Первый знак — песня</h4>
-<p>Первым знаком стала песня. Из телефона вдруг зазвучала песня о солдатском «Кемеле». Друзья не выбирали её, она включилась сама, будто кто-то невидимый нажал кнопку. И пока она играла, ветер на улице стих, а листья на деревьях замерли, словно тоже слушали.</p>
-<h4>III. Второй знак — пачка</h4>
-<p>Вторым знаком стала пачка сигарет. Один из друзей достал её из кармана, и с неё на них посмотрел верблюд. Обычная картинка, которую видели миллионы людей. Но в тот миг верблюд будто моргнул. Друг даже потёр глаза.</p>
-<p>— Показалось, — сказал он.</p>
-<p>— Может быть, — ответил другой. Но оба запомнили.</p>
-<h4>IV. Третий знак — две мысли</h4>
-<p>Третий знак ждал их у детского сада. Там, за оградой, стоял верблюд в полный рост. Деревянный, крашеный, тот самый, на котором дети катаются и о котором взрослые давно забыли. Но у этого верблюда было два горба.</p>
-<p>Друзья остановились. Почему-то не могли пройти мимо.</p>
-<p>— Два горба, — сказал один. — Как две мысли.</p>
-<p>— Которые однажды сольются в одну, — закончил другой.</p>
-<p>И оба вздрогнули: никто из них не знал, откуда пришли эти слова. Будто их сказал сам верблюд.</p>
-<h4>V. Четвёртый знак — дом</h4>
-<p>А вечером, когда день уже почти закончился и всё казалось просто совпадением, друзья пришли домой. На кухонном столе стояла пачка кофе, обычная, купленная давно. А на пачке — верблюд.</p>
-<p>Он стоял на ней так спокойно, будто ждал их весь день. Будто это он разложил все знаки по городу и теперь просто проверял, дошли ли они до конца.</p>
-<p>— Четыре знака за один день, — сказал один.</p>
-<p>— Так не бывает, — ответил другой.</p>
-<p>— Бывает, — прошелестел ветер в окне. — Когда дорога уже выбрала тех, кто по ней пойдёт.</p>
-<p>Пачку эту, говорят, хранят до сих пор. На всякий случай. Вдруг верблюд захочет сказать что-то ещё.</p>
-<p>А в ту самую минуту далеко от Киева, на Полесье, поднял голову Василиск, хранитель этой земли. Он ждал этого вечера дольше, чем растут сосны.</p>
-<p>— Услышали, — сказал он лесу. — Теперь готовьтесь. К нам идут.</p>
-<p>И зажёг фонарь.</p>
-<h4>VI. Звезда на западе</h4>
-<p>А далеко-далеко, там, где степь встречается с небом и трава пахнет полынью и ветром, жила белая верблюдица. Шерсть у неё была как первый снег, а глаза — как два тёмных озера, в которых отражаются звёзды.</p>
-<p>Каждую ночь она смотрела на небо. И однажды заметила: одна звезда медленно, очень медленно сдвигается на запад. Туда, где леса, поля и реки, которых она никогда не видела.</p>
-<p>Старые верблюды, видевшие на своём веку сотни караванов, говорили так: «Если звезда сдвигается — значит, где-то на земле два человека загадали одно и то же желание. Иди за ней. Тебя уже ждут».</p>
-<p>Её звали Калима.</p>
-<h4>VII. Долгая дорога</h4>
-<p>Долгой была её дорога. Она прошла через ветра, которые пытались повернуть её назад, и туманы, в которых терялись все тропы. Но звезда каждую ночь висела впереди и вела её, как фонарь в руке невидимого проводника.</p>
-<p>Говорят, в одну особенно тёмную ночь звезда спустилась так низко, что коснулась её лба. И с тех пор у Калимы во лбу горит маленький свет. Его не видно днём, но ночью, если очень тихо подойти, можно его почувствовать.</p>
-<h4>VIII. Поле на Полесье</h4>
-<p>И вот однажды на рассвете Калима ступила на землю Полесья. Её привезли прямо в поле, в окружении деревьев. Пахло травой, дождём и чем-то ещё, родным, хотя она никогда здесь не была. Звезда над полем остановилась, мигнула в последний раз и стала обычной звездой, как все.</p>
-<h4>IX. Хранитель Полесья</h4>
-<p>Туман раздвинулся, как занавес, и навстречу Калиме вышел Василиск. В руке у него был фонарь, и горел он тем же светом, что и её звезда.</p>
-<p>Он был здесь самым главным. Не потому, что приказывал, а потому, что берёг. Каждое дерево знало его шаги, каждый ручей — его голос. В чужих краях говорят, что взгляд василиска обращает в камень. Но на Полесье каменеет от него только зло.</p>
-<p>— Долго ты шла, — сказал Василиск.</p>
-<p>— Долго ты светил, — ответила Калима.</p>
-<p>Он положил ладонь ей на лоб, туда, где горел маленький свет, и сказал так, чтобы слышал весь лес:</p>
-<p>— Своя.</p>
-<p>И лес запомнил. С того дня волки обходили поле стороной, грозы сворачивали к дальней реке, а туман по ночам укрывал Калиму, как одеяло. И людям рядом с ней было спокойно, хотя никто в тех краях ещё не знал, как живут с верблюдами. Василиск был рядом. А под его присмотром всё получалось само, будто так было всегда.</p>
-<h4>X. Пёс</h4>
-<p>Из высокой травы поднялся пёс Макс. Он обошёл Калиму вокруг, медленно, как обходят то, что нужно запомнить навсегда. Понюхал её мягкую белую шерсть. И сел рядом. Так близко, как садятся только к своим.</p>
-<p>Потом посмотрел на Василиска, будто спрашивал.</p>
-<p>— Да, — кивнул тот. — Теперь это твоя семья. Береги.</p>
-<p>И Макс стал беречь.</p>
-<h4>XI. Ворон</h4>
-<p>А потом появился Лаки. Совсем маленький птенец, чёрный, взъерошенный, с огромными глазами. Макс лёг рядом и не отходил от него ни днём, ни ночью. Так у ворона появился брат.</p>
-<p>Птенец рос. И однажды утром Василиск поднял ладонь к небу и сказал:</p>
-<p>— Пора.</p>
-<p>И над полем закружила чёрная тень.</p>
-<p>Это был ворон Лаки. Молодой, любопытный, с глазами, в которых отражалось всё небо. Он сделал три круга над горбами Калимы, словно проверял, настоящая ли она или приснилась. А потом опустился прямо между горбами, будто на трон, давно для него приготовленный.</p>
-<p>— Ты пришла из сказки? — спросил он.</p>
-<p>— Нет, — ответила Калима. — Это я пришла, чтобы сказка началась.</p>
-<h4>XII. Трое и люди</h4>
-<p>Так их стало трое. Верблюдица, которая не боится ни мороза, ни жары. Пёс, который никогда не оставляет своих. И ворон, который умеет летать туда, куда не дойдёт ни одна дорога.</p>
-<p>А рядом — люди. Те самые двое, которые однажды поверили четырём знакам. Их две мысли и правда слились в одну: чтобы на этой земле жили верблюды и ходили караваны.</p>
-<p>И третий — Василиск. Тот, кто зажёг фонарь раньше, чем они вышли в дорогу. Трое зверей и трое людей. Полесье посчитало и осталось довольно.</p>
-<h4>XIII. Вечер</h4>
-<p>Говорят, в тихие вечера, когда над Полесьем зажигается первая звезда, происходит маленькое чудо. Лаки садится между горбами Калимы, Макс ложится у её ног, и все трое смотрят на запад, в сторону Карпат.</p>
-<p>А у края леса стоит Василиск с фонарём и смотрит туда же.</p>
-<p>Там, за лесами и реками, начинаются Караванные пути Украины.</p>
-<p>И когда-нибудь по ним пойдёт караван. Он понесёт письма лёгкой походкой из Украины на весь мир.</p>
-<p>Василиск поднимет фонарь, и туман расступится.</p>
-<p>И каждое письмо дойдёт.</p>
-</div>
-<div class="e" lang="en">
-<h4>I. The City That Whispered</h4>
-<p>Long, long ago, or perhaps quite recently, for tales do not care for exact dates, two friends were walking through Kyiv. It was an ordinary day: cars rumbled, people hurried, pigeons shared out crumbs on the pavement. But old cities know how to speak. Only not in words, but in signs. And on that day Kyiv decided to speak.</p>
-<p>They say that once in a hundred years a city has a day when it chooses whom to trust with its secret. It does not shout and it does not call. It simply lays out signs along the way, like stepping stones across a brook, and watches to see who will notice.</p>
-<h4>II. The First Sign: a Song</h4>
-<p>The first sign was a song. All at once a phone began to play a song about a soldier's “Camel”. The friends had not chosen it; it came on by itself, as if someone unseen had pressed the button. And while it played, the wind in the street fell quiet and the leaves on the trees stood still, as though they were listening too.</p>
-<h4>III. The Second Sign: a Packet</h4>
-<p>The second sign was a packet of cigarettes. One of the friends took it out of his pocket, and from it a camel looked at them. An ordinary picture that millions of people have seen. But at that moment the camel seemed to blink. The friend even rubbed his eyes.</p>
-<p>“I must have imagined it,” he said.</p>
-<p>“Maybe,” said the other. But both of them remembered.</p>
-<h4>IV. The Third Sign: Two Thoughts</h4>
-<p>The third sign was waiting for them by a kindergarten. There, behind the fence, stood a life-size camel. Wooden and painted, the very kind that children ride and grown-ups have long forgotten. But this camel had two humps.</p>
-<p>The friends stopped. For some reason they could not walk past.</p>
-<p>“Two humps,” said one. “Like two thoughts.”</p>
-<p>“That will one day become one,” finished the other.</p>
-<p>And both of them shivered: neither knew where those words had come from. It was as if the camel itself had spoken them.</p>
-<h4>V. The Fourth Sign: Home</h4>
-<p>And in the evening, when the day was almost over and it all seemed mere coincidence, the friends came home. On the kitchen table stood a packet of coffee, an ordinary one, bought long before. And on the packet was a camel.</p>
-<p>He stood there so calmly, as if he had been waiting for them all day. As if it was he who had laid out the signs across the city and was now simply checking whether they had reached the end.</p>
-<p>“Four signs in one day,” said one.</p>
-<p>“That doesn't happen,” said the other.</p>
-<p>“It does,” rustled the wind at the window. “When the road has already chosen those who will walk it.”</p>
-<p>That packet, they say, is kept to this day. Just in case. What if the camel wants to say something more?</p>
-<p>And at that very minute, far from Kyiv, in Polissia, Vasylisk, the guardian of that land, raised his head. He had been waiting for this evening longer than pines take to grow.</p>
-<p>“They have heard,” he told the forest. “Now make ready. They are coming to us.”</p>
-<p>And he lit his lantern.</p>
-<h4>VI. The Star in the West</h4>
-<p>And far, far away, where the steppe meets the sky and the grass smells of wormwood and wind, there lived a white camel. Her wool was like the first snow, and her eyes were like two dark lakes with stars reflected in them.</p>
-<p>Every night she looked at the sky. And one night she noticed that one star was slowly, very slowly, moving to the west. Towards forests, fields and rivers she had never seen.</p>
-<p>The old camels, who had seen hundreds of caravans in their time, used to say: “If a star moves, then somewhere on earth two people have made the same wish. Follow it. They are already waiting for you.”</p>
-<p>Her name was Kalima.</p>
-<h4>VII. The Long Road</h4>
-<p>Long was her road. She passed through winds that tried to turn her back and mists in which every path was lost. But every night the star hung ahead and led her on, like a lantern in the hand of an unseen guide.</p>
-<p>They say that on one especially dark night the star came down so low that it touched her forehead. And ever since, a small light has burned on Kalima's brow. It cannot be seen by day, but at night, if you come up very quietly, you can feel it.</p>
-<h4>VIII. A Field in Polissia</h4>
-<p>And then one day at dawn Kalima set foot on the land of Polissia. She was brought straight into a field ringed by trees. It smelled of grass, of rain and of something else, something like home, though she had never been there. The star above the field stopped, twinkled one last time and became an ordinary star, like all the others.</p>
-<h4>IX. The Guardian of Polissia</h4>
-<p>The mist parted like a curtain, and Vasylisk came out to meet Kalima. In his hand was a lantern, and it burned with the same light as her star.</p>
-<p>He was the foremost one here. Not because he gave orders, but because he kept watch. Every tree knew his step, every brook knew his voice. In other lands they say that a basilisk's gaze turns you to stone. But in Polissia it turns only evil to stone.</p>
-<p>“You have walked a long time,” said Vasylisk.</p>
-<p>“You have shone a long time,” answered Kalima.</p>
-<p>He laid his palm on her forehead, where the small light burned, and said, so that the whole forest could hear:</p>
-<p>“She is one of us.”</p>
-<p>And the forest remembered. From that day the wolves kept away from the field, thunderstorms turned aside to the distant river, and at night the mist covered Kalima like a blanket. And the people beside her felt at peace, though no one in those parts yet knew how to live with camels. Vasylisk was near. And under his watch everything came right of itself, as if it had always been so.</p>
-<h4>X. The Dog</h4>
-<p>Out of the tall grass rose Max the dog. He walked all the way round Kalima, slowly, as you walk round something you must remember for ever. He sniffed her soft white wool. And he sat down beside her. As close as you sit only to your own.</p>
-<p>Then he looked at Vasylisk, as if asking.</p>
-<p>“Yes,” Vasylisk nodded. “This is your family now. Take care of them.”</p>
-<p>And Max began to take care of them.</p>
-<h4>XI. The Raven</h4>
-<p>And then came Lucky. A tiny chick, black and ruffled, with enormous eyes. Max lay down beside him and did not leave him by day or by night. And so the raven had a brother.</p>
-<p>The chick grew. And one morning Vasylisk raised his palm to the sky and said:</p>
-<p>“It is time.”</p>
-<p>And a black shadow began to circle over the field.</p>
-<p>It was Lucky the raven. Young and curious, with eyes that held the whole sky. He made three circles above Kalima's humps, as if checking whether she was real or only a dream. Then he settled right between the humps, as if on a throne made ready for him long ago.</p>
-<p>“Did you come out of a tale?” he asked.</p>
-<p>“No,” answered Kalima. “I came so that the tale could begin.”</p>
-<h4>XII. The Three and the People</h4>
-<p>And so there were three of them. The camel, who fears neither frost nor heat. The dog, who never leaves his own. And the raven, who can fly where no road will ever reach.</p>
-<p>And beside them were people. The same two who had once believed four signs. Their two thoughts had truly become one: that camels should live on this land and caravans should walk it.</p>
-<p>And the third was Vasylisk. The one who had lit his lantern before they ever set out. Three animals and three people. Polissia counted them and was content.</p>
-<h4>XIII. Evening</h4>
-<p>They say that on quiet evenings, when the first star lights up over Polissia, a small wonder happens. Lucky settles between Kalima's humps, Max lies down at her feet, and all three look to the west, towards the Carpathians.</p>
-<p>And at the edge of the forest stands Vasylisk with his lantern, looking the same way.</p>
-<p>There, beyond the forests and rivers, the Caravan Routes of Ukraine begin.</p>
-<p>And one day a caravan will walk them. It will carry letters with a light step from Ukraine to the whole world.</p>
-<p>Vasylisk will raise his lantern, and the mist will part.</p>
-<p>And every letter will arrive.</p>
-</div>
-<div class="pt" lang="pt">
-<h4>I. A Cidade Que Sussurrava</h4>
-<p>Há muito, muito tempo, ou talvez há bem pouco, pois os contos não gostam de datas exatas, iam dois amigos por Kiev. Era um dia normal: os carros faziam barulho, as pessoas tinham pressa, os pombos repartiam migalhas no passeio. Mas as cidades antigas sabem falar. Só que não com palavras, e sim com sinais. E naquele dia Kiev decidiu falar.</p>
-<p>Dizem que uma vez em cada cem anos uma cidade tem um dia em que escolhe a quem confiar o seu segredo. Não grita nem chama. Limita-se a dispor sinais pelo caminho, como pedras para atravessar um ribeiro, e fica a ver quem repara.</p>
-<h4>II. O Primeiro Sinal: uma Canção</h4>
-<p>O primeiro sinal foi uma canção. De repente, no telemóvel, começou a tocar uma canção sobre o «Camel» de um soldado. Os amigos não a tinham escolhido; começou sozinha, como se alguém invisível tivesse carregado no botão. E enquanto tocava, o vento na rua calou-se e as folhas das árvores ficaram imóveis, como se também escutassem.</p>
-<h4>III. O Segundo Sinal: um Maço</h4>
-<p>O segundo sinal foi um maço de cigarros. Um dos amigos tirou-o do bolso, e dele olhou para ambos um camelo. Uma imagem vulgar, que milhões de pessoas já viram. Mas naquele instante o camelo pareceu piscar os olhos. O amigo até esfregou os seus.</p>
-<p>— Foi impressão minha — disse ele.</p>
-<p>— Talvez — respondeu o outro. Mas ambos guardaram aquilo na memória.</p>
-<h4>IV. O Terceiro Sinal: Dois Pensamentos</h4>
-<p>O terceiro sinal esperava-os junto a um jardim de infância. Ali, atrás da cerca, estava um camelo em tamanho real. De madeira, pintado, daqueles que as crianças montam e que os adultos há muito esqueceram. Mas este camelo tinha duas bossas.</p>
-<p>Os amigos pararam. Por alguma razão, não conseguiam passar adiante.</p>
-<p>— Duas bossas — disse um. — Como dois pensamentos.</p>
-<p>— Que um dia se juntarão num só — concluiu o outro.</p>
-<p>E ambos estremeceram: nenhum deles sabia de onde tinham vindo aquelas palavras. Como se as tivesse dito o próprio camelo.</p>
-<h4>V. O Quarto Sinal: a Casa</h4>
-<p>E à noite, quando o dia já estava quase no fim e tudo parecia simples coincidência, os amigos chegaram a casa. Na mesa da cozinha estava um pacote de café, vulgar, comprado há muito. E no pacote, um camelo.</p>
-<p>Estava ali tão tranquilo como se os tivesse esperado o dia inteiro. Como se tivesse sido ele a espalhar todos os sinais pela cidade e agora verificasse apenas se tinham chegado ao fim.</p>
-<p>— Quatro sinais num só dia — disse um.</p>
-<p>— Isso não acontece — respondeu o outro.</p>
-<p>— Acontece — sussurrou o vento à janela. — Quando o caminho já escolheu quem o há de percorrer.</p>
-<p>Esse pacote, dizem, ainda hoje está guardado. Pelo sim, pelo não. Não vá o camelo querer dizer mais alguma coisa.</p>
-<p>E nesse mesmo minuto, longe de Kiev, na Polésia, ergueu a cabeça Vasylisk, o guardião daquela terra. Esperava por aquela noite há mais tempo do que um pinheiro leva a crescer.</p>
-<p>— Ouviram — disse ele à floresta. — Agora preparem-se. Vêm ter connosco.</p>
-<p>E acendeu a lanterna.</p>
-<h4>VI. A Estrela a Ocidente</h4>
-<p>E muito, muito longe, onde a estepe se encontra com o céu e a erva cheira a absinto e a vento, vivia uma camela branca. Tinha o pelo como a primeira neve e os olhos como dois lagos escuros em que se refletem as estrelas.</p>
-<p>Todas as noites olhava para o céu. E uma vez reparou que uma estrela se deslocava devagar, muito devagar, para ocidente. Para onde há florestas, campos e rios que ela nunca vira.</p>
-<p>Os velhos camelos, que tinham visto na vida centenas de caravanas, diziam assim: «Se uma estrela se move, é porque algures na terra duas pessoas pediram o mesmo desejo. Segue-a. Já estão à tua espera.»</p>
-<p>Chamava-se Kalima.</p>
-<h4>VII. O Longo Caminho</h4>
-<p>Longo foi o seu caminho. Atravessou ventos que tentavam fazê-la voltar para trás e névoas em que se perdiam todos os trilhos. Mas a estrela pendia todas as noites à sua frente e guiava-a, como uma lanterna na mão de um guia invisível.</p>
-<p>Dizem que, numa noite particularmente escura, a estrela desceu tanto que lhe tocou na testa. E desde então arde na testa de Kalima uma pequena luz. De dia não se vê, mas à noite, a quem se aproxima muito devagarinho, é possível senti-la.</p>
-<h4>VIII. Um Campo na Polésia</h4>
-<p>E eis que um dia, ao amanhecer, Kalima pisou a terra da Polésia. Trouxeram-na diretamente para um campo rodeado de árvores. Cheirava a erva, a chuva e a mais alguma coisa, familiar, embora ela nunca ali tivesse estado. A estrela sobre o campo parou, piscou uma última vez e tornou-se uma estrela comum, como todas as outras.</p>
-<h4>IX. O Guardião da Polésia</h4>
-<p>A névoa abriu-se como uma cortina, e ao encontro de Kalima veio Vasylisk. Trazia na mão uma lanterna, e ela ardia com a mesma luz da sua estrela.</p>
-<p>Era ele o mais importante ali. Não porque desse ordens, mas porque protegia. Cada árvore conhecia os seus passos, cada ribeiro a sua voz. Em terras alheias dizem que o olhar do basilisco transforma em pedra. Mas na Polésia só o mal se torna pedra diante dele.</p>
-<p>— Caminhaste muito tempo — disse Vasylisk.</p>
-<p>— Iluminaste muito tempo — respondeu Kalima.</p>
-<p>Ele pousou-lhe a palma da mão na testa, onde ardia a pequena luz, e disse, para que toda a floresta ouvisse:</p>
-<p>— É dos nossos.</p>
-<p>E a floresta não esqueceu. Desde esse dia os lobos passavam ao largo do campo, as trovoadas desviavam-se para o rio distante, e à noite a névoa cobria Kalima como um cobertor. E as pessoas ao seu lado sentiam-se em paz, embora ninguém naquelas terras soubesse ainda como se vive com camelos. Vasylisk estava por perto. E sob o seu olhar tudo se resolvia por si, como se sempre tivesse sido assim.</p>
-<h4>X. O Cão</h4>
-<p>Da erva alta ergueu-se o cão Max. Deu a volta a Kalima, devagar, como se dá a volta àquilo que se quer lembrar para sempre. Cheirou-lhe o macio pelo branco. E sentou-se ao lado dela. Tão perto como só nos sentamos junto dos nossos.</p>
-<p>Depois olhou para Vasylisk, como se perguntasse.</p>
-<p>— Sim — acenou ele. — Agora é esta a tua família. Protege-a.</p>
-<p>E Max passou a protegê-la.</p>
-<h4>XI. O Corvo</h4>
-<p>E depois apareceu Lucky. Uma cria muito pequena, negra, despenteada, de olhos enormes. Max deitou-se ao seu lado e não o largava nem de dia nem de noite. Assim ganhou o corvo um irmão.</p>
-<p>A cria foi crescendo. E uma manhã Vasylisk ergueu a palma da mão para o céu e disse:</p>
-<p>— Chegou a hora.</p>
-<p>E sobre o campo começou a girar uma sombra negra.</p>
-<p>Era o corvo Lucky. Jovem, curioso, com olhos em que se refletia o céu inteiro. Deu três voltas sobre as bossas de Kalima, como se verificasse se ela era verdadeira ou se a tinha sonhado. E depois pousou mesmo entre as bossas, como num trono há muito preparado para ele.</p>
-<p>— Vieste de um conto? — perguntou.</p>
-<p>— Não — respondeu Kalima. — Vim para que o conto comece.</p>
-<h4>XII. Os Três e as Pessoas</h4>
-<p>Assim passaram a ser três. A camela, que não teme nem o frio nem o calor. O cão, que nunca abandona os seus. E o corvo, que sabe voar até onde não chega nenhuma estrada.</p>
-<p>E, ao lado, as pessoas. Aqueles mesmos dois que um dia acreditaram em quatro sinais. Os seus dois pensamentos juntaram-se de facto num só: que nesta terra vivessem camelos e caminhassem caravanas.</p>
-<p>E o terceiro, Vasylisk. Aquele que acendeu a lanterna antes de eles se porem a caminho. Três animais e três pessoas. A Polésia contou-os e ficou contente.</p>
-<h4>XIII. O Anoitecer</h4>
-<p>Dizem que, nas noites tranquilas, quando se acende sobre a Polésia a primeira estrela, acontece um pequeno milagre. Lucky pousa entre as bossas de Kalima, Max deita-se a seus pés, e os três olham para ocidente, na direção dos Cárpatos.</p>
-<p>E na orla da floresta está Vasylisk com a lanterna, a olhar na mesma direção.</p>
-<p>Lá, para além das florestas e dos rios, começam as Rotas de Caravanas da Ucrânia.</p>
-<p>E um dia seguirá por elas uma caravana. Levará cartas, com passo leve, da Ucrânia para o mundo inteiro.</p>
-<p>Vasylisk erguerá a lanterna, e a névoa abrir-se-á.</p>
-<p>E cada carta chegará.</p>
-</div>
 </div>
 </details>
 <div class="dirs" id="tales-list">
-<div class="dir"><h3><span class="u">Наступна казка вже в дорозі</span><span class="r">Следующая сказка уже в пути</span><span class="e">The next tale is on its way</span><span class="pt">O próximo conto já vem a caminho</span></h3><p><span class="u">Нові казки з'являтимуться тут одна за одною. Заходьте частіше!</span><span class="r">Новые сказки будут появляться здесь одна за другой. Заходите почаще!</span><span class="e">New tales will appear here one by one. Come back soon!</span><span class="pt">Novos contos vão aparecer aqui, um após outro. Volte mais vezes!</span></p></div>
+<div class="dir"><h3><span class="u">Наступна казка вже в дорозі</span></h3><p><span class="u">Нові казки з'являтимуться тут одна за одною. Заходьте частіше!</span></p></div>
 </div>
-<h3 id="contact" style="margin-top:48px"><span class="u">Контакти — стежте за Калімою</span><span class="r">Контакты — следите за Калимой</span><span class="e">Contact: follow Kalima</span><span class="pt">Contactos: siga a Kalima</span></h3>
+<h3 id="contact" style="margin-top:48px"><span class="u">Контакти — стежте за Калімою</span></h3>
 <div class="cont">
-<a href="https://www.tiktok.com/@ya.kalima"><b>TikTok @ya.kalima</b><span><span class="u">Сторінка Каліми</span><span class="r">Страница Калимы</span><span class="e">Kalima's own page</span><span class="pt">A página da Kalima</span></span></a>
-<a href="https://www.youtube.com/@WeAreHappy3"><b>YouTube @WeAreHappy3</b><span><span class="u">Відео з ферми</span><span class="r">Видео с фермы</span><span class="e">Videos from the farm</span><span class="pt">Vídeos da quinta</span></span></a>
-<a href="https://www.tiktok.com/@maks_lucky"><b>TikTok @maks_lucky</b><span><span class="u">Ворон Лакі й пес Макс</span><span class="r">Ворон Лаки и пёс Макс</span><span class="e">Lucky the raven and Max the dog</span><span class="pt">O corvo Lucky e o cão Max</span></span></a>
+<a href="https://www.tiktok.com/@ya.kalima"><b>TikTok @ya.kalima</b><span><span class="u">Сторінка Каліми</span></span></a>
+<a href="https://www.youtube.com/@WeAreHappy3"><b>YouTube @WeAreHappy3</b><span><span class="u">Відео з ферми</span></span></a>
+<a href="https://www.tiktok.com/@maks_lucky"><b>TikTok @maks_lucky</b><span><span class="u">Ворон Лакі й пес Макс</span></span></a>
 </div>
 
 <div class="proj" id="press" style="margin-top:48px">
-<h3><span class="u">Для ЗМІ</span><span class="r">Для СМИ</span><span class="e">For the press</span><span class="pt">Para a imprensa</span></h3>
-<p><span class="u"><b>Коротко про нас.</b> «Верблюдівництво України» — проєкт Максима Краснокутського і Руслана Скорохода, які створюють в Україні нову галузь — верблюдівництво — і ведуть науково-дослідну роботу з синтезу ворона, собаки й верблюда під наглядом людини. Усе почалося з двогорбої верблюдиці Каліми, яку привезли просто в поле на Поліссі. Далі — проєкти «Караванні шляхи України» (подорож на верблюдах до Карпат) і «Верблюжа пошта».</span><span class="r"><b>Коротко о нас.</b> «Верблюдівництво України» (Верблюдоводство Украины) — проект Максима Краснокутского и Руслана Скорохода, которые создают в Украине новую отрасль — верблюдоводство — и ведут научно-исследовательскую работу по синтезу ворона, собаки и верблюда под наблюдением человека. Всё началось с двугорбой верблюдицы Калимы, которую привезли прямо в поле на Полесье. Дальше — проекты «Караванные пути Украины» (путешествие на верблюдах в Карпаты) и «Верблюжья почта».</span><span class="e"><b>In brief.</b> «Верблюдівництво України» (Camel Farming in Ukraine) is a project by Maxim Krasnokutskyi and Ruslan Skorokhod, who are building a new industry in Ukraine, camel farming, and doing research on a synthesis of raven, dog and camel under human supervision. It all began with Kalima, a Bactrian camel brought straight into a field in Polissia. Next come the Caravan Routes of Ukraine (a camel journey to the Carpathians) and the Camel Post.</span><span class="pt"><b>Em resumo.</b> «Верблюдівництво України» (Criação de Camelos da Ucrânia) é um projeto de Maksym Krasnokutskyi e Ruslan Skorokhod, que estão a criar na Ucrânia um novo setor, a criação de camelos, e a investigar a síntese de corvo, cão e camelo sob supervisão humana. Tudo começou com a Kalima, uma camela-bactriana trazida diretamente para um campo na Polésia. Seguem-se as Rotas de Caravanas da Ucrânia (uma viagem de camelo até aos Cárpatos) e o Correio de Camelo.</span></p>
-<p><span class="u"><b>Фото для публікацій</b> (можна використовувати з посиланням на camel.in.ua):</span><span class="r"><b>Фото для публикаций</b> (можно использовать со ссылкой на camel.in.ua):</span><span class="e"><b>Photos for publication</b> (free to use with a credit to camel.in.ua):</span><span class="pt"><b>Fotos para publicação</b> (utilização livre com menção a camel.in.ua):</span></p>
+<h3><span class="u">Для ЗМІ</span></h3>
+<p><span class="u"><b>Коротко про нас.</b> «Верблюдівництво України» — проєкт Максима Краснокутського і Руслана Скорохода, які створюють в Україні нову галузь — верблюдівництво — і ведуть науково-дослідну роботу з синтезу ворона, собаки й верблюда під наглядом людини. Усе почалося з двогорбої верблюдиці Каліми, яку привезли просто в поле на Поліссі. Далі — проєкти «Караванні шляхи України» (подорож на верблюдах до Карпат) і «Верблюжа пошта».</span></p>
+<p><span class="u"><b>Фото для публікацій</b> (можна використовувати з посиланням на camel.in.ua):</span></p>
 <p>
-<a class="btn alt" href="team.jpg" download><span class="u">Максим і Руслан з Калімою</span><span class="r">Максим и Руслан с Калимой</span><span class="e">Maxim and Ruslan with Kalima</span><span class="pt">Maksym e Ruslan com a Kalima</span></a>
-<a class="btn alt" href="lucky-landing.jpg" download><span class="u">Лакі, Каліма і Макс</span><span class="r">Лаки, Калима и Макс</span><span class="e">Lucky, Kalima and Max</span><span class="pt">Lucky, Kalima e Max</span></a>
-<a class="btn alt" href="family-young.jpg" download><span class="u">Каліма і Макс біля огорожі</span><span class="r">Калима и Макс у ограды</span><span class="e">Kalima and Max by the fence</span><span class="pt">Kalima e Max junto à cerca</span></a>
-<a class="btn alt" href="kalima1.jpg" download><span class="u">Каліма крупним планом</span><span class="r">Калима крупным планом</span><span class="e">Kalima close-up</span><span class="pt">Kalima em grande plano</span></a>
+<a class="btn alt" href="/team.jpg" download><span class="u">Максим і Руслан з Калімою</span></a>
+<a class="btn alt" href="/lucky-landing.jpg" download><span class="u">Лакі, Каліма і Макс</span></a>
+<a class="btn alt" href="/family-young.jpg" download><span class="u">Каліма і Макс біля огорожі</span></a>
+<a class="btn alt" href="/kalima1.jpg" download><span class="u">Каліма крупним планом</span></a>
 </p>
-<p style="margin-top:16px"><span class="u">Більше про історію галузі — у статті Вікіпедії </span><span class="r">Больше об истории отрасли — в статье Википедии </span><span class="e">More on the history of the industry in the Wikipedia article </span><span class="pt">Mais sobre a história do setor no artigo da Wikipédia </span><a href="https://uk.wikipedia.org/wiki/Верблюдівництво_України">«Верблюдівництво України»</a>.</p>
-<p class="note"><span class="u">Щодо інтерв'ю та зйомок пишіть нам на будь-яку зі сторінок вище.</span><span class="r">По поводу интервью и съёмок пишите нам на любую из страниц выше.</span><span class="e">For interviews and filming, message us on any of the pages above.</span><span class="pt">Para entrevistas e filmagens, escreva-nos em qualquer uma das páginas acima.</span></p>
+<p style="margin-top:16px"><span class="u">Більше про історію галузі — у статті Вікіпедії </span><a href="https://uk.wikipedia.org/wiki/Верблюдівництво_України">«Верблюдівництво України»</a>.</p>
+<p class="note"><span class="u">Щодо інтерв'ю та зйомок пишіть нам на будь-яку зі сторінок вище.</span></p>
 </div>
 </div></section>
 
 </main>
 
-<footer><div class="w">© camel.in.ua · <span class="u">Верблюдівництво України</span><span class="r">Верблюдоводство Украины</span><span class="e">Camel farming in Ukraine</span><span class="pt">Criação de Camelos da Ucrânia</span></div></footer>
+<footer><div class="w">© camel.in.ua · <span class="u">Верблюдівництво України</span></div></footer>
 
 <dialog class="lb" id="lb" aria-label="Фото">
 <button class="x" type="button" data-t="close">×</button>
@@ -936,21 +490,17 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 
 <script>
 {
-const btns=[...document.querySelectorAll('#m-lang button')];
-const titles={uk:'Верблюдівництво України',ru:'Верблюдоводство Украины',en:'Camel farming in Ukraine',pt:'Criação de Camelos da Ucrânia'};
+const btns=[...document.querySelectorAll('#m-lang a')];
 const pages=[...document.querySelectorAll('main section')].map(s=>s.id);
-function lang(l){document.body.className=l==='uk'?'':l;document.documentElement.lang=l;document.title=titles[l];btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false'));document.getElementById('c-lang').textContent=l==='uk'?'UA':l.toUpperCase()}
 function show(){let id=(location.hash||'#home').slice(1);let target=null;if(!pages.includes(id)){const el=document.getElementById(id);const sec=el&&el.closest('main section');if(sec){target=el;id=sec.id}else id='home'}document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(target)target.scrollIntoView({block:'start'});else window.scrollTo(0,0)}
 const lbtn=document.getElementById('lb-lang'),menu=document.getElementById('m-lang');
 function openMenu(o){menu.hidden=!o;lbtn.setAttribute('aria-expanded',o?'true':'false')}
 lbtn.addEventListener('click',()=>openMenu(menu.hidden));
 document.addEventListener('click',e=>{if(!e.target.closest('.lang'))openMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){openMenu(false);lbtn.focus()}});
-btns.forEach(b=>b.addEventListener('click',()=>{lang(b.dataset.l);try{localStorage.setItem('lang-choice',b.dataset.l)}catch(e){}openMenu(false);lbtn.focus()}));
+btns.forEach(b=>b.addEventListener('click',()=>{try{localStorage.setItem('lang-choice',b.dataset.l)}catch(e){}b.href=b.getAttribute('href').split('#')[0]+location.hash}));
 window.addEventListener('hashchange',show);
-let s='';try{s=localStorage.getItem('lang-choice')||''}catch(e){}
-if(!titles[s]){if(/bot|crawl|spider/i.test(navigator.userAgent))s='uk';else s=(navigator.languages||[navigator.language||'']).map(x=>x.slice(0,2).toLowerCase()).find(x=>titles[x])||'en'}
-lang(s);show();
+show();
 }
 {
 const lb=document.getElementById('lb'),im=lb.querySelector('img'),cap=lb.querySelector('p'),cnt=lb.querySelector('.cnt');
@@ -971,7 +521,6 @@ lb.addEventListener('click',e=>{if(e.target===lb)lbClose()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(i-1);else if(e.key==='ArrowRight')go(i+1);else if(e.key==='Escape'&&!lb.close){lbClose()}});
 let x0=null;lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
 lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?i+1:i-1);x0=null});
-document.querySelectorAll('#m-lang button').forEach(b=>b.addEventListener('click',()=>{label();if(lb.open)cap.textContent=capText(figs[i])}));
 label();
 }
 </script>
