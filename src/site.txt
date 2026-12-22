@@ -296,23 +296,23 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Другим прибіг пес Макс. Обнюхав місце, де вчора була дорога, сів і гавкнув. Один раз. Це означало: «Лакі має рацію».</p>
 <p>Третім із лісу вийшов Василіск, хранитель Полісся. Він був тут найголовнішим: при ньому сосни стояли рівніше, а вовки прикидалися зайцями. Василіск присів, помацав землю і знайшов слід. Величезний чобіт. П'ятою вперед.</p>
 <p>— Кепські справи, — сказав він. — Це Бездорожник.</p>
-<h4>II. Рік на все</h4>
+<h4>II. Легкий план</h4>
 <p>— Хто-хто? — спитав Максим, господар воріт. Він щойно прокинувся і тримав кухоль кави.</p>
 <p>— Злодій. Згортає дороги, як килими, і пхає в мішок. А ходить задом наперед, щоб його шукали не там.</p>
 <p>— І навіщо йому стільки доріг?</p>
-<p>— Щоб ніхто нікуди не дійшов. Ні гість, ні лист, ні караван.</p>
+<p>— А цього ніхто не знає, — сказав Василіск. — Ніхто його не питав. Але без дороги не дійде ні гість, ні лист, ні караван.</p>
 <p>Усі подивилися на Каліму. Біла верблюдиця стояла біля огорожі й чекала. Вона давно відчувала, що десь на світі є верблюд, який має до неї прийти. Тільки йти йому тепер не було по чому.</p>
 <p>Каліма зітхнула. З Максима здуло шапку.</p>
 <p>— А повернути дорогу можна? — спитав Миролюб. Його звали Скороходом, бо він бігав швидше, ніж люди встигали сказати «куди?».</p>
-<p>— Можна, — відповів Василіск. — Запали вогонь на одному краю землі, а з другого приведи верблюда. Пройде караван через увесь світ, і всі дороги в мішку прокинуться. Але в тебе лише рік. За рік, у найдовшу ніч, Бездорожник повернеться.</p>
+<p>— Можна, — відповів Василіск. — Запали вогонь на одному краю землі, а з другого приведи верблюда. Пройде караван через увесь світ, і всі дороги в мішку прокинуться. Тільки май на увазі: Бездорожник іще повернеться.</p>
 <p>— По що? Дорогу ж він уже вкрав.</p>
 <p>Василіск помовчав.</p>
-<p>— По ліхтар біля воріт. Згасне ліхтар, і сюди більше ніхто не знайде шляху. Ніколи.</p>
+<p>— По ліхтар біля воріт. Дуже вже він йому сподобався.</p>
 <p>Він уклав Миролюбові в руку вузлик із жменею поліської землі.</p>
-<p>— Стане гарячим — значить, злодій поруч. Біжи.</p>
-<p>Останнє слово Миролюб почув уже за лісом.</p>
+<p>— Стане гарячим — значить, злодій поруч. Ну, легкою ходою!</p>
+<p>Останні слова Миролюб почув уже за лісом.</p>
 <h4>III. Пан у сірому пальті</h4>
-<p>До Португалії він добіг за дев'ять днів і чотири пари черевиків.</p>
+<p>До Португалії він добіг легко. Тільки стоптав чотири пари черевиків.</p>
 <p>У Назаре, де кінчається земля і хвилі бувають вищі за дзвіниці, Миролюб склав вогнище і черкнув сірником. Вітер його задув. Другий теж. Третій був останнім, і його задув не вітер.</p>
 <p>— Яка прикрість, — сказав хтось за спиною. — Вогнику не бажаєте?</p>
 <p>Там стояв ввічливий пан у сірому пальті, з великим мішком. У руці в нього горіла свічка.</p>
@@ -329,14 +329,14 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— До Гобі, — зрозумів Миролюб. — Він хоче встигнути туди раніше за мене!</p>
 <h4>IV. Верблюд, який з'їв мапу</h4>
 <p>У пустелі Гобі Миролюб знайшов старого караванника і сказав з порога:</p>
-<p>— Навчіть мене водити каравани. Тільки швидко.</p>
+<p>— Навчіть мене водити каравани. Це легко?</p>
 <p>Старий засміявся так, що з юрти посипався пісок.</p>
-<p>— Швидко вчаться тільки падати з верблюда. І караван не ведуть. З ним ідуть. Запам'ятай чотири речі.</p>
+<p>— Найлегше — падати з верблюда. А караван не ведуть. З ним ідуть. Запам'ятай чотири речі.</p>
 <p>У верблюда вчися терпіння. Він не поспішає, тому й приходить.</p>
 <p>У ворона вчися дивитися згори. Тоді побачиш те, чого не видно під носом.</p>
 <p>У пса вчися вірності. Пам'ятай, хто береже твоє місце. Тобі є куди повернутися.</p>
 <p>А в кота вчися свободи. Іди своїм шляхом і завжди повертайся.</p>
-<p>Майже рік Миролюб учився. Упав із верблюда сорок один раз. На сорок другий верблюд упав сам, від подиву.</p>
+<p>І Миролюб почав учитися. Упав із верблюда сорок один раз. На сорок другий верблюд упав сам, від подиву.</p>
 <p>Лишалося знайти того самого, для Каліми. Старий показав йому сильних, швидких, красивих. Миролюб розстелив на піску мапу, щоб прикинути шлях додому, і замислився.</p>
 <p>Ззаду захрумтіло.</p>
 <p>Молодий світлий верблюд із нахабними очима дожовував Монголію. Потім з'їв Кавказ, прицмокнув і проковтнув усю Європу разом із Назаре.</p>
@@ -344,19 +344,19 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Твій верблюд, — сказав старий. — Тепер він один знає дорогу. Доведеться йти за ним.</p>
 <p>Верблюд розвернувся і закрокував на захід. Навіть не озирнувся.</p>
 <h4>V. Погоня</h4>
-<p>На третій тиждень вузлик став гарячим.</p>
+<p>І тут вузлик став гарячим.</p>
 <p>Миролюб обернувся і похолов. Дорога за ними згорталася. Сама, із шурхотом, як килим. А позаду сувою, задом наперед, підстрибом мчав Бездорожник і реготав.</p>
 <p>— Біжімо!</p>
-<p>Вони бігли через перевал, і перевал зникав за ними. Влетіли на міст, і міст скрутився в трубочку, щойно верблюд прибрав із нього хвіст. Попереду було провалля. Ззаду — злодій. До найдовшої ночі лишалося дванадцять днів.</p>
+<p>Вони бігли через перевал, і перевал зникав за ними. Влетіли на міст, і міст скрутився в трубочку, щойно верблюд прибрав із нього хвіст. Попереду було провалля. Ззаду — злодій.</p>
 <p>«Дивися згори», — згадав Миролюб. Виліз верблюдові на горб і побачив: злодій же біжить спиною вперед! Він не бачить їх самих. Він бачить лише сліди.</p>
 <p>Миролюб скинув черевики і взув їх задом наперед. Потім стягнув із тюка чотири повстяні чоботи і взув верблюда, теж п'ятами вперед.</p>
 <p>— Мовчи, — шепнув він. Верблюд і так мовчав: образився.</p>
 <p>Вони тихо зайшли за скелю. Бездорожник домчав до провалля, подивився на сліди, почухав потилицю і помчав у другий бік. Аж до Китаю.</p>
-<p>Уперше за тисячу років злодія обдурили його ж фокусом.</p>
-<h4>VI. Найдовша ніч</h4>
-<p>А на Поліссі настала та сама ніч.</p>
-<p>Рік минув. Звісток не було. Максим запалив біля воріт ліхтар. Каліма стояла поруч і не відриваючись дивилася на схід. Василіск іще звечора пішов у ліс і пропав.</p>
-<p>Перед самою північчю Лакі раптом злетів на дах і закричав:</p>
+<p>Уперше в житті злодія обдурили його ж фокусом.</p>
+<h4>VI. Стук у ворота</h4>
+<p>А на Поліссі був тихий вечір.</p>
+<p>Максим запалив біля воріт ліхтар. Каліма стояла поруч і не відриваючись дивилася на схід. Василіск пішов у ліс і кудись подівся.</p>
+<p>Раптом Лакі злетів на дах і закричав:</p>
 <p>— Лакушка! Лакушка!</p>
 <p>— Тихше ти, — сказав Максим. — Нікого ж немає.</p>
 <p>І тут у ворота постукали.</p>
@@ -366,7 +366,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Дійшов! — зрадів Максим і схопився за засув.</p>
 <p>Макс ліг упоперек воріт і загарчав.</p>
 <p>— Ти чого, це ж свої!</p>
-<p>Макс не зрушив із місця. Від гостя пахло всіма дорогами світу, але жодною — додому.</p>
+<p>Макс не зрушив із місця. Від гостя пахло сотнею доріг, і жодною — доброю.</p>
 <p>Тоді до шпарки підійшла Каліма. Оглянула красеня-верблюда. Принюхалася. Набрала повітря…</p>
 <p>І плюнула.</p>
 <p>Точнісінько в сіре пальто. Красень-верблюд здригнувся, склався навпіл і виявився старим килимом на чотирьох палицях.</p>
@@ -377,32 +377,58 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Ліхтар згас.</p>
 <h4>VII. Свій</h4>
 <p>Стало так темно, що не видно було навіть темряви.</p>
-<p>— Ось і все, — захихотів Бездорожник. — Ніхто сюди більше не прийде. Ніколи!</p>
-<p>— Чому ж ніхто? — сказав спокійний голос. — Я ось прийшов.</p>
+<p>— Ось і все, — захихотів Бездорожник. — Тепер туди ніхто не піде!</p>
+<p>— Куди це — туди? — спитав спокійний голос.</p>
 <p>Злодій завмер. Цей голос знав кожен, хто хоч раз замишляв на Поліссі лихе. Кажуть, від погляду Василіска кам'яніє лише зло. Добрій людині від нього нічого не буде, хіба що соромно за двійки.</p>
 <p>— А я на тебе не подивлюся! — крикнув Бездорожник і замружився. — Я хитрий! Я спиною піду!</p>
 <p>І пішов, як звик: задом наперед. Крок, другий, третій. Уперся в щось. Обернувся глянути, що там.</p>
 <p>Там стояв Василіск.</p>
-<p>Хрусь.</p>
-<p>На роздоріжжі біля лісу з'явився великий сірий камінь. У пальті й із простягнутою рукою.</p>
-<p>— Але ліхтар же згас, — прошепотів Максим. — Як вони нас знайдуть?</p>
+<p>Подивився йому просто в очі. Усі затамували подих: зараз буде хрусь!</p>
+<p>А хрусь не було.</p>
+<p>Бездорожник обережно помацав себе. Ніс теплий. Вуха теплі.</p>
+<p>— А чому я не кам'яний? — здивувався він.</p>
+<p>— Бо кам'яніє лише зло, — сказав Василіск. — А ти не зло. Розповідай.</p>
+<p>Бездорожник зняв капелюха і зітхнув.</p>
+<p>— Та я ж ваш друг, — сказав він. — Я погані дороги ховаю. Ту, від ваших воріт, болото підмило. Ви б пішли нею і загрузли по самі вуха. От я її і згорнув.</p>
+<p>— А міст? — спитав Василіск. Він знав про все.</p>
+<p>— Трухлявий.</p>
+<p>— А перевал?</p>
+<p>— Сипався.</p>
+<p>— А навіщо задом наперед ходиш?</p>
+<p>— Щоб ніхто моїм слідом туди не пішов.</p>
+<p>— А килим замість верблюда?</p>
+<p>Бездорожник почервонів.</p>
+<p>— Незручно було в гості з порожніми руками.</p>
+<p>— Чому ж ти одразу не сказав? — здивувався Максим.</p>
+<p>— Так ніхто ж не питав.</p>
+<p>Усі помовчали. Навіть Лакі.</p>
+<p>— То це ти весь час нас беріг, — сказав Василіск. — Наш янгол-охоронець.</p>
+<p>— Та який з мене янгол, — знітився Бездорожник. — Крил немає, самий мішок.</p>
+<p>— Стривай, — схаменувся Максим. — А ліхтар навіщо задмухнув?</p>
+<p>— Він світив просто на болото. Ваші пішли б на світло. А так підуть на голос. Кличте!</p>
 <p>І тут Каліма підняла голову і закричала. Вона ніколи раніше не кричала. Крик пролетів над полем, над лісом, над усіма дорогами, які щойно повернулися додому.</p>
 <p>Тиша.</p>
 <p>Лакі повернув голову на схід. Тільки потім підняв вуха Макс.</p>
 <p>Далеко-далеко дзенькнув дзвіночок.</p>
-<p>За годину з темряви вийшов чоловік у черевиках задом наперед. А за ним — світлий верблюд у повстяних чоботях, із нахабними очима. Дорогу йому заступив Василіск. Подивився просто в очі, довго і суворо. Верблюд не злякався і не відвернувся. Він гикнув, і з рота в нього випав ріжечок мапи. З написом «Полісся».</p>
+<p>І ось із темряви вийшов чоловік у черевиках задом наперед. А за ним — світлий верблюд у повстяних чоботях, із нахабними очима. Дорогу йому заступив Василіск. Подивився просто в очі, довго і суворо. Верблюд не злякався і не відвернувся. Він гикнув, і з рота в нього випав ріжечок мапи. З написом «Полісся».</p>
 <p>— Свій, — сказав Василіск, хранитель краю.</p>
 <p>І пропустив. А Максим відчинив ворота.</p>
 <p>Каліма підійшла до гостя. Оглянула його. Принюхалася. Набрала повітря…</p>
 <p>Усі пригнулися.</p>
 <p>І не плюнула. Це було кохання.</p>
+<p>А Бездорожник стояв осторонь і м'яв капелюха.</p>
+<p>— Ну, я піду, — сказав він. — Там ще одна погана дорога, треба сховати.</p>
+<p>— Погані дороги не ховають, — сказав Василіск. — Їх лагодять. Разом.</p>
+<p>— Разом? — перепитав Бездорожник. Цього слова йому ще ніхто не казав.</p>
+<p>— Свій, — сказав Василіск удруге.</p>
+<p>Лакі сів Бездорожникові на капелюх і крикнув: «Лакушка!» Цього разу це означало: «Ласкаво просимо!»</p>
 <h4>VIII. Два вогні</h4>
-<p>Ліхтар запалили знову. А навесні караван пішов далі: через Карпати, через усю Європу, до океану. Туди, де в Назаре весь цей час горів вогонь і діти по черзі підкидали в нього дрова.</p>
+<p>Ліхтар запалили знову. А караван відпочив і пішов далі: через Карпати, через усю Європу, до океану. Туди, де в Назаре весь цей час горів вогонь і діти по черзі підкидали в нього дрова.</p>
 <p>Каліма вийшла з Полісся гарячим вітром. У південних країнах такий вітер звуть calima. А біля океану лягла на пісок і стала calma — спокоєм. Одна літера загубилася дорогою. Верблюд, найімовірніше, з'їв.</p>
 <p>Відтоді горять два вогні: один біля моря, другий біля воріт на Поліссі. І між ними завжди є дорога.</p>
-<p>А кам'яний Бездорожник так і стоїть на роздоріжжі. Простягнута рука показує подорожнім правильний шлях. Тисячу років крав дороги, а тепер служить дороговказом. Василіск каже, що це справедливо.</p>
-<p>Тільки ось що дивно. Щоранку Лакі сідає на камінь, косує одним оком і кричить: «Лакушка!» А Макс прибігає і бурчить. Учора рука показувала на захід.</p>
-<p>А сьогодні — трішечки лівіше.</p>
+<p>А Бездорожник більше не ховає доріг. Він їх лагодить, і всі йому допомагають: Каліма возить пісок, Макс утоптує, Лакі командує згори. І ходить він тепер носом уперед.</p>
+<p>Тільки ось що дивно. Сьогодні вранці на роздоріжжі стало на одну дорогу більше. Лакі помітив це першим, сів поруч, скосив одне око і закричав: «Лакушка!» А Макс понюхав і забурчав.</p>
+<p>— Не моя, — сказав Бездорожник.</p>
 <p>Кажуть, ця казка спершу була написана. А потім прожита.</p>
 </div>
 <div class="r" lang="ru">
@@ -415,23 +441,23 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Вторым прибежал пёс Макс. Обнюхал место, где вчера была дорога, сел и гавкнул. Один раз. Это значило: «Лаки прав».</p>
 <p>Третьим из леса вышел Василиск, хранитель Полесья. Он был тут самым главным: при нём сосны стояли ровнее, а волки притворялись зайцами. Василиск присел, потрогал землю и нашёл след. Огромный сапог. Пяткой вперёд.</p>
 <p>— Плохо дело, — сказал он. — Это Бездорожник.</p>
-<h4>II. Год на всё</h4>
+<h4>II. Лёгкий план</h4>
 <p>— Кто-кто? — спросил Максим, хозяин ворот. Он только что проснулся и держал кружку кофе.</p>
 <p>— Вор. Сворачивает дороги, как ковры, и суёт в мешок. А ходит задом наперёд, чтобы его искали не там.</p>
 <p>— И зачем ему столько дорог?</p>
-<p>— Чтобы никто никуда не дошёл. Ни гость, ни письмо, ни караван.</p>
+<p>— А этого никто не знает, — сказал Василиск. — Никто его не спрашивал. Но без дороги не дойдёт ни гость, ни письмо, ни караван.</p>
 <p>Все посмотрели на Калиму. Белая верблюдица стояла у ограды и ждала. Она давно чувствовала, что где-то на свете есть верблюд, который должен к ней прийти. Только идти ему теперь было не по чему.</p>
 <p>Калима вздохнула. У Максима сдуло шапку.</p>
 <p>— А вернуть дорогу можно? — спросил Миролюб. Его звали Скороходом, потому что он бегал быстрее, чем люди успевали сказать «куда?».</p>
-<p>— Можно, — ответил Василиск. — Зажги огонь на одном краю земли, а с другого приведи верблюда. Пройдёт караван через весь свет, и все дороги в мешке проснутся. Но у тебя только год. Через год, в самую длинную ночь, Бездорожник вернётся.</p>
+<p>— Можно, — ответил Василиск. — Зажги огонь на одном краю земли, а с другого приведи верблюда. Пройдёт караван через весь свет, и все дороги в мешке проснутся. Только имей в виду: Бездорожник ещё вернётся.</p>
 <p>— За чем? Дорогу-то он уже украл.</p>
 <p>Василиск помолчал.</p>
-<p>— За фонарём у ворот. Погаснет фонарь, и сюда больше никто не найдёт пути. Никогда.</p>
+<p>— За фонарём у ворот. Уж очень он ему понравился.</p>
 <p>Он вложил Миролюбу в руку узелок с горстью полесской земли.</p>
-<p>— Станет горячим — значит, вор рядом. Беги.</p>
-<p>Последнее слово Миролюб услышал уже за лесом.</p>
+<p>— Станет горячим — значит, вор рядом. Ну, лёгкою ходою!</p>
+<p>Последние слова Миролюб услышал уже за лесом.</p>
 <h4>III. Господин в сером пальто</h4>
-<p>До Португалии он добежал за девять дней и четыре пары ботинок.</p>
+<p>До Португалии он добежал легко. Только стоптал четыре пары ботинок.</p>
 <p>В Назаре, где кончается земля и волны бывают выше колоколен, Миролюб сложил очаг и чиркнул спичкой. Ветер её задул. Вторую тоже. Третья была последней, и её задул не ветер.</p>
 <p>— Какая досада, — сказал кто-то за спиной. — Огонька не желаете?</p>
 <p>Там стоял вежливый господин в сером пальто, с большим мешком. В руке у него горела свечка.</p>
@@ -448,14 +474,14 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— В Гоби, — понял Миролюб. — Он хочет успеть туда раньше меня!</p>
 <h4>IV. Верблюд, который съел карту</h4>
 <p>В пустыне Гоби Миролюб нашёл старого караванщика и сказал с порога:</p>
-<p>— Научите меня водить караваны. Только быстро.</p>
+<p>— Научите меня водить караваны. Это легко?</p>
 <p>Старик засмеялся так, что с юрты посыпался песок.</p>
-<p>— Быстро учатся только падать с верблюда. И караван не ведут. С ним идут. Запомни четыре вещи.</p>
+<p>— Легче всего — падать с верблюда. А караван не ведут. С ним идут. Запомни четыре вещи.</p>
 <p>У верблюда учись терпению. Он не спешит, потому и приходит.</p>
 <p>У ворона учись смотреть сверху. Тогда увидишь то, чего не видно под носом.</p>
 <p>У пса учись верности. Помни, кто хранит твоё место. Тебе есть куда вернуться.</p>
 <p>А у кота учись свободе. Иди своим путём и всегда возвращайся.</p>
-<p>Почти год Миролюб учился. Упал с верблюда сорок один раз. На сорок второй верблюд упал сам, от удивления.</p>
+<p>И Миролюб начал учиться. Упал с верблюда сорок один раз. На сорок второй верблюд упал сам, от удивления.</p>
 <p>Оставалось найти того самого, для Калимы. Старик показал ему сильных, быстрых, красивых. Миролюб расстелил на песке карту, чтобы прикинуть путь домой, и задумался.</p>
 <p>Сзади захрустело.</p>
 <p>Молодой светлый верблюд с нахальными глазами дожёвывал Монголию. Потом съел Кавказ, причмокнул и проглотил всю Европу вместе с Назаре.</p>
@@ -463,19 +489,19 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Твой верблюд, — сказал старик. — Теперь он один знает дорогу. Придётся идти за ним.</p>
 <p>Верблюд развернулся и зашагал на запад. Даже не оглянулся.</p>
 <h4>V. Погоня</h4>
-<p>На третью неделю узелок стал горячим.</p>
+<p>И тут узелок стал горячим.</p>
 <p>Миролюб обернулся и похолодел. Дорога за ними сворачивалась. Сама, с шорохом, как ковёр. А позади рулона, задом наперёд, вприпрыжку мчался Бездорожник и хохотал.</p>
 <p>— Бежим!</p>
-<p>Они бежали через перевал, и перевал исчезал за ними. Влетели на мост, и мост скатался в трубочку, едва верблюд убрал с него хвост. Впереди была пропасть. Сзади — вор. До самой длинной ночи оставалось двенадцать дней.</p>
+<p>Они бежали через перевал, и перевал исчезал за ними. Влетели на мост, и мост скатался в трубочку, едва верблюд убрал с него хвост. Впереди была пропасть. Сзади — вор.</p>
 <p>«Смотри сверху», — вспомнил Миролюб. Забрался верблюду на горб и увидел: вор ведь бежит спиной вперёд! Он не видит их самих. Он видит только следы.</p>
 <p>Миролюб снял с себя ботинки и надел задом наперёд. Потом стянул с тюка четыре войлочных сапога, обул верблюда и тоже пятками вперёд.</p>
 <p>— Молчи, — шепнул он. Верблюд и так молчал: обиделся.</p>
 <p>Они тихо ушли за скалу. Бездорожник доскакал до пропасти, посмотрел на следы, почесал затылок и помчался в другую сторону. До самого Китая.</p>
-<p>Впервые за тысячу лет вора провели его же фокусом.</p>
-<h4>VI. Самая длинная ночь</h4>
-<p>А на Полесье наступила та самая ночь.</p>
-<p>Год прошёл. Вестей не было. Максим зажёг у ворот фонарь. Калима стояла рядом и не отрываясь смотрела на восток. Василиск ещё с вечера ушёл в лес и пропал.</p>
-<p>Перед самой полуночью Лаки вдруг взлетел на крышу и заорал:</p>
+<p>Впервые в жизни вора провели его же фокусом.</p>
+<h4>VI. Стук в ворота</h4>
+<p>А на Полесье был тихий вечер.</p>
+<p>Максим зажёг у ворот фонарь. Калима стояла рядом и не отрываясь смотрела на восток. Василиск ушёл в лес и куда-то подевался.</p>
+<p>Вдруг Лаки взлетел на крышу и заорал:</p>
 <p>— Лакушка! Лакушка!</p>
 <p>— Тише ты, — сказал Максим. — Никого же нет.</p>
 <p>И тут в ворота постучали.</p>
@@ -485,7 +511,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Дошёл! — обрадовался Максим и схватился за засов.</p>
 <p>Макс лёг поперёк ворот и зарычал.</p>
 <p>— Ты что, это же свои!</p>
-<p>Макс не сдвинулся. От гостя пахло всеми дорогами мира, но ни одной — домой.</p>
+<p>Макс не сдвинулся. От гостя пахло сотней дорог, и ни одной — хорошей.</p>
 <p>Тогда к щели подошла Калима. Осмотрела красавца-верблюда. Принюхалась. Набрала воздуха…</p>
 <p>И плюнула.</p>
 <p>Точно в серое пальто. Красавец-верблюд дрогнул, сложился пополам и оказался старым ковром на четырёх палках.</p>
@@ -496,32 +522,58 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Фонарь погас.</p>
 <h4>VII. Свой</h4>
 <p>Стало так темно, что не видно было даже темноты.</p>
-<p>— Вот и всё, — хихикнул Бездорожник. — Никто сюда больше не придёт. Никогда!</p>
-<p>— Почему же никто? — сказал спокойный голос. — Я вот пришёл.</p>
+<p>— Вот и всё, — хихикнул Бездорожник. — Теперь туда никто не пойдёт!</p>
+<p>— Куда это — туда? — спросил спокойный голос.</p>
 <p>Вор замер. Этот голос знал каждый, кто хоть раз замышлял на Полесье недоброе. Говорят, от взгляда Василиска каменеет только зло. Доброму человеку от него ничего не будет, разве что стыдно за двойки.</p>
 <p>— А я на тебя не посмотрю! — крикнул Бездорожник и зажмурился. — Я хитрый! Я спиной уйду!</p>
 <p>И пошёл, как привык: задом наперёд. Шаг, другой, третий. Упёрся во что-то. Обернулся глянуть, что там.</p>
 <p>Там стоял Василиск.</p>
-<p>Хрусть.</p>
-<p>На развилке у леса появился большой серый камень. В пальто и с вытянутой рукой.</p>
-<p>— Но фонарь-то погас, — прошептал Максим. — Как же они нас найдут?</p>
+<p>Посмотрел ему прямо в глаза. Все затаили дыхание: сейчас будет хрусть!</p>
+<p>А хрусть не было.</p>
+<p>Бездорожник осторожно потрогал себя. Нос тёплый. Уши тёплые.</p>
+<p>— А почему я не каменный? — удивился он.</p>
+<p>— Потому что каменеет только зло, — сказал Василиск. — А ты не зло. Рассказывай.</p>
+<p>Бездорожник снял шляпу и вздохнул.</p>
+<p>— Да я же ваш друг, — сказал он. — Я плохие дороги прячу. Ту, от ваших ворот, болото подмыло. Вы бы пошли по ней и увязли по самые уши. Вот я её и свернул.</p>
+<p>— А мост? — спросил Василиск. Он знал обо всём.</p>
+<p>— Трухлявый.</p>
+<p>— А перевал?</p>
+<p>— Осыпался.</p>
+<p>— А зачем задом наперёд ходишь?</p>
+<p>— Чтобы никто по моему следу туда не пошёл.</p>
+<p>— А ковёр вместо верблюда?</p>
+<p>Бездорожник покраснел.</p>
+<p>— Неудобно было в гости с пустыми руками.</p>
+<p>— Почему же ты сразу не сказал? — удивился Максим.</p>
+<p>— Так никто же не спрашивал.</p>
+<p>Все помолчали. Даже Лаки.</p>
+<p>— Так это ты всё время нас берёг, — сказал Василиск. — Наш ангел-хранитель.</p>
+<p>— Да какой из меня ангел, — смутился Бездорожник. — Крыльев нет, один мешок.</p>
+<p>— Постой, — спохватился Максим. — А фонарь зачем задул?</p>
+<p>— Он светил прямо на болото. Ваши пошли бы на свет. А так пойдут на голос. Зовите!</p>
 <p>И тут Калима подняла голову и закричала. Она никогда раньше не кричала. Крик пролетел над полем, над лесом, над всеми дорогами, которые только что вернулись домой.</p>
 <p>Тишина.</p>
 <p>Лаки повернул голову на восток. Только потом поднял уши Макс.</p>
 <p>Далеко-далеко звякнул колокольчик.</p>
-<p>Через час из темноты вышел человек в ботинках задом наперёд. А за ним — светлый верблюд в войлочных сапогах, с нахальными глазами. Дорогу ему преградил Василиск. Посмотрел прямо в глаза, долго и строго. Верблюд не испугался и не отвернулся. Он икнул, и изо рта у него выпал уголок карты. С надписью «Полесье».</p>
+<p>И вот из темноты вышел человек в ботинках задом наперёд. А за ним — светлый верблюд в войлочных сапогах, с нахальными глазами. Дорогу ему преградил Василиск. Посмотрел прямо в глаза, долго и строго. Верблюд не испугался и не отвернулся. Он икнул, и изо рта у него выпал уголок карты. С надписью «Полесье».</p>
 <p>— Свой, — сказал Василиск, хранитель края.</p>
 <p>И пропустил. А Максим открыл ворота.</p>
 <p>Калима подошла к гостю. Осмотрела его. Принюхалась. Набрала воздуха…</p>
 <p>Все пригнулись.</p>
 <p>И не плюнула. Это была любовь.</p>
+<p>А Бездорожник стоял в сторонке и мял шляпу.</p>
+<p>— Ну, я пойду, — сказал он. — Там ещё одна плохая дорога, надо спрятать.</p>
+<p>— Плохие дороги не прячут, — сказал Василиск. — Их чинят. Вместе.</p>
+<p>— Вместе? — переспросил Бездорожник. Этого слова ему ещё никто не говорил.</p>
+<p>— Свой, — сказал Василиск во второй раз.</p>
+<p>Лаки сел Бездорожнику на шляпу и крикнул: «Лакушка!» В этот раз это значило: «Добро пожаловать!»</p>
 <h4>VIII. Два огня</h4>
-<p>Фонарь зажгли снова. А весной караван пошёл дальше: через Карпаты, через всю Европу, к океану. Туда, где в Назаре всё это время горел огонь и дети по очереди подбрасывали в него дрова.</p>
+<p>Фонарь зажгли снова. А караван отдохнул и пошёл дальше: через Карпаты, через всю Европу, к океану. Туда, где в Назаре всё это время горел огонь и дети по очереди подбрасывали в него дрова.</p>
 <p>Калима вышла с Полесья горячим ветром. В южных странах такой ветер зовут calima. А у океана легла на песок и стала calma — покоем. Одна буква потерялась по дороге. Верблюд, скорее всего, съел.</p>
 <p>С тех пор горят два огня: один у моря, другой у ворот на Полесье. И между ними всегда есть дорога.</p>
-<p>А каменный Бездорожник так и стоит на развилке. Вытянутая рука показывает путникам верный путь. Тысячу лет воровал дороги, а теперь служит указателем. Василиск говорит, что это справедливо.</p>
-<p>Только вот что странно. Каждое утро Лаки садится на камень, косится одним глазом и кричит: «Лакушка!» А Макс прибегает и ворчит. Вчера рука показывала на запад.</p>
-<p>А сегодня — чуть-чуть левее.</p>
+<p>А Бездорожник больше не прячет дорог. Он их чинит, и все ему помогают: Калима возит песок, Макс утаптывает, Лаки командует сверху. И ходит он теперь носом вперёд.</p>
+<p>Только вот что странно. Сегодня утром на развилке стало на одну дорогу больше. Лаки заметил это первым, сел рядом, скосил один глаз и закричал: «Лакушка!» А Макс понюхал и заворчал.</p>
+<p>— Не моя, — сказал Бездорожник.</p>
 <p>Говорят, эта сказка сначала была написана. А потом прожита.</p>
 </div>
 <div class="e" lang="en">
@@ -534,23 +586,23 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Second came Max the dog. He sniffed the spot where the road had been yesterday, sat down and barked. Once. That meant: “Lucky is right.”</p>
 <p>Third, out of the forest, came Vasylisk, the guardian of Polissia. He was the one in charge here: around him the pines stood up straighter and the wolves pretended to be hares. Vasylisk crouched, touched the ground and found a footprint. An enormous boot. Heel first.</p>
 <p>“This is bad,” he said. “It's the Unroader.”</p>
-<h4>II. One Year for Everything</h4>
+<h4>II. An Easy Plan</h4>
 <p>“The who?” asked Maksym, the keeper of the gate. He had only just woken up and was holding a mug of coffee.</p>
 <p>“A thief. He rolls up roads like carpets and stuffs them in a sack. And he walks backwards, so that people look for him in the wrong place.”</p>
 <p>“What does he want with so many roads?”</p>
-<p>“To make sure no one ever gets anywhere. Not a guest, not a letter, not a caravan.”</p>
+<p>“That, nobody knows,” said Vasylisk. “Nobody ever asked him. But without a road no guest will come, no letter, no caravan.”</p>
 <p>Everyone looked at Kalima. The white camel stood by the fence, waiting. She had long felt that somewhere in the world there was a camel who was meant to come to her. Only now he had nothing to walk on.</p>
 <p>Kalima sighed. It blew Maksym's hat off.</p>
 <p>“Can we get the road back?” asked Myroliub. They called him Skorokhod, the Swift Walker, because he ran faster than people could say “where to?”</p>
-<p>“We can,” said Vasylisk. “Light a fire at one end of the earth, and from the other end bring a camel. When the caravan has crossed the whole world, all the roads in the sack will wake up. But you have only a year. In a year, on the longest night, the Unroader will be back.”</p>
+<p>“We can,” said Vasylisk. “Light a fire at one end of the earth, and from the other end bring a camel. When the caravan has crossed the whole world, all the roads in the sack will wake up. Only bear in mind: the Unroader will be back.”</p>
 <p>“What for? He's already stolen the road.”</p>
 <p>Vasylisk was silent for a moment.</p>
-<p>“For the lantern at the gate. If the lantern goes out, no one will ever find the way here again. Ever.”</p>
+<p>“For the lantern at the gate. He has taken quite a fancy to it.”</p>
 <p>He put into Myroliub's hand a small bundle with a handful of Polissian earth.</p>
-<p>“If it turns hot, the thief is near. Run.”</p>
-<p>Myroliub heard the last word from the far side of the forest.</p>
+<p>“If it turns hot, the thief is near. Well then, with a light step!”</p>
+<p>Myroliub heard the last words from the far side of the forest.</p>
 <h4>III. The Gentleman in the Grey Coat</h4>
-<p>He reached Portugal in nine days and four pairs of shoes.</p>
+<p>He reached Portugal easily. He only wore out four pairs of shoes.</p>
 <p>In Nazaré, where the land ends and the waves can be taller than bell towers, Myroliub built a hearth and struck a match. The wind blew it out. The second one too. The third was the last, and it wasn't the wind that blew it out.</p>
 <p>“What a shame,” said someone behind him. “Would you care for a light?”</p>
 <p>There stood a polite gentleman in a grey coat, with a big sack. In his hand burned a candle.</p>
@@ -567,14 +619,14 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>“To the Gobi,” Myroliub realised. “He wants to get there before me!”</p>
 <h4>IV. The Camel Who Ate the Map</h4>
 <p>In the Gobi desert Myroliub found an old caravan man and said from the doorway:</p>
-<p>“Teach me to lead caravans. Only make it quick.”</p>
+<p>“Teach me to lead caravans. Is it easy?”</p>
 <p>The old man laughed so hard that sand came showering off the yurt.</p>
-<p>“The only thing you learn quickly is falling off a camel. And a caravan is not led. You walk with it. Remember four things.</p>
+<p>“The easiest part is falling off the camel. And a caravan is not led. You walk with it. Remember four things.</p>
 <p>From the camel, learn patience. He does not hurry, and that is why he arrives.</p>
 <p>From the raven, learn to look from above. Then you will see what you miss under your own nose.</p>
 <p>From the dog, learn loyalty. Remember who is keeping your place. You have somewhere to return to.</p>
 <p>And from the cat, learn freedom. Go your own way, and always come back.”</p>
-<p>For almost a year Myroliub learned. He fell off a camel forty-one times. The forty-second time the camel fell over by itself, out of surprise.</p>
+<p>And Myroliub began to learn. He fell off a camel forty-one times. The forty-second time the camel fell over by itself, out of surprise.</p>
 <p>All that was left was to find the right one for Kalima. The old man showed him strong ones, fast ones, handsome ones. Myroliub spread his map on the sand to work out the way home, and fell to thinking.</p>
 <p>Behind him something crunched.</p>
 <p>A young pale camel with cheeky eyes was finishing off Mongolia. Then he ate the Caucasus, smacked his lips and swallowed the whole of Europe, Nazaré included.</p>
@@ -582,19 +634,19 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>“Your camel,” said the old man. “Now he's the only one who knows the way. You'll have to follow him.”</p>
 <p>The camel turned round and strode off to the west. He didn't even look back.</p>
 <h4>V. The Chase</h4>
-<p>In the third week the bundle turned hot.</p>
+<p>And then the bundle turned hot.</p>
 <p>Myroliub looked round and went cold. The road behind them was rolling up. All by itself, with a rustle, like a carpet. And behind the roll, backwards, skipping along, raced the Unroader, roaring with laughter.</p>
 <p>“Run!”</p>
-<p>They ran over a mountain pass, and the pass vanished behind them. They flew onto a bridge, and the bridge curled up into a tube the moment the camel's tail was off it. Ahead was a precipice. Behind was the thief. There were twelve days left until the longest night.</p>
+<p>They ran over a mountain pass, and the pass vanished behind them. They flew onto a bridge, and the bridge curled up into a tube the moment the camel's tail was off it. Ahead was a precipice. Behind was the thief.</p>
 <p>“Look from above,” Myroliub remembered. He climbed onto the camel's hump and saw it: the thief was running back first! He couldn't see them at all. He could only see their footprints.</p>
 <p>Myroliub took off his shoes and put them on back to front. Then he pulled four felt boots out of a pack and put them on the camel, heels first as well.</p>
 <p>“Not a word,” he whispered. The camel wasn't talking anyway: he was offended.</p>
 <p>Quietly they slipped behind a rock. The Unroader galloped up to the precipice, looked at the footprints, scratched his head and raced off the other way. All the way to China.</p>
-<p>For the first time in a thousand years the thief had been fooled by his own trick.</p>
-<h4>VI. The Longest Night</h4>
-<p>And in Polissia, that very night had come.</p>
-<p>The year was up. There was no news. Maksym lit the lantern at the gate. Kalima stood beside him and never took her eyes off the east. Vasylisk had gone into the forest that evening and disappeared.</p>
-<p>Just before midnight Lucky suddenly flew up onto the roof and yelled:</p>
+<p>For the first time in his life the thief had been fooled by his own trick.</p>
+<h4>VI. A Knock at the Gate</h4>
+<p>And in Polissia it was a quiet evening.</p>
+<p>Maksym lit the lantern at the gate. Kalima stood beside him and never took her eyes off the east. Vasylisk had gone into the forest and vanished somewhere.</p>
+<p>Suddenly Lucky flew up onto the roof and yelled:</p>
 <p>“Lakushka! Lakushka!”</p>
 <p>“Hush, you,” said Maksym. “There's nobody there.”</p>
 <p>And at that moment there was a knock at the gate.</p>
@@ -604,7 +656,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>“He made it!” cried Maksym, and grabbed the bolt.</p>
 <p>Max lay down across the gate and growled.</p>
 <p>“What's the matter with you, they're friends!”</p>
-<p>Max did not budge. The guest smelled of every road in the world, but not of a single one that led home.</p>
+<p>Max did not budge. The guest smelled of a hundred roads, and not one of them was good.</p>
 <p>Then Kalima came up to the crack. She looked the handsome camel over. She sniffed. She drew a deep breath…</p>
 <p>And spat.</p>
 <p>Right on the grey coat. The handsome camel shuddered, folded in half and turned out to be an old carpet on four sticks.</p>
@@ -615,32 +667,58 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>The lantern went out.</p>
 <h4>VII. One of Us</h4>
 <p>It grew so dark that you couldn't even see the dark.</p>
-<p>“That's that,” giggled the Unroader. “No one will ever come here again. Never!”</p>
-<p>“Why no one?” said a calm voice. “I've come.”</p>
+<p>“That's that,” giggled the Unroader. “Now no one will go there!”</p>
+<p>“Go where?” asked a calm voice.</p>
 <p>The thief froze. Everyone who had ever plotted mischief in Polissia knew that voice. They say that only evil turns to stone under Vasylisk's gaze. A kind person has nothing to fear from it, except perhaps feeling ashamed of bad marks at school.</p>
 <p>“Well, I won't look at you!” shouted the Unroader, and squeezed his eyes shut. “I'm clever! I'll leave backwards!”</p>
 <p>And off he went, just as he always did: backwards. One step, two, three. He bumped into something. He turned to see what it was.</p>
 <p>It was Vasylisk.</p>
-<p>Crack.</p>
-<p>At the fork by the forest a big grey stone appeared. In a coat, with one arm stretched out.</p>
-<p>“But the lantern's gone out,” whispered Maksym. “How will they find us?”</p>
+<p>He looked him straight in the eyes. Everyone held their breath: any moment now there would be a crack!</p>
+<p>But there was no crack.</p>
+<p>The Unroader carefully felt himself all over. His nose was warm. His ears were warm.</p>
+<p>“Why am I not made of stone?” he asked in surprise.</p>
+<p>“Because only evil turns to stone,” said Vasylisk. “And you are not evil. Tell us.”</p>
+<p>The Unroader took off his hat and sighed.</p>
+<p>“I'm your friend, you see,” he said. “I hide bad roads. The one from your gate had been washed out by the swamp. You would have walked down it and got stuck up to your ears. So I rolled it up.”</p>
+<p>“And the bridge?” asked Vasylisk. He knew about everything.</p>
+<p>“Rotten.”</p>
+<p>“And the pass?”</p>
+<p>“Crumbling.”</p>
+<p>“And why do you walk backwards?”</p>
+<p>“So that no one follows my footprints there.”</p>
+<p>“And the carpet instead of a camel?”</p>
+<p>The Unroader blushed.</p>
+<p>“It felt awkward to come visiting empty-handed.”</p>
+<p>“But why didn't you tell us straight away?” asked Maksym in surprise.</p>
+<p>“Well, nobody asked.”</p>
+<p>Everyone was silent for a while. Even Lucky.</p>
+<p>“So it was you looking after us all this time,” said Vasylisk. “Our guardian angel.”</p>
+<p>“Some angel I am,” said the Unroader shyly. “No wings, just a sack.”</p>
+<p>“Wait,” Maksym remembered. “Then why did you blow out the lantern?”</p>
+<p>“It was shining right at the swamp. Your friends would have followed the light. Now they'll follow a voice. Call them!”</p>
 <p>And then Kalima raised her head and cried out. She had never cried out before. Her cry flew over the field, over the forest, over all the roads that had only just come home.</p>
 <p>Silence.</p>
 <p>Lucky turned his head to the east. Only then did Max prick up his ears.</p>
 <p>Far, far away a little bell tinkled.</p>
-<p>An hour later a man in back-to-front shoes walked out of the darkness. And behind him came a pale camel in felt boots, with cheeky eyes. Vasylisk stood in his way. He looked him straight in the eyes, long and hard. The camel took no fright and did not turn away. He hiccuped, and a corner of the map fell out of his mouth. It said “Polissia”.</p>
+<p>And then a man in back-to-front shoes walked out of the darkness. And behind him came a pale camel in felt boots, with cheeky eyes. Vasylisk stood in his way. He looked him straight in the eyes, long and hard. The camel took no fright and did not turn away. He hiccuped, and a corner of the map fell out of his mouth. It said “Polissia”.</p>
 <p>“He is one of us,” said Vasylisk, the guardian of the land.</p>
 <p>And he let him pass. And Maksym opened the gate.</p>
 <p>Kalima came up to the guest. She looked him over. She sniffed. She drew a deep breath…</p>
 <p>Everyone ducked.</p>
 <p>And she didn't spit. It was love.</p>
+<p>And the Unroader stood to one side, crumpling his hat.</p>
+<p>“Well, I'll be going,” he said. “There's one more bad road out there, it needs hiding.”</p>
+<p>“Bad roads aren't for hiding,” said Vasylisk. “They're for mending. Together.”</p>
+<p>“Together?” repeated the Unroader. No one had ever said that word to him before.</p>
+<p>“He is one of us,” said Vasylisk for the second time.</p>
+<p>Lucky landed on the Unroader's hat and shouted: “Lakushka!” This time it meant: “Welcome!”</p>
 <h4>VIII. Two Fires</h4>
-<p>They lit the lantern again. And in spring the caravan went on: through the Carpathians, across the whole of Europe, to the ocean. To Nazaré, where all this time the fire had been burning and the children had taken turns to feed it wood.</p>
+<p>They lit the lantern again. And the caravan had a rest and went on: through the Carpathians, across the whole of Europe, to the ocean. To Nazaré, where all this time the fire had been burning and the children had taken turns to feed it wood.</p>
 <p>Kalima left Polissia as a hot wind. In southern countries they call that wind calima. And by the ocean she lay down on the sand and became calma: calm. One letter got lost along the way. The camel probably ate it.</p>
 <p>Since then two fires have been burning: one by the sea, the other at the gate in Polissia. And between them there is always a road.</p>
-<p>And the stone Unroader still stands at the fork. His outstretched arm shows travellers the right way. For a thousand years he stole roads, and now he serves as a signpost. Vasylisk says it's only fair.</p>
-<p>But here's a strange thing. Every morning Lucky lands on the stone, squints at it with one eye and shouts: “Lakushka!” And Max comes running and grumbles. Yesterday the arm was pointing west.</p>
-<p>And today it is just a tiny bit to the left.</p>
+<p>And the Unroader no longer hides roads. He mends them, and everyone helps: Kalima carries the sand, Max stamps it down, and Lucky gives orders from above. And now he walks nose first.</p>
+<p>But here's a strange thing. This morning there was one road more at the fork. Lucky noticed it first, landed beside it, squinted with one eye and shouted: “Lakushka!” And Max sniffed it and grumbled.</p>
+<p>“Not mine,” said the Unroader.</p>
 <p>They say this tale was first written. And then lived.</p>
 </div>
 <div class="pt" lang="pt">
@@ -653,23 +731,23 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>O segundo a chegar, a correr, foi o cão Max. Farejou o sítio onde ainda ontem estava a estrada, sentou-se e ladrou. Uma vez. Queria dizer: «O Lucky tem razão.»</p>
 <p>O terceiro a sair da floresta foi Vasylisk, o guardião da Polésia. Era ele quem mandava ali: na sua presença os pinheiros endireitavam-se e os lobos fingiam ser lebres. Vasylisk agachou-se, tocou na terra e encontrou uma pegada. Uma bota enorme. Com o calcanhar para a frente.</p>
 <p>— Isto está mau — disse ele. — É o Desestradeiro.</p>
-<h4>II. Um Ano para Tudo</h4>
+<h4>II. Um Plano Fácil</h4>
 <p>— Quem? — perguntou Maksym, o dono do portão. Tinha acabado de acordar e segurava uma caneca de café.</p>
 <p>— Um ladrão. Enrola as estradas como tapetes e mete-as num saco. E anda às arrecuas, para que o procurem no sítio errado.</p>
 <p>— E para que quer ele tantas estradas?</p>
-<p>— Para que ninguém chegue a lado nenhum. Nem um hóspede, nem uma carta, nem uma caravana.</p>
+<p>— Isso ninguém sabe — disse Vasylisk. — Nunca ninguém lhe perguntou. Mas sem estrada não chega nem um hóspede, nem uma carta, nem uma caravana.</p>
 <p>Todos olharam para Kalima. A camela branca estava junto à cerca, à espera. Sentia há muito que, algures no mundo, havia um camelo que devia vir ter com ela. Só que agora ele não tinha por onde caminhar.</p>
 <p>Kalima suspirou. O gorro de Maksym voou.</p>
 <p>— E dá para recuperar a estrada? — perguntou Myroliub. Chamavam-lhe Skorokhod, o de passo veloz, porque corria mais depressa do que as pessoas conseguiam dizer «para onde?».</p>
-<p>— Dá — respondeu Vasylisk. — Acende um fogo numa ponta da terra e, da outra, traz um camelo. Quando a caravana atravessar o mundo inteiro, todas as estradas do saco vão acordar. Mas só tens um ano. Daqui a um ano, na noite mais longa, o Desestradeiro voltará.</p>
+<p>— Dá — respondeu Vasylisk. — Acende um fogo numa ponta da terra e, da outra, traz um camelo. Quando a caravana atravessar o mundo inteiro, todas as estradas do saco vão acordar. Mas fica a saber: o Desestradeiro ainda há de voltar.</p>
 <p>— Para quê? A estrada já ele roubou.</p>
 <p>Vasylisk ficou um momento calado.</p>
-<p>— Para levar a luz da lanterna do portão. Se a lanterna se apagar, nunca mais ninguém encontrará o caminho até aqui. Nunca mais.</p>
+<p>— Por causa da lanterna do portão. Gostou mesmo muito dela.</p>
 <p>E pôs na mão de Myroliub uma trouxinha com um punhado de terra da Polésia.</p>
-<p>— Se ficar quente, é porque o ladrão está perto. Corre.</p>
-<p>A última palavra, Myroliub já a ouviu do outro lado da floresta.</p>
+<p>— Se ficar quente, é porque o ladrão está perto. Pois então, com passo leve!</p>
+<p>As últimas palavras, Myroliub já as ouviu do outro lado da floresta.</p>
 <h4>III. O Senhor de Sobretudo Cinzento</h4>
-<p>Chegou a Portugal em nove dias e quatro pares de sapatos.</p>
+<p>Chegou a Portugal com facilidade. Só gastou quatro pares de sapatos.</p>
 <p>Na Nazaré, onde a terra acaba e as ondas chegam a ser mais altas do que campanários, Myroliub fez uma lareira e riscou um fósforo. O vento apagou-o. O segundo também. O terceiro era o último, e não foi o vento que o apagou.</p>
 <p>— Que pena — disse alguém atrás dele. — Deseja lume?</p>
 <p>Estava ali um senhor muito educado, de sobretudo cinzento, com um grande saco. Na mão ardia-lhe uma vela.</p>
@@ -686,14 +764,14 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Para o Gobi — percebeu Myroliub. — Ele quer lá chegar antes de mim!</p>
 <h4>IV. O Camelo Que Comeu o Mapa</h4>
 <p>No deserto de Gobi, Myroliub encontrou um velho caravaneiro e disse logo à entrada:</p>
-<p>— Ensine-me a conduzir caravanas. Mas depressa.</p>
+<p>— Ensine-me a conduzir caravanas. É fácil?</p>
 <p>O velho riu-se tanto que caiu areia da iurta.</p>
-<p>— Depressa, só se aprende a cair do camelo. E uma caravana não se conduz. Caminha-se com ela. Lembra-te de quatro coisas.</p>
+<p>— O mais fácil é cair do camelo. E uma caravana não se conduz. Caminha-se com ela. Lembra-te de quatro coisas.</p>
 <p>Com o camelo, aprende a paciência. Não se apressa, e por isso chega.</p>
 <p>Com o corvo, aprende a ver de cima. Então verás aquilo que te escapa debaixo do nariz.</p>
 <p>Com o cão, aprende a lealdade. Lembra-te de quem guarda o teu lugar. Tens para onde voltar.</p>
 <p>E com o gato, aprende a liberdade. Segue o teu próprio caminho e volta sempre.</p>
-<p>Durante quase um ano Myroliub aprendeu. Caiu do camelo quarenta e uma vezes. À quadragésima segunda caiu o próprio camelo, de espanto.</p>
+<p>E Myroliub começou a aprender. Caiu do camelo quarenta e uma vezes. À quadragésima segunda caiu o próprio camelo, de espanto.</p>
 <p>Faltava encontrar o tal, para Kalima. O velho mostrou-lhe camelos fortes, velozes, bonitos. Myroliub estendeu o mapa na areia, para calcular o caminho para casa, e ficou a pensar.</p>
 <p>Atrás dele, alguma coisa estalou.</p>
 <p>Um jovem camelo claro, de olhos atrevidos, acabava de mastigar a Mongólia. Depois comeu o Cáucaso, lambeu os beiços e engoliu a Europa inteira, Nazaré incluída.</p>
@@ -701,19 +779,19 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— O teu camelo — disse o velho. — Agora só ele sabe o caminho. Vais ter de ir atrás dele.</p>
 <p>O camelo deu meia-volta e pôs-se a andar para ocidente. Nem olhou para trás.</p>
 <h4>V. A Perseguição</h4>
-<p>À terceira semana, a trouxinha ficou quente.</p>
+<p>E então a trouxinha ficou quente.</p>
 <p>Myroliub voltou-se e gelou. A estrada enrolava-se atrás deles. Sozinha, a sussurrar, como um tapete. E atrás do rolo, às arrecuas, aos saltinhos, corria o Desestradeiro, a rir às gargalhadas.</p>
 <p>— Corre!</p>
-<p>Corriam por um desfiladeiro, e o desfiladeiro desaparecia atrás deles. Entraram numa ponte, e a ponte enrolou-se num canudo mal o camelo tirou de lá a cauda. À frente, um precipício. Atrás, o ladrão. Faltavam doze dias para a noite mais longa.</p>
+<p>Corriam por um desfiladeiro, e o desfiladeiro desaparecia atrás deles. Entraram numa ponte, e a ponte enrolou-se num canudo mal o camelo tirou de lá a cauda. À frente, um precipício. Atrás, o ladrão.</p>
 <p>«Olha de cima», lembrou-se Myroliub. Subiu para a bossa do camelo e viu: o ladrão corre de costas! Não os vê a eles. Só vê as pegadas.</p>
 <p>Myroliub descalçou os sapatos e calçou-os ao contrário. Depois tirou de um fardo quatro botas de feltro e calçou o camelo, também com os calcanhares para a frente.</p>
 <p>— Nem uma palavra — sussurrou. O camelo já estava calado: tinha ficado ofendido.</p>
 <p>Meteram-se de mansinho atrás de um rochedo. O Desestradeiro chegou a galope ao precipício, olhou para as pegadas, coçou a nuca e desatou a correr para o outro lado. Até à China.</p>
-<p>Pela primeira vez em mil anos, o ladrão foi enganado pelo seu próprio truque.</p>
-<h4>VI. A Noite Mais Longa</h4>
-<p>E na Polésia chegou essa tal noite.</p>
-<p>Passara um ano. Não havia notícias. Maksym acendeu a lanterna ao portão. Kalima estava ao lado e não tirava os olhos do oriente. Vasylisk tinha ido para a floresta ao cair da noite e desaparecera.</p>
-<p>Mesmo antes da meia-noite, Lucky voou de repente para o telhado e gritou:</p>
+<p>Pela primeira vez na vida, o ladrão foi enganado pelo seu próprio truque.</p>
+<h4>VI. Batem ao Portão</h4>
+<p>E na Polésia era um serão tranquilo.</p>
+<p>Maksym acendeu a lanterna ao portão. Kalima estava ao lado e não tirava os olhos do oriente. Vasylisk tinha ido para a floresta e metera-se não se sabe onde.</p>
+<p>De repente, Lucky voou para o telhado e gritou:</p>
 <p>— Lakushka! Lakushka!</p>
 <p>— Cala-te lá — disse Maksym. — Não há ninguém.</p>
 <p>E nesse instante bateram ao portão.</p>
@@ -723,7 +801,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Chegou! — alegrou-se Maksym, e agarrou no ferrolho.</p>
 <p>Max deitou-se atravessado diante do portão e rosnou.</p>
 <p>— Que tens tu, são amigos!</p>
-<p>Max não se mexeu. O visitante cheirava a todas as estradas do mundo, mas a nenhuma que levasse a casa.</p>
+<p>Max não se mexeu. O visitante cheirava a cem estradas, e a nenhuma que fosse boa.</p>
 <p>Então Kalima aproximou-se da fresta. Examinou o belo camelo. Farejou. Encheu o peito de ar…</p>
 <p>E cuspiu.</p>
 <p>Em cheio no sobretudo cinzento. O belo camelo estremeceu, dobrou-se ao meio e afinal era um velho tapete em cima de quatro paus.</p>
@@ -734,32 +812,58 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>A lanterna apagou-se.</p>
 <h4>VII. É dos Nossos</h4>
 <p>Ficou tão escuro que nem a escuridão se via.</p>
-<p>— Pronto, acabou-se — riu-se o Desestradeiro. — Nunca mais ninguém virá aqui. Nunca!</p>
-<p>— Ninguém porquê? — disse uma voz tranquila. — Eu vim.</p>
+<p>— Pronto, acabou-se — riu-se o Desestradeiro. — Agora já ninguém vai para lá!</p>
+<p>— Para lá, para onde? — perguntou uma voz tranquila.</p>
 <p>O ladrão ficou imóvel. Aquela voz conhecia-a quem alguma vez tivesse planeado uma maldade na Polésia. Dizem que, sob o olhar de Vasylisk, só o mal se torna pedra. A uma pessoa boa não acontece nada, quando muito fica com vergonha das más notas.</p>
 <p>— Mas eu não vou olhar para ti! — gritou o Desestradeiro, e fechou os olhos com força. — Sou esperto! Vou-me embora de costas!</p>
 <p>E lá foi, como de costume: às arrecuas. Um passo, outro, e outro. Bateu em alguma coisa. Voltou-se para ver o que era.</p>
 <p>Era Vasylisk.</p>
-<p>Crac.</p>
-<p>Na encruzilhada junto à floresta apareceu uma grande pedra cinzenta. De sobretudo e com um braço estendido.</p>
-<p>— Mas a lanterna apagou-se — murmurou Maksym. — Como é que eles nos vão encontrar?</p>
+<p>Olhou-o bem nos olhos. Todos sustiveram a respiração: agora é que ia fazer crac!</p>
+<p>Mas não fez crac.</p>
+<p>O Desestradeiro apalpou-se com cuidado. O nariz estava quente. As orelhas estavam quentes.</p>
+<p>— E porque é que eu não sou de pedra? — admirou-se ele.</p>
+<p>— Porque só o mal se torna pedra — disse Vasylisk. — E tu não és mau. Conta lá.</p>
+<p>O Desestradeiro tirou o chapéu e suspirou.</p>
+<p>— É que eu sou vosso amigo — disse ele. — Escondo as estradas más. A do vosso portão, o pântano tinha-a minado. Iam por ela e atolavam-se até às orelhas. Por isso a enrolei.</p>
+<p>— E a ponte? — perguntou Vasylisk. Ele sabia de tudo.</p>
+<p>— Podre.</p>
+<p>— E o desfiladeiro?</p>
+<p>— A desabar.</p>
+<p>— E porque andas às arrecuas?</p>
+<p>— Para que ninguém fosse para lá atrás das minhas pegadas.</p>
+<p>— E o tapete em vez do camelo?</p>
+<p>O Desestradeiro corou.</p>
+<p>— Parecia mal vir de visita com as mãos a abanar.</p>
+<p>— Mas porque não disseste logo? — admirou-se Maksym.</p>
+<p>— É que ninguém perguntou.</p>
+<p>Ficaram todos calados. Até Lucky.</p>
+<p>— Então eras tu que nos protegias este tempo todo — disse Vasylisk. — O nosso anjo da guarda.</p>
+<p>— Que anjo, qual quê — disse o Desestradeiro, acanhado. — Não tenho asas, só um saco.</p>
+<p>— Espera — lembrou-se Maksym. — E a lanterna, porque a apagaste?</p>
+<p>— Estava virada mesmo para o pântano. Os vossos iam atrás da luz. Assim vão atrás da voz. Chamem-nos!</p>
 <p>E então Kalima ergueu a cabeça e gritou. Nunca antes tinha gritado. O grito voou sobre o campo, sobre a floresta, sobre todas as estradas que tinham acabado de voltar a casa.</p>
 <p>Silêncio.</p>
 <p>Lucky virou a cabeça para oriente. Só depois Max arrebitou as orelhas.</p>
 <p>Muito, muito longe, tilintou uma campainha.</p>
-<p>Uma hora depois saiu da escuridão um homem de sapatos ao contrário. E atrás dele, um camelo claro, de botas de feltro e olhos atrevidos. Vasylisk barrou-lhe o caminho. Olhou-o bem nos olhos, longa e severamente. O camelo não se assustou nem desviou a cara. Soluçou, e caiu-lhe da boca um cantinho do mapa. Dizia: «Polésia».</p>
+<p>E eis que saiu da escuridão um homem de sapatos ao contrário. E atrás dele, um camelo claro, de botas de feltro e olhos atrevidos. Vasylisk barrou-lhe o caminho. Olhou-o bem nos olhos, longa e severamente. O camelo não se assustou nem desviou a cara. Soluçou, e caiu-lhe da boca um cantinho do mapa. Dizia: «Polésia».</p>
 <p>— É dos nossos — disse Vasylisk, o guardião destas terras.</p>
 <p>E deixou-o passar. E Maksym abriu o portão.</p>
 <p>Kalima aproximou-se do visitante. Examinou-o. Farejou. Encheu o peito de ar…</p>
 <p>Todos se baixaram.</p>
 <p>E não cuspiu. Era amor.</p>
+<p>E o Desestradeiro estava a um canto, a amarrotar o chapéu.</p>
+<p>— Bem, vou andando — disse ele. — Há por aí mais uma estrada má, é preciso escondê-la.</p>
+<p>— As estradas más não se escondem — disse Vasylisk. — Arranjam-se. Juntos.</p>
+<p>— Juntos? — repetiu o Desestradeiro. Nunca ninguém lhe tinha dito essa palavra.</p>
+<p>— É dos nossos — disse Vasylisk pela segunda vez.</p>
+<p>Lucky pousou no chapéu do Desestradeiro e gritou: «Lakushka!» Desta vez queria dizer: «Bem-vindo!»</p>
 <h4>VIII. Dois Fogos</h4>
-<p>Voltaram a acender a lanterna. E na primavera a caravana seguiu caminho: pelos Cárpatos, por toda a Europa, até ao oceano. Até à Nazaré, onde durante todo esse tempo o fogo ardera e as crianças, à vez, lhe tinham deitado lenha.</p>
+<p>Voltaram a acender a lanterna. E a caravana descansou e seguiu caminho: pelos Cárpatos, por toda a Europa, até ao oceano. Até à Nazaré, onde durante todo esse tempo o fogo ardera e as crianças, à vez, lhe tinham deitado lenha.</p>
 <p>Kalima saiu da Polésia como um vento quente. Nos países do sul chamam a esse vento calima. E junto ao oceano deitou-se na areia e tornou-se calma. Uma letra perdeu-se pelo caminho. O mais certo é o camelo tê-la comido.</p>
 <p>Desde então ardem dois fogos: um à beira-mar, outro ao portão, na Polésia. E entre eles há sempre uma estrada.</p>
-<p>E o Desestradeiro de pedra continua na encruzilhada. O braço estendido mostra aos viajantes o caminho certo. Durante mil anos roubou estradas, e agora serve de sinal. Vasylisk diz que é justo.</p>
-<p>Só há uma coisa estranha. Todas as manhãs Lucky pousa na pedra, olha-a de lado com um olho só e grita: «Lakushka!» E Max vem a correr e resmunga. Ontem o braço apontava para ocidente.</p>
-<p>E hoje aponta um bocadinho mais para a esquerda.</p>
+<p>E o Desestradeiro já não esconde estradas. Arranja-as, e todos o ajudam: Kalima carrega a areia, Max calca-a, e Lucky dá ordens lá de cima. E agora anda com o nariz para a frente.</p>
+<p>Só há uma coisa estranha. Esta manhã, na encruzilhada, havia mais uma estrada. Lucky foi o primeiro a reparar, pousou ao lado, olhou-a com um olho só e gritou: «Lakushka!» E Max farejou-a e resmungou.</p>
+<p>— Minha não é — disse o Desestradeiro.</p>
 <p>Dizem que este conto foi primeiro escrito. E depois vivido.</p>
 </div>
 </div>
