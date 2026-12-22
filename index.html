@@ -37,14 +37,23 @@ a{color:var(--blue)}
 .w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
 body:not(.pt) .pt,body.pt .u,body.pt .r,body.pt .e,body:not(.ru):not(.en) .r,body:not(.ru):not(.en) .e,body.ru .u,body.ru .e,body.en .u,body.en .r{display:none}
 
-.top{background:var(--blue);color:#fff}
-.top .w{display:flex;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap}
+.top{background:var(--blue);color:#fff;position:relative;z-index:40}
+.top .w{display:flex;align-items:center;gap:12px;min-height:68px;padding-top:9px;padding-bottom:9px}
 .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;margin-right:auto}
 .brand b{font:700 18px Montserrat,sans-serif;display:block}.brand small{display:block;font-size:13px;opacity:.8}
+@media(max-width:640px){.top .brand b{font-size:16px;line-height:1.2}}
 .mark{width:40px;height:40px;flex:none}
-.lang{display:flex;gap:4px}
-.lang button{font:600 14px Inter,sans-serif;min-width:44px;min-height:40px;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;border-radius:6px;cursor:pointer}
-.lang button[aria-pressed=true]{background:#fff;color:var(--blue);border-color:#fff}
+.lang{position:relative;flex:none}
+.lang button{font:600 15px Inter,sans-serif;color:#fff;background:none;cursor:pointer}
+#lb-lang{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.4);border-radius:6px}
+#lb-lang svg{display:block}
+#lb-lang[aria-expanded=true]{background:rgba(255,255,255,.14)}
+#m-lang{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px rgba(10,25,50,.22);padding:6px}
+#m-lang[hidden]{display:none}
+#m-lang button{display:flex;justify-content:space-between;width:100%;min-height:46px;align-items:center;padding:0 12px;border:0;border-radius:6px;color:var(--ink);font-weight:500;font-size:16px;text-align:left}
+#m-lang button:hover{background:var(--soft)}
+#m-lang button[aria-pressed=true]{color:var(--blue);font-weight:600}
+#m-lang button[aria-pressed=true]::after{content:"✓";color:var(--gold)}
 .lang button:focus-visible,.tabs a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 
 .tabs{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
@@ -127,7 +136,8 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <img class="mark" src="logo.png" style="border-radius:50%" width="40" height="40" alt="">
 <span><b><span class="u">Верблюдівництво України</span><span class="r">Верблюдоводство Украины</span><span class="e">Camel Farming Ukraine</span><span class="pt">Criação de Camelos da Ucrânia</span></b><small>camel.in.ua</small></span>
 </a>
-<div class="lang" role="group" aria-label="Language"><button id="l-uk" data-l="uk" aria-pressed="true">UA</button><button id="l-ru" data-l="ru" aria-pressed="false">RU</button><button id="l-en" data-l="en" aria-pressed="false">EN</button><button id="l-pt" data-l="pt" aria-pressed="false">PT</button></div>
+<div class="lang"><button id="lb-lang" type="button" aria-expanded="false" aria-controls="m-lang" aria-label="Мова / Language"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.5 4 5.6 4 9.2s-1.4 6.7-4 9.2c-2.6-2.5-4-5.6-4-9.2s1.4-6.7 4-9.2z"/></svg><span id="c-lang">UA</span></button>
+<div id="m-lang" role="group" aria-label="Мова / Language" hidden><button type="button" id="l-uk" data-l="uk" lang="uk" aria-pressed="true">Українська</button><button type="button" id="l-ru" data-l="ru" lang="ru" aria-pressed="false">Русский</button><button type="button" id="l-en" data-l="en" lang="en" aria-pressed="false">English</button><button type="button" id="l-pt" data-l="pt" lang="pt" aria-pressed="false">Português</button></div></div>
 </div></header>
 
 <nav class="tabs" aria-label="Розділи"><div class="w">
@@ -926,14 +936,20 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 
 <script>
 {
-const btns=[...document.querySelectorAll('.lang button')];
+const btns=[...document.querySelectorAll('#m-lang button')];
 const titles={uk:'Верблюдівництво України',ru:'Верблюдоводство Украины',en:'Camel farming in Ukraine',pt:'Criação de Camelos da Ucrânia'};
 const pages=[...document.querySelectorAll('main section')].map(s=>s.id);
-function lang(l){document.body.className=l==='uk'?'':l;document.documentElement.lang=l;document.title=titles[l];btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false'));try{localStorage.setItem('lang',l)}catch(e){}}
+function lang(l){document.body.className=l==='uk'?'':l;document.documentElement.lang=l;document.title=titles[l];btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false'));document.getElementById('c-lang').textContent=l==='uk'?'UA':l.toUpperCase()}
 function show(){let id=(location.hash||'#home').slice(1);let target=null;if(!pages.includes(id)){const el=document.getElementById(id);const sec=el&&el.closest('main section');if(sec){target=el;id=sec.id}else id='home'}document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(target)target.scrollIntoView({block:'start'});else window.scrollTo(0,0)}
-btns.forEach(b=>b.addEventListener('click',()=>lang(b.dataset.l)));
+const lbtn=document.getElementById('lb-lang'),menu=document.getElementById('m-lang');
+function openMenu(o){menu.hidden=!o;lbtn.setAttribute('aria-expanded',o?'true':'false')}
+lbtn.addEventListener('click',()=>openMenu(menu.hidden));
+document.addEventListener('click',e=>{if(!e.target.closest('.lang'))openMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){openMenu(false);lbtn.focus()}});
+btns.forEach(b=>b.addEventListener('click',()=>{lang(b.dataset.l);try{localStorage.setItem('lang-choice',b.dataset.l)}catch(e){}openMenu(false);lbtn.focus()}));
 window.addEventListener('hashchange',show);
-let s='uk';try{s=localStorage.getItem('lang')||'uk'}catch(e){}
+let s='';try{s=localStorage.getItem('lang-choice')||''}catch(e){}
+if(!titles[s]){if(/bot|crawl|spider/i.test(navigator.userAgent))s='uk';else s=(navigator.languages||[navigator.language||'']).map(x=>x.slice(0,2).toLowerCase()).find(x=>titles[x])||'en'}
 lang(s);show();
 }
 {
@@ -955,7 +971,7 @@ lb.addEventListener('click',e=>{if(e.target===lb)lbClose()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(i-1);else if(e.key==='ArrowRight')go(i+1);else if(e.key==='Escape'&&!lb.close){lbClose()}});
 let x0=null;lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
 lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?i+1:i-1);x0=null});
-document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{label();if(lb.open)cap.textContent=capText(figs[i])}));
+document.querySelectorAll('#m-lang button').forEach(b=>b.addEventListener('click',()=>{label();if(lb.open)cap.textContent=capText(figs[i])}));
 label();
 }
 </script>
