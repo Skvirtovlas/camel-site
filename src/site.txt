@@ -329,9 +329,9 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— До Гобі, — зрозумів Миролюб. — Він хоче встигнути туди раніше за мене!</p>
 <h4>IV. Верблюд, який з'їв мапу</h4>
 <p>У пустелі Гобі Миролюб знайшов старого караванника і сказав з порога:</p>
-<p>— Навчіть мене водити каравани. Це легко?</p>
+<p>— Навчіть мене водити каравани. Швидко!</p>
 <p>Старий засміявся так, що з юрти посипався пісок.</p>
-<p>— Найлегше — падати з верблюда. А караван не ведуть. З ним ідуть. Запам'ятай чотири речі.</p>
+<p>— Швидше всього навчитись падати з верблюда. А караван не ведуть. З ним ідуть. Запам'ятай чотири речі.</p>
 <p>У верблюда вчися терпіння. Він не поспішає, тому й приходить.</p>
 <p>У ворона вчися дивитися згори. Тоді побачиш те, чого не видно під носом.</p>
 <p>У пса вчися вірності. Пам'ятай, хто береже твоє місце. Тобі є куди повернутися.</p>
@@ -474,9 +474,9 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— В Гоби, — понял Миролюб. — Он хочет успеть туда раньше меня!</p>
 <h4>IV. Верблюд, который съел карту</h4>
 <p>В пустыне Гоби Миролюб нашёл старого караванщика и сказал с порога:</p>
-<p>— Научите меня водить караваны. Это легко?</p>
+<p>— Научите меня водить караваны. Быстро!</p>
 <p>Старик засмеялся так, что с юрты посыпался песок.</p>
-<p>— Легче всего — падать с верблюда. А караван не ведут. С ним идут. Запомни четыре вещи.</p>
+<p>— Быстрее всего научиться падать с верблюда. А караван не ведут. С ним идут. Запомни четыре вещи.</p>
 <p>У верблюда учись терпению. Он не спешит, потому и приходит.</p>
 <p>У ворона учись смотреть сверху. Тогда увидишь то, чего не видно под носом.</p>
 <p>У пса учись верности. Помни, кто хранит твоё место. Тебе есть куда вернуться.</p>
@@ -619,9 +619,9 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>“To the Gobi,” Myroliub realised. “He wants to get there before me!”</p>
 <h4>IV. The Camel Who Ate the Map</h4>
 <p>In the Gobi desert Myroliub found an old caravan man and said from the doorway:</p>
-<p>“Teach me to lead caravans. Is it easy?”</p>
+<p>“Teach me to lead caravans. Quickly!”</p>
 <p>The old man laughed so hard that sand came showering off the yurt.</p>
-<p>“The easiest part is falling off the camel. And a caravan is not led. You walk with it. Remember four things.</p>
+<p>“The quickest thing to learn is falling off the camel. And a caravan is not led. You walk with it. Remember four things.</p>
 <p>From the camel, learn patience. He does not hurry, and that is why he arrives.</p>
 <p>From the raven, learn to look from above. Then you will see what you miss under your own nose.</p>
 <p>From the dog, learn loyalty. Remember who is keeping your place. You have somewhere to return to.</p>
@@ -764,9 +764,9 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Para o Gobi — percebeu Myroliub. — Ele quer lá chegar antes de mim!</p>
 <h4>IV. O Camelo Que Comeu o Mapa</h4>
 <p>No deserto de Gobi, Myroliub encontrou um velho caravaneiro e disse logo à entrada:</p>
-<p>— Ensine-me a conduzir caravanas. É fácil?</p>
+<p>— Ensine-me a conduzir caravanas. Depressa!</p>
 <p>O velho riu-se tanto que caiu areia da iurta.</p>
-<p>— O mais fácil é cair do camelo. E uma caravana não se conduz. Caminha-se com ela. Lembra-te de quatro coisas.</p>
+<p>— O que se aprende mais depressa é a cair do camelo. E uma caravana não se conduz. Caminha-se com ela. Lembra-te de quatro coisas.</p>
 <p>Com o camelo, aprende a paciência. Não se apressa, e por isso chega.</p>
 <p>Com o corvo, aprende a ver de cima. Então verás aquilo que te escapa debaixo do nariz.</p>
 <p>Com o cão, aprende a lealdade. Lembra-te de quem guarda o teu lugar. Tens para onde voltar.</p>
