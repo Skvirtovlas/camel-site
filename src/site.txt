@@ -921,7 +921,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>І ось якось на світанку Каліма ступила на землю Полісся. Її привезли просто в поле, в оточенні дерев. Пахло травою, дощем і чимось іще, рідним, хоча вона ніколи тут не була. Зоря над полем зупинилася, блимнула востаннє і стала звичайною зорею, як усі.</p>
 <h4>IX. Хранитель Полісся</h4>
 <p>Туман розсунувся, як завіса, і назустріч Калімі вийшов Василіск. У руці в нього був ліхтар, і горів він тим самим світлом, що і її зоря.</p>
-<p>Він був тут найголовнішим. Не тому, що наказував, а тому, що беріг. Кожне дерево знало його кроки, кожен струмок — його голос. У чужих краях кажуть, що погляд василіска обертає на камінь. Але на Поліссі кам'яніє від нього лише зло.</p>
+<p>Він був тут найголовнішим. Не тому, що наказував, а тому, що беріг. Кожне дерево знало його кроки, кожен струмок — його голос. У чужих краях кажуть, що погляд Василіска обертає на камінь. Але на Поліссі кам'яніє від нього лише зло.</p>
 <p>— Довго ти йшла, — сказав Василіск.</p>
 <p>— Довго ти світив, — відповіла Каліма.</p>
 <p>Він поклав долоню їй на чоло, туди, де горіло маленьке світло, і сказав так, щоб чув увесь ліс:</p>
@@ -990,7 +990,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>И вот однажды на рассвете Калима ступила на землю Полесья. Её привезли прямо в поле, в окружении деревьев. Пахло травой, дождём и чем-то ещё, родным, хотя она никогда здесь не была. Звезда над полем остановилась, мигнула в последний раз и стала обычной звездой, как все.</p>
 <h4>IX. Хранитель Полесья</h4>
 <p>Туман раздвинулся, как занавес, и навстречу Калиме вышел Василиск. В руке у него был фонарь, и горел он тем же светом, что и её звезда.</p>
-<p>Он был здесь самым главным. Не потому, что приказывал, а потому, что берёг. Каждое дерево знало его шаги, каждый ручей — его голос. В чужих краях говорят, что взгляд василиска обращает в камень. Но на Полесье каменеет от него только зло.</p>
+<p>Он был здесь самым главным. Не потому, что приказывал, а потому, что берёг. Каждое дерево знало его шаги, каждый ручей — его голос. В чужих краях говорят, что взгляд Василиска обращает в камень. Но на Полесье каменеет от него только зло.</p>
 <p>— Долго ты шла, — сказал Василиск.</p>
 <p>— Долго ты светил, — ответила Калима.</p>
 <p>Он положил ладонь ей на лоб, туда, где горел маленький свет, и сказал так, чтобы слышал весь лес:</p>
@@ -1059,7 +1059,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>And then one day at dawn Kalima set foot on the land of Polissia. She was brought straight into a field ringed by trees. It smelled of grass, of rain and of something else, something like home, though she had never been there. The star above the field stopped, twinkled one last time and became an ordinary star, like all the others.</p>
 <h4>IX. The Guardian of Polissia</h4>
 <p>The mist parted like a curtain, and Vasylisk came out to meet Kalima. In his hand was a lantern, and it burned with the same light as her star.</p>
-<p>He was the foremost one here. Not because he gave orders, but because he kept watch. Every tree knew his step, every brook knew his voice. In other lands they say that a basilisk's gaze turns you to stone. But in Polissia it turns only evil to stone.</p>
+<p>He was the foremost one here. Not because he gave orders, but because he kept watch. Every tree knew his step, every brook knew his voice. In other lands they say that Vasylisk's gaze turns you to stone. But in Polissia it turns only evil to stone.</p>
 <p>“You have walked a long time,” said Vasylisk.</p>
 <p>“You have shone a long time,” answered Kalima.</p>
 <p>He laid his palm on her forehead, where the small light burned, and said, so that the whole forest could hear:</p>
@@ -1128,7 +1128,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>E eis que um dia, ao amanhecer, Kalima pisou a terra da Polésia. Trouxeram-na diretamente para um campo rodeado de árvores. Cheirava a erva, a chuva e a mais alguma coisa, familiar, embora ela nunca ali tivesse estado. A estrela sobre o campo parou, piscou uma última vez e tornou-se uma estrela comum, como todas as outras.</p>
 <h4>IX. O Guardião da Polésia</h4>
 <p>A névoa abriu-se como uma cortina, e ao encontro de Kalima veio Vasylisk. Trazia na mão uma lanterna, e ela ardia com a mesma luz da sua estrela.</p>
-<p>Era ele o mais importante ali. Não porque desse ordens, mas porque protegia. Cada árvore conhecia os seus passos, cada ribeiro a sua voz. Em terras alheias dizem que o olhar do basilisco transforma em pedra. Mas na Polésia só o mal se torna pedra diante dele.</p>
+<p>Era ele o mais importante ali. Não porque desse ordens, mas porque protegia. Cada árvore conhecia os seus passos, cada ribeiro a sua voz. Em terras alheias dizem que o olhar do Vasylisk transforma em pedra. Mas na Polésia só o mal se torna pedra diante dele.</p>
 <p>— Caminhaste muito tempo — disse Vasylisk.</p>
 <p>— Iluminaste muito tempo — respondeu Kalima.</p>
 <p>Ele pousou-lhe a palma da mão na testa, onde ardia a pequena luz, e disse, para que toda a floresta ouvisse:</p>
