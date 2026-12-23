@@ -304,13 +304,16 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Лакушка!</p>
 <p>Воно могло означати що завгодно. Зараз означало: «Рятуйте, грабують!»</p>
 <p>Другим прибіг пес Макс. Обнюхав місце, де вчора була дорога, сів і гавкнув. Один раз. Це означало: «Лакі має рацію».</p>
+<p>А на стовпі сидів кіт. Звали його Блек, бо він був зовсім білий. Блек змалку розумів усе з півслова. Він і зараз уже все зрозумів. Але його ніхто не спитав.</p>
 <p>Третім із лісу вийшов Василіск, хранитель Полісся. Він був тут найголовнішим: при ньому сосни стояли рівніше, а вовки прикидалися зайцями. Василіск присів, помацав землю і знайшов слід. Величезний чобіт. П'ятою вперед.</p>
 <p>— Кепські справи, — сказав він. — Це Бездорожник.</p>
 <h4>II. Легкий план</h4>
 <p>— Хто-хто? — спитав Максим, господар воріт. Він щойно прокинувся і тримав кухоль кави.</p>
 <p>— Злодій. Згортає дороги, як килими, і пхає в мішок. А ходить задом наперед, щоб його шукали не там.</p>
 <p>— І навіщо йому стільки доріг?</p>
-<p>— А цього ніхто не знає, — сказав Василіск. — Ніхто його не питав. Але без дороги не дійде ні гість, ні лист, ні караван.</p>
+<p>— А цього ніхто не знає, — сказав Василіск. — Ніхто його не питав.</p>
+<p>Блек розплющив одне око. І заплющив.</p>
+<p>— Але без дороги не дійде ні гість, ні лист, ні караван.</p>
 <p>Усі подивилися на Каліму. Біла верблюдиця стояла біля огорожі й чекала. Вона давно відчувала, що десь на світі є верблюд, який має до неї прийти. Тільки йти йому тепер не було по чому.</p>
 <p>Каліма зітхнула. З Максима здуло шапку.</p>
 <p>— А повернути дорогу можна? — спитав Миролюб. Його звали Скороходом, бо він бігав швидше, ніж люди встигали сказати «куди?».</p>
@@ -363,6 +366,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Мовчи, — шепнув він. Верблюд і так мовчав: образився.</p>
 <p>Вони тихо зайшли за скелю. Бездорожник домчав до провалля, подивився на сліди, почухав потилицю і помчав у другий бік. Аж до Китаю.</p>
 <p>Уперше в житті злодія обдурили його ж фокусом.</p>
+<p>А вдома, на Поліссі, Блек раптом підняв голову. Ніби його хтось покликав. Зістрибнув зі стовпа і пішов у ніч. Своїм шляхом. Нікому нічого не сказав.</p>
 <h4>VI. Стук у ворота</h4>
 <p>А на Поліссі був тихий вечір.</p>
 <p>Максим запалив біля воріт ліхтар. Каліма стояла поруч і не відриваючись дивилася на схід. Василіск пішов у ліс і кудись подівся.</p>
@@ -420,6 +424,8 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Тиша.</p>
 <p>Лакі повернув голову на схід. Тільки потім підняв вуха Макс.</p>
 <p>Далеко-далеко дзенькнув дзвіночок.</p>
+<p>З-за хмари визирнув місяць. І в темряві з'явилася біла пляма. Вона світилася в місячному промінні й підходила все ближче.</p>
+<p>Це був Блек. Він привів усіх додому. Бо яким би не був його шлях, він завжди повертався.</p>
 <p>І ось із темряви вийшов чоловік у черевиках задом наперед. А за ним — світлий верблюд у повстяних чоботях, із нахабними очима. Дорогу йому заступив Василіск. Подивився просто в очі, довго і суворо. Верблюд не злякався і не відвернувся. Він гикнув, і з рота в нього випав ріжечок мапи. З написом «Полісся».</p>
 <p>— Свій, — сказав Василіск, хранитель краю.</p>
 <p>І пропустив. А Максим відчинив ворота.</p>
@@ -439,6 +445,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>А Бездорожник більше не ховає доріг. Він їх лагодить, і всі йому допомагають: Каліма возить пісок, Макс утоптує, Лакі командує згори. І ходить він тепер носом уперед.</p>
 <p>Тільки ось що дивно. Сьогодні вранці на роздоріжжі стало на одну дорогу більше. Лакі помітив це першим, сів поруч, скосив одне око і закричав: «Лакушка!» А Макс понюхав і забурчав.</p>
 <p>— Не моя, — сказав Бездорожник.</p>
+<p>А білий кіт уже йшов нею. Хвіст трубою.</p>
 <p>Кажуть, ця казка спершу була написана. А потім прожита.</p>
 </div>
 <div class="r" lang="ru">
@@ -449,13 +456,16 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Лакушка!</p>
 <p>Оно могло значить что угодно. Сейчас значило: «Караул, грабят!»</p>
 <p>Вторым прибежал пёс Макс. Обнюхал место, где вчера была дорога, сел и гавкнул. Один раз. Это значило: «Лаки прав».</p>
+<p>А на столбе сидел кот. Звали его Блэк, потому что он был совсем белый. Блэк с малых лет понимал всё с полуслова. Он и сейчас уже всё понял. Но его никто не спросил.</p>
 <p>Третьим из леса вышел Василиск, хранитель Полесья. Он был тут самым главным: при нём сосны стояли ровнее, а волки притворялись зайцами. Василиск присел, потрогал землю и нашёл след. Огромный сапог. Пяткой вперёд.</p>
 <p>— Плохо дело, — сказал он. — Это Бездорожник.</p>
 <h4>II. Лёгкий план</h4>
 <p>— Кто-кто? — спросил Максим, хозяин ворот. Он только что проснулся и держал кружку кофе.</p>
 <p>— Вор. Сворачивает дороги, как ковры, и суёт в мешок. А ходит задом наперёд, чтобы его искали не там.</p>
 <p>— И зачем ему столько дорог?</p>
-<p>— А этого никто не знает, — сказал Василиск. — Никто его не спрашивал. Но без дороги не дойдёт ни гость, ни письмо, ни караван.</p>
+<p>— А этого никто не знает, — сказал Василиск. — Никто его не спрашивал.</p>
+<p>Блэк открыл один глаз. И закрыл.</p>
+<p>— Но без дороги не дойдёт ни гость, ни письмо, ни караван.</p>
 <p>Все посмотрели на Калиму. Белая верблюдица стояла у ограды и ждала. Она давно чувствовала, что где-то на свете есть верблюд, который должен к ней прийти. Только идти ему теперь было не по чему.</p>
 <p>Калима вздохнула. У Максима сдуло шапку.</p>
 <p>— А вернуть дорогу можно? — спросил Миролюб. Его звали Скороходом, потому что он бегал быстрее, чем люди успевали сказать «куда?».</p>
@@ -508,6 +518,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Молчи, — шепнул он. Верблюд и так молчал: обиделся.</p>
 <p>Они тихо ушли за скалу. Бездорожник доскакал до пропасти, посмотрел на следы, почесал затылок и помчался в другую сторону. До самого Китая.</p>
 <p>Впервые в жизни вора провели его же фокусом.</p>
+<p>А дома, на Полесье, Блэк вдруг поднял голову. Будто его кто-то позвал. Спрыгнул со столба и ушёл в ночь. Своим путём. Никому ничего не сказал.</p>
 <h4>VI. Стук в ворота</h4>
 <p>А на Полесье был тихий вечер.</p>
 <p>Максим зажёг у ворот фонарь. Калима стояла рядом и не отрываясь смотрела на восток. Василиск ушёл в лес и куда-то подевался.</p>
@@ -565,6 +576,8 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Тишина.</p>
 <p>Лаки повернул голову на восток. Только потом поднял уши Макс.</p>
 <p>Далеко-далеко звякнул колокольчик.</p>
+<p>Из-за облака выглянула луна. И в темноте появилось белое пятно. Оно светилось в лунных лучах и подходило всё ближе.</p>
+<p>Это был Блэк. Он привёл всех домой. Потому что, каким бы ни был его путь, он всегда возвращался.</p>
 <p>И вот из темноты вышел человек в ботинках задом наперёд. А за ним — светлый верблюд в войлочных сапогах, с нахальными глазами. Дорогу ему преградил Василиск. Посмотрел прямо в глаза, долго и строго. Верблюд не испугался и не отвернулся. Он икнул, и изо рта у него выпал уголок карты. С надписью «Полесье».</p>
 <p>— Свой, — сказал Василиск, хранитель края.</p>
 <p>И пропустил. А Максим открыл ворота.</p>
@@ -584,6 +597,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>А Бездорожник больше не прячет дорог. Он их чинит, и все ему помогают: Калима возит песок, Макс утаптывает, Лаки командует сверху. И ходит он теперь носом вперёд.</p>
 <p>Только вот что странно. Сегодня утром на развилке стало на одну дорогу больше. Лаки заметил это первым, сел рядом, скосил один глаз и закричал: «Лакушка!» А Макс понюхал и заворчал.</p>
 <p>— Не моя, — сказал Бездорожник.</p>
+<p>А белый кот уже шёл по ней. Хвост трубой.</p>
 <p>Говорят, эта сказка сначала была написана. А потом прожита.</p>
 </div>
 <div class="e" lang="en">
@@ -594,13 +608,16 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>“Lakushka!”</p>
 <p>It could mean anything at all. Right now it meant: “Help! Robbers!”</p>
 <p>Second came Max the dog. He sniffed the spot where the road had been yesterday, sat down and barked. Once. That meant: “Lucky is right.”</p>
+<p>And on a post sat a cat. His name was Black, because he was white all over. Ever since he was little, Black had understood everything before you could finish saying it. He had already understood everything now, too. But nobody asked him.</p>
 <p>Third, out of the forest, came Vasylisk, the guardian of Polissia. He was the one in charge here: around him the pines stood up straighter and the wolves pretended to be hares. Vasylisk crouched, touched the ground and found a footprint. An enormous boot. Heel first.</p>
 <p>“This is bad,” he said. “It's the Unroader.”</p>
 <h4>II. An Easy Plan</h4>
 <p>“The who?” asked Maksym, the keeper of the gate. He had only just woken up and was holding a mug of coffee.</p>
 <p>“A thief. He rolls up roads like carpets and stuffs them in a sack. And he walks backwards, so that people look for him in the wrong place.”</p>
 <p>“What does he want with so many roads?”</p>
-<p>“That, nobody knows,” said Vasylisk. “Nobody ever asked him. But without a road no guest will come, no letter, no caravan.”</p>
+<p>“That, nobody knows,” said Vasylisk. “Nobody ever asked him.”</p>
+<p>Black opened one eye. And closed it.</p>
+<p>“But without a road no guest will come, no letter, no caravan.”</p>
 <p>Everyone looked at Kalima. The white camel stood by the fence, waiting. She had long felt that somewhere in the world there was a camel who was meant to come to her. Only now he had nothing to walk on.</p>
 <p>Kalima sighed. It blew Maksym's hat off.</p>
 <p>“Can we get the road back?” asked Myroliub. They called him Skorokhod, the Swift Walker, because he ran faster than people could say “where to?”</p>
@@ -653,6 +670,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>“Not a word,” he whispered. The camel wasn't talking anyway: he was offended.</p>
 <p>Quietly they slipped behind a rock. The Unroader galloped up to the precipice, looked at the footprints, scratched his head and raced off the other way. All the way to China.</p>
 <p>For the first time in his life the thief had been fooled by his own trick.</p>
+<p>And at home, in Polissia, Black suddenly raised his head, as if someone had called him. He jumped down from the post and went off into the night. His own way. He said nothing to anyone.</p>
 <h4>VI. A Knock at the Gate</h4>
 <p>And in Polissia it was a quiet evening.</p>
 <p>Maksym lit the lantern at the gate. Kalima stood beside him and never took her eyes off the east. Vasylisk had gone into the forest and vanished somewhere.</p>
@@ -710,6 +728,8 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Silence.</p>
 <p>Lucky turned his head to the east. Only then did Max prick up his ears.</p>
 <p>Far, far away a little bell tinkled.</p>
+<p>The moon peeped out from behind a cloud. And in the darkness a white spot appeared. It glowed in the moonlight and came closer and closer.</p>
+<p>It was Black. He had brought everyone home. Because whatever his way was, he always came back.</p>
 <p>And then a man in back-to-front shoes walked out of the darkness. And behind him came a pale camel in felt boots, with cheeky eyes. Vasylisk stood in his way. He looked him straight in the eyes, long and hard. The camel took no fright and did not turn away. He hiccuped, and a corner of the map fell out of his mouth. It said “Polissia”.</p>
 <p>“He is one of us,” said Vasylisk, the guardian of the land.</p>
 <p>And he let him pass. And Maksym opened the gate.</p>
@@ -729,6 +749,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>And the Unroader no longer hides roads. He mends them, and everyone helps: Kalima carries the sand, Max stamps it down, and Lucky gives orders from above. And now he walks nose first.</p>
 <p>But here's a strange thing. This morning there was one road more at the fork. Lucky noticed it first, landed beside it, squinted with one eye and shouted: “Lakushka!” And Max sniffed it and grumbled.</p>
 <p>“Not mine,” said the Unroader.</p>
+<p>And the white cat was already walking down it. Tail held high.</p>
 <p>They say this tale was first written. And then lived.</p>
 </div>
 <div class="pt" lang="pt">
@@ -739,13 +760,16 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Lakushka!</p>
 <p>Podia significar qualquer coisa. Naquele momento significava: «Socorro, ladrões!»</p>
 <p>O segundo a chegar, a correr, foi o cão Max. Farejou o sítio onde ainda ontem estava a estrada, sentou-se e ladrou. Uma vez. Queria dizer: «O Lucky tem razão.»</p>
+<p>E em cima de um poste estava sentado um gato. Chamava-se Black, porque era todo branco. Desde pequeno, o Black percebia tudo a meia palavra. Também agora já tinha percebido tudo. Mas ninguém lhe perguntou.</p>
 <p>O terceiro a sair da floresta foi Vasylisk, o guardião da Polésia. Era ele quem mandava ali: na sua presença os pinheiros endireitavam-se e os lobos fingiam ser lebres. Vasylisk agachou-se, tocou na terra e encontrou uma pegada. Uma bota enorme. Com o calcanhar para a frente.</p>
 <p>— Isto está mau — disse ele. — É o Desestradeiro.</p>
 <h4>II. Um Plano Fácil</h4>
 <p>— Quem? — perguntou Maksym, o dono do portão. Tinha acabado de acordar e segurava uma caneca de café.</p>
 <p>— Um ladrão. Enrola as estradas como tapetes e mete-as num saco. E anda às arrecuas, para que o procurem no sítio errado.</p>
 <p>— E para que quer ele tantas estradas?</p>
-<p>— Isso ninguém sabe — disse Vasylisk. — Nunca ninguém lhe perguntou. Mas sem estrada não chega nem um hóspede, nem uma carta, nem uma caravana.</p>
+<p>— Isso ninguém sabe — disse Vasylisk. — Nunca ninguém lhe perguntou.</p>
+<p>O Black abriu um olho. E fechou-o.</p>
+<p>— Mas sem estrada não chega nem um hóspede, nem uma carta, nem uma caravana.</p>
 <p>Todos olharam para Kalima. A camela branca estava junto à cerca, à espera. Sentia há muito que, algures no mundo, havia um camelo que devia vir ter com ela. Só que agora ele não tinha por onde caminhar.</p>
 <p>Kalima suspirou. O gorro de Maksym voou.</p>
 <p>— E dá para recuperar a estrada? — perguntou Myroliub. Chamavam-lhe Skorokhod, o de passo veloz, porque corria mais depressa do que as pessoas conseguiam dizer «para onde?».</p>
@@ -798,6 +822,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Nem uma palavra — sussurrou. O camelo já estava calado: tinha ficado ofendido.</p>
 <p>Meteram-se de mansinho atrás de um rochedo. O Desestradeiro chegou a galope ao precipício, olhou para as pegadas, coçou a nuca e desatou a correr para o outro lado. Até à China.</p>
 <p>Pela primeira vez na vida, o ladrão foi enganado pelo seu próprio truque.</p>
+<p>E em casa, na Polésia, o Black levantou de repente a cabeça, como se alguém o tivesse chamado. Saltou do poste e partiu noite dentro. Pelo seu próprio caminho. Não disse nada a ninguém.</p>
 <h4>VI. Batem ao Portão</h4>
 <p>E na Polésia era um serão tranquilo.</p>
 <p>Maksym acendeu a lanterna ao portão. Kalima estava ao lado e não tirava os olhos do oriente. Vasylisk tinha ido para a floresta e metera-se não se sabe onde.</p>
@@ -855,6 +880,8 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Silêncio.</p>
 <p>Lucky virou a cabeça para oriente. Só depois Max arrebitou as orelhas.</p>
 <p>Muito, muito longe, tilintou uma campainha.</p>
+<p>A lua espreitou por detrás de uma nuvem. E na escuridão surgiu uma mancha branca. Brilhava ao luar e vinha cada vez mais perto.</p>
+<p>Era o Black. Trouxe todos para casa. Porque, fosse qual fosse o seu caminho, ele voltava sempre.</p>
 <p>E eis que saiu da escuridão um homem de sapatos ao contrário. E atrás dele, um camelo claro, de botas de feltro e olhos atrevidos. Vasylisk barrou-lhe o caminho. Olhou-o bem nos olhos, longa e severamente. O camelo não se assustou nem desviou a cara. Soluçou, e caiu-lhe da boca um cantinho do mapa. Dizia: «Polésia».</p>
 <p>— É dos nossos — disse Vasylisk, o guardião destas terras.</p>
 <p>E deixou-o passar. E Maksym abriu o portão.</p>
@@ -874,6 +901,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>E o Desestradeiro já não esconde estradas. Arranja-as, e todos o ajudam: Kalima carrega a areia, Max calca-a, e Lucky dá ordens lá de cima. E agora anda com o nariz para a frente.</p>
 <p>Só há uma coisa estranha. Esta manhã, na encruzilhada, havia mais uma estrada. Lucky foi o primeiro a reparar, pousou ao lado, olhou-a com um olho só e gritou: «Lakushka!» E Max farejou-a e resmungou.</p>
 <p>— Minha não é — disse o Desestradeiro.</p>
+<p>E o gato branco já ia por ela. De cauda bem erguida.</p>
 <p>Dizem que este conto foi primeiro escrito. E depois vivido.</p>
 </div>
 </div>
