@@ -27,6 +27,7 @@ T = {
  'Каліма, вівчарка Макс і ворон Лакі біля огорожі': ('Калима, овчарка Макс и ворон Лаки у ограды','Kalima, Max the shepherd dog and Lucky the raven by the fence','Kalima, o pastor-alemão Max e o corvo Lucky junto à cerca'),
  'Максим Краснокутський і Руслан Скороход з верблюдицею Калімою': ('Максим Краснокутский и Руслан Скороход с верблюдицей Калимой','Maksym Krasnokutskyi and Ruslan Skorokhod with Kalima the camel','Maksym Krasnokutskyi e Ruslan Skorokhod com a camela Kalima'),
  'Пачка кави Cafés Pozo з верблюдом': ('Пачка кофе Cafés Pozo с верблюдом','A Cafés Pozo coffee pack with a camel','Pacote de café Cafés Pozo com um camelo'),
+ 'Каліма взимку біля годівниці з сіном, на спині — квітчастий килимок': ('Калима зимой у кормушки с сеном, на спине — цветастый коврик','Kalima in winter by the hay feeder, with a flowery rug on her back','A Kalima no inverno junto à manjedoura com feno, com um tapete florido no dorso'),
  'Пачка кави з верблюдом': ('Пачка кофе с верблюдом','A coffee pack with a camel','Pacote de café com um camelo'),
  'Пес Макс і Каліма відпочивають поруч біля огорожі': ('Пёс Макс и Калима отдыхают рядом у ограды','Max the dog and Kalima resting side by side by the fence','O cão Max e a Kalima a descansar lado a lado junto à cerca'),
  'Розділи': ('Разделы','Sections','Secções'), 'Розділи сторінки': ('Разделы страницы','On this page','Secções da página'), 'Фото': ('Фото','Photo','Foto'),
