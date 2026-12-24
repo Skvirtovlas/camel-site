@@ -119,6 +119,7 @@ main section.on{display:block}
 .subnav a:hover,.subnav a:focus-visible{border-color:var(--gold);color:var(--blue)}
 #about h3[id],#about h2[id],#about .proj[id],#blog li[id]{scroll-margin-top:0}
 .tale{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;margin-top:20px;background:#fff}
+.tale-video{position:relative;max-width:860px;aspect-ratio:16/9;margin:24px 0 10px;border-radius:14px;overflow:hidden;background:#0d1230}.tale-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.tale-video-cap{margin:0 0 24px;font-size:.95em}
 .tale summary{cursor:pointer;padding:24px;list-style:none}.tale summary::-webkit-details-marker{display:none}
 .tale summary h3{font-size:24px;margin-bottom:.3em}.tale summary p{color:var(--mut);margin-bottom:.8em}
 .tale summary b{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
@@ -267,6 +268,8 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 </div>
 <h3 id="tales" style="margin-top:56px"><span class="u">Казки про Каліму та її родину</span><span class="r">Сказки о Калиме и её семье</span><span class="e">Tales of Kalima and her family</span><span class="pt">Contos sobre a Kalima e a sua família</span></h3>
 <p><span class="u">Тут живуть казки про верблюдицю Каліму, вівчарку Макса, ворона Лакі, хранителя Полісся Василіска та всіх, хто поруч із ними. Казки для дітей і дорослих — про дружбу, караванні шляхи і верблюжу пошту.</span><span class="r">Здесь живут сказки о верблюдице Калиме, овчарке Максе, вороне Лаки, хранителе Полесья Василиске и всех, кто рядом с ними. Сказки для детей и взрослых — о дружбе, караванных путях и верблюжьей почте.</span><span class="e">This is the home of tales about Kalima the camel, Max the shepherd dog, Lucky the raven, Vasylisk the guardian of Polissia and everyone around them. Stories for children and grown-ups about friendship, caravan routes and the camel post.</span><span class="pt">Aqui vivem os contos sobre a camela Kalima, o pastor-alemão Max, o corvo Lucky, Vasylisk, o guardião da Polésia, e todos os que os rodeiam. Contos para crianças e adultos, sobre a amizade, as rotas de caravanas e o correio de camelo.</span></p>
+<div class="tale-video"><iframe src="https://www.youtube-nocookie.com/embed/t8lFmt3eT2c?cc_load_policy=1" title="Легкою ходою — казка на ніч українською" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="tale-video-cap"><span class="u">Мультфільм за казкою «Легкою ходою», 17 хвилин.</span><span class="r">Мультфильм по сказке «Лёгкою ходою», 17 минут, на украинском языке.</span><span class="e">Animated film of the tale “With a Light Step”, 17 minutes, in Ukrainian.</span><span class="pt">Filme de animação do conto «Com Passo Leve», 17 minutos, em ucraniano.</span> <a href="https://www.youtube.com/@kazky.polissia"><span class="u">Більше казок на каналі «Казки Полісся»</span><span class="r">Больше сказок на канале «Казки Полісся»</span><span class="e">More tales on the channel “Казки Полісся”</span><span class="pt">Mais contos no canal «Казки Полісся»</span></a></p>
 <details class="tale" id="tale-lehkoyu-khodoyu">
 <summary><h3><span class="u">Легкою ходою</span><span class="r">Лёгкою ходою</span><span class="e">With a Light Step</span><span class="pt">Com Passo Leve</span></h3><p><span class="u">Казка, яку спершу написали, а потім прожили</span><span class="r">Сказка, которую сначала написали, а потом прожили</span><span class="e">A tale that was first written and then lived</span><span class="pt">Um conto que primeiro foi escrito e depois vivido</span></p><b class="more"><span class="u">Читати казку</span><span class="r">Читать сказку</span><span class="e">Read the tale</span><span class="pt">Ler o conto</span></b><b class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Close</span><span class="pt">Fechar</span></b></summary>
 <div class="txt">
@@ -295,7 +298,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— По що? Дорогу ж він уже вкрав.</p>
 <p>Василіск помовчав.</p>
 <p>— По ліхтар біля воріт. Дуже вже він йому сподобався.</p>
-<p>Він уклав Миролюбові в руку вузлик із жменею поліської землі.</p>
+<p>Василіск уклав Миролюбові в руку вузлик із жменею поліської землі.</p>
 <p>— Стане гарячим — значить, злодій поруч. Ну, легкою ходою!</p>
 <p>Останні слова Миролюб почув уже за лісом.</p>
 <h4>III. Пан у сірому пальті</h4>
@@ -447,7 +450,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— За чем? Дорогу-то он уже украл.</p>
 <p>Василиск помолчал.</p>
 <p>— За фонарём у ворот. Уж очень он ему понравился.</p>
-<p>Он вложил Миролюбу в руку узелок с горстью полесской земли.</p>
+<p>Василиск вложил Миролюбу в руку узелок с горстью полесской земли.</p>
 <p>— Станет горячим — значит, вор рядом. Ну, лёгкою ходою!</p>
 <p>Последние слова Миролюб услышал уже за лесом.</p>
 <h4>III. Господин в сером пальто</h4>
@@ -599,7 +602,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>“What for? He's already stolen the road.”</p>
 <p>Vasylisk was silent for a moment.</p>
 <p>“For the lantern at the gate. He has taken quite a fancy to it.”</p>
-<p>He put into Myroliub's hand a small bundle with a handful of Polissian earth.</p>
+<p>Vasylisk put into Myroliub's hand a small bundle with a handful of Polissian earth.</p>
 <p>“If it turns hot, the thief is near. Well then, with a light step!”</p>
 <p>Myroliub heard the last words from the far side of the forest.</p>
 <h4>III. The Gentleman in the Grey Coat</h4>
@@ -751,7 +754,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Para quê? A estrada já ele roubou.</p>
 <p>Vasylisk ficou um momento calado.</p>
 <p>— Por causa da lanterna do portão. Gostou mesmo muito dela.</p>
-<p>E pôs na mão de Myroliub uma trouxinha com um punhado de terra da Polésia.</p>
+<p>Vasylisk pôs na mão de Myroliub uma trouxinha com um punhado de terra da Polésia.</p>
 <p>— Se ficar quente, é porque o ladrão está perto. Pois então, com passo leve!</p>
 <p>As últimas palavras, Myroliub já as ouviu do outro lado da floresta.</p>
 <h4>III. O Senhor de Sobretudo Cinzento</h4>
