@@ -269,7 +269,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 </div>
 <h3 id="tales" style="margin-top:56px"><span class="u">Казки про Каліму та її родину</span><span class="r">Сказки о Калиме и её семье</span><span class="e">Tales of Kalima and her family</span><span class="pt">Contos sobre a Kalima e a sua família</span></h3>
 <p><span class="u">Тут живуть казки про верблюдицю Каліму, вівчарку Макса, ворона Лакі, хранителя Полісся Василіска та всіх, хто поруч із ними. Казки для дітей і дорослих — про дружбу, караванні шляхи і верблюжу пошту.</span><span class="r">Здесь живут сказки о верблюдице Калиме, овчарке Максе, вороне Лаки, хранителе Полесья Василиске и всех, кто рядом с ними. Сказки для детей и взрослых — о дружбе, караванных путях и верблюжьей почте.</span><span class="e">This is the home of tales about Kalima the camel, Max the shepherd dog, Lucky the raven, Vasylisk the guardian of Polissia and everyone around them. Stories for children and grown-ups about friendship, caravan routes and the camel post.</span><span class="pt">Aqui vivem os contos sobre a camela Kalima, o pastor-alemão Max, o corvo Lucky, Vasylisk, o guardião da Polésia, e todos os que os rodeiam. Contos para crianças e adultos, sobre a amizade, as rotas de caravanas e o correio de camelo.</span></p>
-<div class="tale-video"><iframe src="https://www.youtube-nocookie.com/embed/t8lFmt3eT2c?cc_load_policy=1" title="Легкою ходою — казка на ніч українською" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="tale-video"><iframe src="https://www.youtube-nocookie.com/embed/fRscYdAg88Q?cc_load_policy=1" title="Легкою ходою — казка на ніч українською" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <p class="tale-video-cap"><span class="u">Мультфільм за казкою «Легкою ходою», 17 хвилин.</span><span class="r">Мультфильм по сказке «Лёгкою ходою», 17 минут, на украинском языке.</span><span class="e">Animated film of the tale “With a Light Step”, 17 minutes, in Ukrainian.</span><span class="pt">Filme de animação do conto «Com Passo Leve», 17 minutos, em ucraniano.</span> <a href="https://www.youtube.com/@kazky.polissia"><span class="u">Більше казок на каналі «Казки Полісся»</span><span class="r">Больше сказок на канале «Казки Полісся»</span><span class="e">More tales on the channel “Казки Полісся”</span><span class="pt">Mais contos no canal «Казки Полісся»</span></a></p>
 <details class="tale" id="tale-lehkoyu-khodoyu">
 <summary><h3><span class="u">Легкою ходою</span><span class="r">Лёгкою ходою</span><span class="e">With a Light Step</span><span class="pt">Com Passo Leve</span></h3><p><span class="u">Казка, яку спершу написали, а потім прожили</span><span class="r">Сказка, которую сначала написали, а потом прожили</span><span class="e">A tale that was first written and then lived</span><span class="pt">Um conto que primeiro foi escrito e depois vivido</span></p><b class="more"><span class="u">Читати казку</span><span class="r">Читать сказку</span><span class="e">Read the tale</span><span class="pt">Ler o conto</span></b><b class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Close</span><span class="pt">Fechar</span></b></summary>
@@ -284,7 +284,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Другим прибіг пес Макс. Обнюхав місце, де вчора була дорога, сів і гавкнув. Один раз. Це означало: «Лакі має рацію».</p>
 <p>А на стовпі сидів кіт. Звали його Блек, бо він був зовсім білий. Блек змалку розумів усе з півслова. Він і зараз уже все зрозумів. Але його ніхто не спитав.</p>
 <p>Третім із лісу вийшов Василіск, хранитель Полісся. Він був тут найголовнішим: при ньому сосни стояли рівніше, а вовки прикидалися зайцями. Василіск присів, помацав землю і знайшов слід. Величезний чобіт. П'ятою вперед.</p>
-<p>— Кепські справи, — сказав він. — Це Бездорожник.</p>
+<p>— Цікава справа, — сказав він. — Це Бездорожник.</p>
 <h4>II. Легкий план</h4>
 <p>— Хто-хто? — спитав Максим, господар воріт. Він щойно прокинувся і тримав кухоль кави.</p>
 <p>— Злодій. Згортає дороги, як килими, і пхає в мішок. А ходить задом наперед, щоб його шукали не там.</p>
@@ -311,23 +311,23 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Вузлик на грудях обпік, як вуглинка. Миролюб опустив очі. Чоботи в пана були взуті п'ятами вперед.</p>
 <p>— Не продається, — сказав Миролюб.</p>
 <p>— Шкода, — зітхнув Бездорожник і свиснув.</p>
-<p>Океан піднявся. Хвиля закрила сонце, потім маяк, потім небо. Миролюб розкинув руки і став перед вогнищем, хоч і розумів, як безглуздо це виглядає.</p>
+<p>Океан піднявся. Хвиля закрила сонце, потім маяк, потім небо. Миролюб розкинув руки і став перед вогнищем, спокійно, ніби все вже склалося.</p>
 <p>І раптом його схопили за руку. Ліворуч, праворуч, з усіх боків. З берега збіглися діти і стали довкола вогнища. Найменша дівчинка насварилася на хвилю пальцем, а потім подивилася на Миролюба і сказала:</p>
 <p>— Tu és Luciano da Paz!</p>
 <p>Ти — Лучано да Пас. Той, хто несе світло миру.</p>
-<p>Вогонь спалахнув сам, до неба. Хвиля зупинилася. Подумала. І вляглася біля їхніх ніг, як собака, що нашкодив.</p>
+<p>Вогонь спалахнув сам, до неба. Хвиля зупинилася. Подумала. І вляглася біля їхніх ніг, як ласкавий пес.</p>
 <p>Коли Миролюб обернувся, пана в сірому вже не було. Лише низка слідів ішла по піску. Просто в море. А отже, насправді — з моря на схід.</p>
 <p>— До Гобі, — зрозумів Миролюб. — Він хоче встигнути туди раніше за мене!</p>
 <h4>IV. Верблюд, який з'їв мапу</h4>
 <p>У пустелі Гобі Миролюб знайшов старого караванника і сказав з порога:</p>
 <p>— Навчіть мене водити каравани. Швидко!</p>
 <p>Старий засміявся так, що з юрти посипався пісок.</p>
-<p>— Швидше всього навчитись падати з верблюда. А караван не ведуть. З ним ідуть. Запам'ятай чотири речі.</p>
+<p>— Найшвидше вчаться верхи. А караван не ведуть. З ним ідуть. Запам'ятай чотири речі.</p>
 <p>У верблюда вчися терпіння. Він не поспішає, тому й приходить.</p>
 <p>У ворона вчися дивитися згори. Тоді побачиш те, чого не видно під носом.</p>
 <p>У пса вчися вірності. Пам'ятай, хто береже твоє місце. Тобі є куди повернутися.</p>
 <p>А в кота вчися свободи. Іди своїм шляхом і завжди повертайся.</p>
-<p>І Миролюб почав учитися. Упав із верблюда сорок один раз. На сорок другий верблюд упав сам, від подиву.</p>
+<p>І Миролюб почав учитися. Прокатився на сорока одному верблюді. А сорок другий сам підставив йому спину.</p>
 <p>Лишалося знайти того самого, для Каліми. Старий показав йому сильних, швидких, красивих. Миролюб розстелив на піску мапу, щоб прикинути шлях додому, і замислився.</p>
 <p>Ззаду захрумтіло.</p>
 <p>Молодий світлий верблюд із нахабними очима дожовував Монголію. Потім з'їв Кавказ, прицмокнув і проковтнув усю Європу разом із Назаре.</p>
@@ -371,7 +371,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Стало так темно, що не видно було навіть темряви.</p>
 <p>— Ось і все, — захихотів Бездорожник. — Тепер туди ніхто не піде!</p>
 <p>— Куди це — туди? — спитав спокійний голос.</p>
-<p>Злодій завмер. Цей голос знав кожен, хто хоч раз замишляв на Поліссі лихе. Кажуть, від погляду Василіска кам'яніє лише зло. Добрій людині від нього нічого не буде, хіба що соромно за двійки.</p>
+<p>Злодій завмер. Цей голос знав кожен, хто хоч раз бував на Поліссі. Кажуть, від погляду Василіска кам'яніє лише зло. Добрій людині від нього нічого не буде, хіба що соромно за двійки.</p>
 <p>— А я на тебе не подивлюся! — крикнув Бездорожник і замружився. — Я хитрий! Я спиною піду!</p>
 <p>І пішов, як звик: задом наперед. Крок, другий, третій. Уперся в щось. Обернувся глянути, що там.</p>
 <p>Там стояв Василіск.</p>
@@ -436,7 +436,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Вторым прибежал пёс Макс. Обнюхал место, где вчера была дорога, сел и гавкнул. Один раз. Это значило: «Лаки прав».</p>
 <p>А на столбе сидел кот. Звали его Блэк, потому что он был совсем белый. Блэк с малых лет понимал всё с полуслова. Он и сейчас уже всё понял. Но его никто не спросил.</p>
 <p>Третьим из леса вышел Василиск, хранитель Полесья. Он был тут самым главным: при нём сосны стояли ровнее, а волки притворялись зайцами. Василиск присел, потрогал землю и нашёл след. Огромный сапог. Пяткой вперёд.</p>
-<p>— Плохо дело, — сказал он. — Это Бездорожник.</p>
+<p>— Любопытное дело, — сказал он. — Это Бездорожник.</p>
 <h4>II. Лёгкий план</h4>
 <p>— Кто-кто? — спросил Максим, хозяин ворот. Он только что проснулся и держал кружку кофе.</p>
 <p>— Вор. Сворачивает дороги, как ковры, и суёт в мешок. А ходит задом наперёд, чтобы его искали не там.</p>
@@ -463,23 +463,23 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Узелок на груди обжёг, как уголь. Миролюб опустил глаза. Сапоги у господина были надеты пятками вперёд.</p>
 <p>— Не продаётся, — сказал Миролюб.</p>
 <p>— Жаль, — вздохнул Бездорожник и свистнул.</p>
-<p>Океан поднялся. Волна закрыла солнце, потом маяк, потом небо. Миролюб раскинул руки и встал перед очагом, хотя понимал, как глупо это выглядит.</p>
+<p>Океан поднялся. Волна закрыла солнце, потом маяк, потом небо. Миролюб раскинул руки и встал перед очагом, спокойно, будто всё уже сложилось.</p>
 <p>И вдруг его схватили за руку. Слева, справа, со всех сторон. С берега сбежались дети и встали вокруг очага. Самая маленькая девочка погрозила волне пальцем, а потом посмотрела на Миролюба и сказала:</p>
 <p>— Tu és Luciano da Paz!</p>
 <p>Ты — Лучано да Пас. Тот, кто несёт свет мира.</p>
-<p>Огонь вспыхнул сам, до неба. Волна остановилась. Подумала. И улеглась у их ног, как виноватая собака.</p>
+<p>Огонь вспыхнул сам, до неба. Волна остановилась. Подумала. И улеглась у их ног, как ласковый пёс.</p>
 <p>Когда Миролюб обернулся, господина в сером уже не было. Только цепочка следов уходила по песку. Прямо в море. А значит, на самом деле — из моря на восток.</p>
 <p>— В Гоби, — понял Миролюб. — Он хочет успеть туда раньше меня!</p>
 <h4>IV. Верблюд, который съел карту</h4>
 <p>В пустыне Гоби Миролюб нашёл старого караванщика и сказал с порога:</p>
 <p>— Научите меня водить караваны. Быстро!</p>
 <p>Старик засмеялся так, что с юрты посыпался песок.</p>
-<p>— Быстрее всего научиться падать с верблюда. А караван не ведут. С ним идут. Запомни четыре вещи.</p>
+<p>— Быстрее всего учатся верхом. А караван не ведут. С ним идут. Запомни четыре вещи.</p>
 <p>У верблюда учись терпению. Он не спешит, потому и приходит.</p>
 <p>У ворона учись смотреть сверху. Тогда увидишь то, чего не видно под носом.</p>
 <p>У пса учись верности. Помни, кто хранит твоё место. Тебе есть куда вернуться.</p>
 <p>А у кота учись свободе. Иди своим путём и всегда возвращайся.</p>
-<p>И Миролюб начал учиться. Упал с верблюда сорок один раз. На сорок второй верблюд упал сам, от удивления.</p>
+<p>И Миролюб начал учиться. Прокатился на сорока одном верблюде. А сорок второй сам подставил ему спину.</p>
 <p>Оставалось найти того самого, для Калимы. Старик показал ему сильных, быстрых, красивых. Миролюб расстелил на песке карту, чтобы прикинуть путь домой, и задумался.</p>
 <p>Сзади захрустело.</p>
 <p>Молодой светлый верблюд с нахальными глазами дожёвывал Монголию. Потом съел Кавказ, причмокнул и проглотил всю Европу вместе с Назаре.</p>
@@ -523,7 +523,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Стало так темно, что не видно было даже темноты.</p>
 <p>— Вот и всё, — хихикнул Бездорожник. — Теперь туда никто не пойдёт!</p>
 <p>— Куда это — туда? — спросил спокойный голос.</p>
-<p>Вор замер. Этот голос знал каждый, кто хоть раз замышлял на Полесье недоброе. Говорят, от взгляда Василиска каменеет только зло. Доброму человеку от него ничего не будет, разве что стыдно за двойки.</p>
+<p>Вор замер. Этот голос знал каждый, кто хоть раз бывал на Полесье. Говорят, от взгляда Василиска каменеет только зло. Доброму человеку от него ничего не будет, разве что стыдно за двойки.</p>
 <p>— А я на тебя не посмотрю! — крикнул Бездорожник и зажмурился. — Я хитрый! Я спиной уйду!</p>
 <p>И пошёл, как привык: задом наперёд. Шаг, другой, третий. Упёрся во что-то. Обернулся глянуть, что там.</p>
 <p>Там стоял Василиск.</p>
@@ -588,7 +588,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Second came Max the dog. He sniffed the spot where the road had been yesterday, sat down and barked. Once. That meant: “Lucky is right.”</p>
 <p>And on a post sat a cat. His name was Black, because he was white all over. Ever since he was little, Black had understood everything before you could finish saying it. He had already understood everything now, too. But nobody asked him.</p>
 <p>Third, out of the forest, came Vasylisk, the guardian of Polissia. He was the one in charge here: around him the pines stood up straighter and the wolves pretended to be hares. Vasylisk crouched, touched the ground and found a footprint. An enormous boot. Heel first.</p>
-<p>“This is bad,” he said. “It's the Unroader.”</p>
+<p>“How curious,” he said. “It's the Unroader.”</p>
 <h4>II. An Easy Plan</h4>
 <p>“The who?” asked Maksym, the keeper of the gate. He had only just woken up and was holding a mug of coffee.</p>
 <p>“A thief. He rolls up roads like carpets and stuffs them in a sack. And he walks backwards, so that people look for him in the wrong place.”</p>
@@ -615,23 +615,23 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>The bundle on his chest burned like a hot coal. Myroliub looked down. The gentleman was wearing his boots heels first.</p>
 <p>“Not for sale,” said Myroliub.</p>
 <p>“Pity,” sighed the Unroader, and whistled.</p>
-<p>The ocean rose. The wave hid the sun, then the lighthouse, then the sky. Myroliub spread his arms and stood in front of the hearth, though he knew how silly it looked.</p>
+<p>The ocean rose. The wave hid the sun, then the lighthouse, then the sky. Myroliub spread his arms and stood in front of the hearth, calmly, as if everything had already worked out.</p>
 <p>And suddenly someone grabbed his hand. On the left, on the right, from every side. Children had come running from the beach and stood around the hearth. The smallest girl wagged her finger at the wave, then looked at Myroliub and said:</p>
 <p>“Tu és Luciano da Paz!”</p>
 <p>You are Luciano da Paz. The one who carries the light of peace.</p>
-<p>The fire blazed up by itself, right to the sky. The wave stopped. It thought for a bit. And it lay down at their feet like a guilty dog.</p>
+<p>The fire blazed up by itself, right to the sky. The wave stopped. It thought for a bit. And it lay down at their feet like an affectionate dog.</p>
 <p>When Myroliub turned round, the gentleman in grey was gone. Only a line of footprints led across the sand. Straight into the sea. Which meant that really they led out of the sea and off to the east.</p>
 <p>“To the Gobi,” Myroliub realised. “He wants to get there before me!”</p>
 <h4>IV. The Camel Who Ate the Map</h4>
 <p>In the Gobi desert Myroliub found an old caravan man and said from the doorway:</p>
 <p>“Teach me to lead caravans. Quickly!”</p>
 <p>The old man laughed so hard that sand came showering off the yurt.</p>
-<p>“The quickest thing to learn is falling off the camel. And a caravan is not led. You walk with it. Remember four things.</p>
+<p>“The quickest way to learn is in the saddle. And a caravan is not led. You walk with it. Remember four things.</p>
 <p>From the camel, learn patience. He does not hurry, and that is why he arrives.</p>
 <p>From the raven, learn to look from above. Then you will see what you miss under your own nose.</p>
 <p>From the dog, learn loyalty. Remember who is keeping your place. You have somewhere to return to.</p>
 <p>And from the cat, learn freedom. Go your own way, and always come back.”</p>
-<p>And Myroliub began to learn. He fell off a camel forty-one times. The forty-second time the camel fell over by itself, out of surprise.</p>
+<p>And Myroliub began to learn. He rode forty-one camels. And the forty-second offered him its back all by itself.</p>
 <p>All that was left was to find the right one for Kalima. The old man showed him strong ones, fast ones, handsome ones. Myroliub spread his map on the sand to work out the way home, and fell to thinking.</p>
 <p>Behind him something crunched.</p>
 <p>A young pale camel with cheeky eyes was finishing off Mongolia. Then he ate the Caucasus, smacked his lips and swallowed the whole of Europe, Nazaré included.</p>
@@ -675,7 +675,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>It grew so dark that you couldn't even see the dark.</p>
 <p>“That's that,” giggled the Unroader. “Now no one will go there!”</p>
 <p>“Go where?” asked a calm voice.</p>
-<p>The thief froze. Everyone who had ever plotted mischief in Polissia knew that voice. They say that only evil turns to stone under Vasylisk's gaze. A kind person has nothing to fear from it, except perhaps feeling ashamed of bad marks at school.</p>
+<p>The thief froze. Everyone who had ever been to Polissia knew that voice. They say that only evil turns to stone under Vasylisk's gaze. A kind person has nothing to fear from it, except perhaps feeling ashamed of bad marks at school.</p>
 <p>“Well, I won't look at you!” shouted the Unroader, and squeezed his eyes shut. “I'm clever! I'll leave backwards!”</p>
 <p>And off he went, just as he always did: backwards. One step, two, three. He bumped into something. He turned to see what it was.</p>
 <p>It was Vasylisk.</p>
@@ -740,7 +740,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>O segundo a chegar, a correr, foi o cão Max. Farejou o sítio onde ainda ontem estava a estrada, sentou-se e ladrou. Uma vez. Queria dizer: «O Lucky tem razão.»</p>
 <p>E em cima de um poste estava sentado um gato. Chamava-se Black, porque era todo branco. Desde pequeno, o Black percebia tudo a meia palavra. Também agora já tinha percebido tudo. Mas ninguém lhe perguntou.</p>
 <p>O terceiro a sair da floresta foi Vasylisk, o guardião da Polésia. Era ele quem mandava ali: na sua presença os pinheiros endireitavam-se e os lobos fingiam ser lebres. Vasylisk agachou-se, tocou na terra e encontrou uma pegada. Uma bota enorme. Com o calcanhar para a frente.</p>
-<p>— Isto está mau — disse ele. — É o Desestradeiro.</p>
+<p>— Que coisa curiosa — disse ele. — É o Desestradeiro.</p>
 <h4>II. Um Plano Fácil</h4>
 <p>— Quem? — perguntou Maksym, o dono do portão. Tinha acabado de acordar e segurava uma caneca de café.</p>
 <p>— Um ladrão. Enrola as estradas como tapetes e mete-as num saco. E anda às arrecuas, para que o procurem no sítio errado.</p>
@@ -767,23 +767,23 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>A trouxinha queimou-lhe o peito como uma brasa. Myroliub baixou os olhos. O senhor trazia as botas calçadas com os calcanhares para a frente.</p>
 <p>— Não está à venda — disse Myroliub.</p>
 <p>— Que lástima — suspirou o Desestradeiro, e assobiou.</p>
-<p>O oceano ergueu-se. A onda tapou o sol, depois o farol, depois o céu. Myroliub abriu os braços e pôs-se diante da lareira, embora soubesse que figura ridícula fazia.</p>
+<p>O oceano ergueu-se. A onda tapou o sol, depois o farol, depois o céu. Myroliub abriu os braços e pôs-se diante da lareira, tranquilo, como se tudo já tivesse corrido bem.</p>
 <p>E de repente agarraram-lhe a mão. À esquerda, à direita, de todos os lados. As crianças tinham vindo a correr da praia e puseram-se à volta da lareira. A menina mais pequena ralhou à onda com o dedo, depois olhou para Myroliub e disse:</p>
 <p>— Tu és Luciano da Paz!</p>
 <p>Luciano da Paz. Aquele que traz a luz da paz.</p>
-<p>O fogo acendeu-se sozinho, até ao céu. A onda parou. Pensou um bocado. E deitou-se aos pés deles, como um cão que fez asneira.</p>
+<p>O fogo acendeu-se sozinho, até ao céu. A onda parou. Pensou um bocado. E deitou-se aos pés deles, como um cão meigo.</p>
 <p>Quando Myroliub se voltou, o senhor de cinzento já lá não estava. Só um rasto de pegadas seguia pela areia. Direito ao mar. Ou seja, na verdade, do mar para oriente.</p>
 <p>— Para o Gobi — percebeu Myroliub. — Ele quer lá chegar antes de mim!</p>
 <h4>IV. O Camelo Que Comeu o Mapa</h4>
 <p>No deserto de Gobi, Myroliub encontrou um velho caravaneiro e disse logo à entrada:</p>
 <p>— Ensine-me a conduzir caravanas. Depressa!</p>
 <p>O velho riu-se tanto que caiu areia da iurta.</p>
-<p>— O que se aprende mais depressa é a cair do camelo. E uma caravana não se conduz. Caminha-se com ela. Lembra-te de quatro coisas.</p>
+<p>— Montado é que se aprende mais depressa. E uma caravana não se conduz. Caminha-se com ela. Lembra-te de quatro coisas.</p>
 <p>Com o camelo, aprende a paciência. Não se apressa, e por isso chega.</p>
 <p>Com o corvo, aprende a ver de cima. Então verás aquilo que te escapa debaixo do nariz.</p>
 <p>Com o cão, aprende a lealdade. Lembra-te de quem guarda o teu lugar. Tens para onde voltar.</p>
 <p>E com o gato, aprende a liberdade. Segue o teu próprio caminho e volta sempre.</p>
-<p>E Myroliub começou a aprender. Caiu do camelo quarenta e uma vezes. À quadragésima segunda caiu o próprio camelo, de espanto.</p>
+<p>E Myroliub começou a aprender. Andou em quarenta e um camelos. E o quadragésimo segundo ofereceu-lhe ele próprio o dorso.</p>
 <p>Faltava encontrar o tal, para Kalima. O velho mostrou-lhe camelos fortes, velozes, bonitos. Myroliub estendeu o mapa na areia, para calcular o caminho para casa, e ficou a pensar.</p>
 <p>Atrás dele, alguma coisa estalou.</p>
 <p>Um jovem camelo claro, de olhos atrevidos, acabava de mastigar a Mongólia. Depois comeu o Cáucaso, lambeu os beiços e engoliu a Europa inteira, Nazaré incluída.</p>
@@ -827,7 +827,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Ficou tão escuro que nem a escuridão se via.</p>
 <p>— Pronto, acabou-se — riu-se o Desestradeiro. — Agora já ninguém vai para lá!</p>
 <p>— Para lá, para onde? — perguntou uma voz tranquila.</p>
-<p>O ladrão ficou imóvel. Aquela voz conhecia-a quem alguma vez tivesse planeado uma maldade na Polésia. Dizem que, sob o olhar de Vasylisk, só o mal se torna pedra. A uma pessoa boa não acontece nada, quando muito fica com vergonha das más notas.</p>
+<p>O ladrão ficou imóvel. Aquela voz conhecia-a quem alguma vez tivesse estado na Polésia. Dizem que, sob o olhar de Vasylisk, só o mal se torna pedra. A uma pessoa boa não acontece nada, quando muito fica com vergonha das más notas.</p>
 <p>— Mas eu não vou olhar para ti! — gritou o Desestradeiro, e fechou os olhos com força. — Sou esperto! Vou-me embora de costas!</p>
 <p>E lá foi, como de costume: às arrecuas. Um passo, outro, e outro. Bateu em alguma coisa. Voltou-se para ver o que era.</p>
 <p>Era Vasylisk.</p>
