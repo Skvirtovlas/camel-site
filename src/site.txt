@@ -206,7 +206,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <summary><h3><span class="u">Собака гавкає, караван іде: про місце спостерігача</span><span class="r">Собака лает, караван идёт: о месте наблюдателя</span><span class="e">The Dog Barks, the Caravan Moves On: Where the Observer Stands</span><span class="pt">O cão ladra e a caravana passa: o lugar do observador</span></h3><p><span class="u">Філософське есе про верблюда, собаку, караван і один нюанс. Грудень 2026</span><span class="r">Философское эссе о верблюде, собаке, караване и одном нюансе. Декабрь 2026</span><span class="e">A philosophical essay about a camel, a dog, a caravan and one nuance. December 2026</span><span class="pt">Ensaio filosófico sobre um camelo, um cão, uma caravana e uma nuance. Dezembro de 2026</span></p><b><span class="more"><span class="u">Читати статтю</span><span class="r">Читать статью</span><span class="e">Read the article</span><span class="pt">Ler o artigo</span></span><span class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Collapse</span><span class="pt">Recolher</span></span></b></summary>
 <div class="txt">
 <div class="u" lang="uk">
-<p>Сенс події залежить від місця, яке в ній займає спостерігач, і це місце частково можна обирати. Стаття показує це на приказці «Собака гавкає, караван іде» та на анекдоті з примовкою «є нюанс». Собак тут троє: чужий, який заважає, свій, який охороняє, і погонич, який підганяє. У центрі міркування стоїть верблюд, а матеріал узято з життя проєкту «Верблюдівництво України».</p>
+<p>Сенс події залежить від місця, яке в ній займає спостерігач, і це місце частково можна обирати. Стаття показує це на приказці «Собака гавкає, караван іде». Собак тут троє: чужий, який заважає, свій, який охороняє, і погонич, який підганяє. У центрі міркування стоїть верблюд, а матеріал узято з життя проєкту «Верблюдівництво України».</p>
 <p class="note">Філософське есе у формі наукової статті. Власних експериментів у ньому немає, чужі дослідження названо у списку літератури.</p>
 <h4>1. Одна приказка, три каравани</h4>
 <p>Приказку «Собака гавкає, караван іде» зазвичай розуміють як пораду не слухати порожню критику. Схожі вислови є в багатьох мовах. У турецькій вона навіть римується: <i lang="tr">it ürür, kervan yürür</i>.</p>
@@ -225,11 +225,11 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Звідси поділ праці: собака задає темп, верблюд узгоджує його з вантажем, а дорогу обирає людина. Добрий погонич гавкає рівно стільки, щоб верблюд згадав, куди йшов. Щоправда, кожен розуміє справу по-своєму: собака певен, що веде караван, а верблюд певен, що вигулює собаку.</p>
 <p class="quote">Всупереч гавкоту, завдяки гавкоту, за гавкотом: караван один, а причин іти три.</p>
 <h4>4. Але є нюанс</h4>
-<p>Однаковий опис не означає однакового становища. Найкраще це доводить народний мисленнєвий експеримент, тут у пристойній редакції.</p>
-<p class="quote">Одна людина засунула палець у рот іншій. І в тієї палець у роті, і в другої палець у роті. Але є нюанс.</p>
-<p>Фраза «палець у роті» правдива для обох. Проте одна може вкусити, а друга може лишитися без пальця. Опис спільний, а можливості й ризики різні. Нагель показував, що зовнішній опис не передає, як воно, бути всередині чужого досвіду [3]. Анекдот каже про те саме коротше. Назвімо це <b>принципом нюансу</b>:</p>
+<p>Однаковий опис не означає однакового становища. Найпростіше побачити це на верблюді.</p>
+<p class="quote">Двоє кажуть: «Я цілий день у дорозі з верблюдом». Обоє не брешуть. Але є нюанс: один веде його за повід, а другий сидить між горбами.</p>
+<p>Слова спільні, а втома, краєвид і ризики різні. Нагель показував, що зовнішній опис не передає, як воно, бути всередині чужого досвіду [3]. Назвімо це <b>принципом нюансу</b>:</p>
 <p class="quote">Двоє учасників можуть описувати подію одними словами і при цьому перебувати в різних подіях.</p>
-<p>Принцип перевіряється й на верблюді. Двоє кажуть: «Я цілий день іду з верблюдом». Обоє не брешуть, але є нюанс: один веде його за повід, а другий сидить між горбами.</p>
+<p>Звідси практичне правило. Коли хтось каже «ми з вами в однаковому становищі», варто уточнити, хто веде, а хто їде.</p>
 <h4>5. Бачити таким, яким стане</h4>
 <p>Погляд змінює результат тоді, коли змінює вчинок. Між «я так бачу» і «так стало» завжди стоїть дія.</p>
 <p>Вільям і Дороті Томас у 1928 році сформулювали це так: ситуація, яку люди вважають реальною, реальна за своїми наслідками [4]. Мертон у 1948 році описав пророцтво, що само себе здійснює: очікування запускає поведінку, яка його й підтверджує [5]. Крам, Саловей і Ачор показали схоже на ставленні до стресу: короткі відеоролики змінювали погляд людей на нього [6].</p>
@@ -255,7 +255,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p class="quote">Собака гавкає, караван іде. Бо собака свій.</p>
 </div>
 <div class="r" lang="ru">
-<p>Смысл события зависит от места, которое в нём занимает наблюдатель, и это место отчасти можно выбирать. Статья показывает это на поговорке «Собака лает, караван идёт» и на анекдоте с присказкой «есть нюанс». Собак здесь три: чужая, которая мешает, своя, которая охраняет, и погонщик, который подгоняет. В центре рассуждения стоит верблюд, а материал взят из жизни проекта «Верблюдоводство Украины».</p>
+<p>Смысл события зависит от места, которое в нём занимает наблюдатель, и это место отчасти можно выбирать. Статья показывает это на поговорке «Собака лает, караван идёт». Собак здесь три: чужая, которая мешает, своя, которая охраняет, и погонщик, который подгоняет. В центре рассуждения стоит верблюд, а материал взят из жизни проекта «Верблюдоводство Украины».</p>
 <p class="note">Философское эссе в форме научной статьи. Собственных экспериментов в нём нет, чужие исследования названы в списке литературы.</p>
 <h4>1. Одна поговорка, три каравана</h4>
 <p>Поговорку «Собака лает, караван идёт» обычно понимают как совет не слушать пустую критику. Похожие выражения есть во многих языках. В турецком она даже рифмуется: <i lang="tr">it ürür, kervan yürür</i>.</p>
@@ -274,11 +274,11 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Отсюда разделение труда: собака задаёт темп, верблюд соразмеряет его с грузом, а дорогу выбирает человек. Хороший погонщик лает ровно столько, чтобы верблюд вспомнил, куда шёл. Правда, каждый понимает дело по-своему: собака уверена, что ведёт караван, а верблюд уверен, что выгуливает собаку.</p>
 <p class="quote">Вопреки лаю, благодаря лаю, по лаю: караван один, а причин идти три.</p>
 <h4>4. Но есть нюанс</h4>
-<p>Одинаковое описание не означает одинакового положения. Лучше всего это доказывает народный мысленный эксперимент, здесь в приличной редакции.</p>
-<p class="quote">Один человек засунул палец в рот другому. И у того палец во рту, и у другого палец во рту. Но есть нюанс.</p>
-<p>Фраза «палец во рту» верна для обоих. Однако один может укусить, а другой может остаться без пальца. Описание общее, а возможности и риски разные. Нагель показывал, что внешнее описание не передаёт, каково это, быть внутри чужого опыта [3]. Анекдот говорит о том же короче. Назовём это <b>принципом нюанса</b>:</p>
+<p>Одинаковое описание не означает одинакового положения. Проще всего увидеть это на верблюде.</p>
+<p class="quote">Двое говорят: «Я весь день в пути с верблюдом». Оба не лгут. Но есть нюанс: один ведёт его под уздцы, а другой сидит между горбами.</p>
+<p>Слова общие, а усталость, обзор и риски разные. Нагель показывал, что внешнее описание не передаёт, каково это, быть внутри чужого опыта [3]. Назовём это <b>принципом нюанса</b>:</p>
 <p class="quote">Два участника могут описывать событие одними словами и при этом находиться в разных событиях.</p>
-<p>Принцип проверяется и на верблюде. Двое говорят: «Я весь день иду с верблюдом». Оба не лгут, но есть нюанс: один ведёт его под уздцы, а другой сидит между горбами.</p>
+<p>Отсюда практическое правило. Когда кто-то говорит «мы с вами в одинаковом положении», стоит уточнить, кто ведёт, а кто едет.</p>
 <h4>5. Видеть таким, каким станет</h4>
 <p>Взгляд меняет исход тогда, когда меняет поступок. Между «я так вижу» и «так стало» всегда стоит действие.</p>
 <p>Уильям и Дороти Томас в 1928 году сформулировали это так: ситуация, которую люди считают реальной, реальна по своим последствиям [4]. Мертон в 1948 году описал самоисполняющееся пророчество: ожидание запускает поведение, которое его и подтверждает [5]. Крам, Саловей и Ачор показали похожее на отношении к стрессу: короткие видеоролики меняли взгляд людей на него [6].</p>
@@ -304,7 +304,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p class="quote">Собака лает, караван идёт. Потому что собака своя.</p>
 </div>
 <div class="e" lang="en">
-<p>What an event means depends on where the observer stands in it, and that place is partly ours to choose. This article shows it through the proverb “The dogs bark, but the caravan moves on” and a folk joke whose punchline is “but there is a nuance”. There are three dogs here: a stranger that gets in the way, our own that guards, and a drover that urges us on. At the centre stands the camel, and the material comes from the life of the Camel Farming Ukraine project.</p>
+<p>What an event means depends on where the observer stands in it, and that place is partly ours to choose. This article shows it through the proverb “The dogs bark, but the caravan moves on”. There are three dogs here: a stranger that gets in the way, our own that guards, and a drover that urges us on. At the centre stands the camel, and the material comes from the life of the Camel Farming Ukraine project.</p>
 <p class="note">A philosophical essay in the form of a research article. It contains no experiments of its own; the studies it relies on are listed at the end.</p>
 <h4>1. One proverb, three caravans</h4>
 <p>The proverb is usually taken as advice to ignore empty criticism. Similar sayings exist in many languages. In Turkish it even rhymes: <i lang="tr">it ürür, kervan yürür</i>.</p>
@@ -323,11 +323,11 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Hence a division of labour: the dog sets the pace, the camel matches it to the load, and the human chooses the road. A good drover barks just enough for the camel to remember where it was going. Each sees the matter its own way, of course: the dog is sure it is leading the caravan, and the camel is sure it is walking the dog.</p>
 <p class="quote">In spite of the bark, thanks to the bark, at the call of the bark: one caravan, three reasons to move.</p>
 <h4>4. But there is a nuance</h4>
-<p>The same description does not mean the same position. A folk thought experiment proves it best, given here in its polite version.</p>
-<p class="quote">One man put his finger in another man's mouth. The first has a finger in the mouth, and the second has a finger in the mouth. But there is a nuance.</p>
-<p>“A finger in the mouth” is true of both. Yet one of them can bite, and the other can lose a finger. The description is shared; the options and the risks are not. Nagel showed that an outside description does not convey what it is like to be inside someone else's experience [3]. The joke says it faster. Let us call it the <b>principle of nuance</b>:</p>
+<p>The same description does not mean the same position. The camel is the simplest way to see it.</p>
+<p class="quote">Two people say, “I have been on the road with a camel all day.” Neither is lying. But there is a nuance: one is leading it by the rein, and the other is sitting between the humps.</p>
+<p>The words are shared; the tiredness, the view and the risks are not. Nagel showed that an outside description does not convey what it is like to be inside someone else's experience [3]. Let us call it the <b>principle of nuance</b>:</p>
 <p class="quote">Two participants can describe an event in the same words and still be in different events.</p>
-<p>The principle holds for camels too. Two people say, “I have been travelling with a camel all day.” Neither is lying, but there is a nuance: one is leading it by the rein, and the other is sitting between the humps.</p>
+<p>Hence a practical rule. When someone says “we are in the same position”, it is worth asking who is leading and who is riding.</p>
 <h4>5. Seeing it as it will become</h4>
 <p>A way of seeing changes the outcome when it changes what we do. Between “this is how I see it” and “this is how it turned out” there is always an action.</p>
 <p>In 1928 William and Dorothy Thomas put it this way: a situation people take to be real is real in its consequences [4]. In 1948 Merton described the self-fulfilling prophecy, an expectation that triggers the very behaviour that confirms it [5]. Crum, Salovey and Achor found something similar with stress: short films changed how people saw it [6].</p>
@@ -353,7 +353,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p class="quote">The dog barks, and the caravan moves on. Because the dog is one of our own.</p>
 </div>
 <div class="pt" lang="pt">
-<p>O sentido de um acontecimento depende do lugar que o observador nele ocupa, e esse lugar pode, em parte, ser escolhido. O artigo mostra-o através do provérbio «Os cães ladram e a caravana passa» e de uma anedota popular que termina com «mas há uma nuance». Há aqui três cães: o alheio, que atrapalha, o nosso, que guarda, e o condutor, que apressa. No centro está o camelo, e o material vem da vida do projeto Criação de Camelos da Ucrânia.</p>
+<p>O sentido de um acontecimento depende do lugar que o observador nele ocupa, e esse lugar pode, em parte, ser escolhido. O artigo mostra-o através do provérbio «Os cães ladram e a caravana passa». Há aqui três cães: o alheio, que atrapalha, o nosso, que guarda, e o condutor, que apressa. No centro está o camelo, e o material vem da vida do projeto Criação de Camelos da Ucrânia.</p>
 <p class="note">Ensaio filosófico em forma de artigo científico. Não contém experiências próprias; os estudos citados constam da bibliografia.</p>
 <h4>1. Um provérbio, três caravanas</h4>
 <p>O provérbio costuma ser entendido como um conselho para ignorar críticas vazias. Há expressões semelhantes em muitas línguas. Em turco até rima: <i lang="tr">it ürür, kervan yürür</i>.</p>
@@ -372,11 +372,11 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>Daí a divisão do trabalho: o cão marca o ritmo, o camelo ajusta-o à carga e o ser humano escolhe o caminho. Um bom condutor ladra apenas o suficiente para o camelo se lembrar para onde ia. Cada um, é certo, vê o assunto à sua maneira: o cão está convencido de que conduz a caravana, e o camelo está convencido de que passeia o cão.</p>
 <p class="quote">Apesar do latido, graças ao latido, ao chamamento do latido: uma só caravana, três razões para avançar.</p>
 <h4>4. Mas há uma nuance</h4>
-<p>A mesma descrição não significa a mesma posição. Quem melhor o prova é uma experiência mental popular, aqui em versão educada.</p>
-<p class="quote">Um homem pôs o dedo na boca de outro. Um tem um dedo na boca, e o outro também tem um dedo na boca. Mas há uma nuance.</p>
-<p>«Um dedo na boca» é verdade para os dois. No entanto, um pode morder e o outro pode ficar sem dedo. A descrição é comum; as possibilidades e os riscos não. Nagel mostrou que uma descrição exterior não transmite como é estar dentro da experiência de outro [3]. A anedota diz o mesmo mais depressa. Chamemos-lhe <b>princípio da nuance</b>:</p>
+<p>A mesma descrição não significa a mesma posição. O camelo é a forma mais simples de o ver.</p>
+<p class="quote">Duas pessoas dizem: «Ando o dia todo na estrada com um camelo.» Nenhuma mente. Mas há uma nuance: uma leva-o pela rédea e a outra vai sentada entre as bossas.</p>
+<p>As palavras são comuns; o cansaço, a vista e os riscos não. Nagel mostrou que uma descrição exterior não transmite como é estar dentro da experiência de outro [3]. Chamemos-lhe <b>princípio da nuance</b>:</p>
 <p class="quote">Dois participantes podem descrever um acontecimento com as mesmas palavras e, ainda assim, estar em acontecimentos diferentes.</p>
-<p>O princípio também se verifica com o camelo. Duas pessoas dizem: «Ando o dia todo com um camelo.» Nenhuma mente, mas há uma nuance: uma leva-o pela rédea e a outra vai sentada entre as bossas.</p>
+<p>Daqui resulta uma regra prática. Quando alguém diz «estamos na mesma posição», convém perguntar quem conduz e quem vai montado.</p>
 <h4>5. Ver como virá a ser</h4>
 <p>O olhar muda o resultado quando muda a ação. Entre «é assim que vejo» e «foi assim que ficou» há sempre um ato.</p>
 <p>Em 1928, William e Dorothy Thomas formularam-no assim: uma situação que as pessoas consideram real é real nas suas consequências [4]. Em 1948, Merton descreveu a profecia autorrealizável: a expectativa desencadeia o comportamento que a confirma [5]. Crum, Salovey e Achor observaram algo semelhante com o stress: vídeos curtos mudaram a forma como as pessoas o viam [6].</p>
