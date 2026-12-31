@@ -8,7 +8,8 @@ import {Ownable2Step} from "@openzeppelin/contracts@5.1.0/access/Ownable2Step.so
 
 /// @title LAKALIMAX
 /// @notice Every issue is tied to a real event in the life of Kalima the camel.
-/// The total can never exceed the cap set at launch.
+/// The total can never exceed the cap set at launch. Nobody, including the owner, can change it.
+/// The project page (description, picture, links) can be updated by the owner; every change is logged.
 contract Lakalimax is ERC20Capped, Ownable2Step {
     struct Issue {
         uint64 timestamp;
@@ -18,15 +19,32 @@ contract Lakalimax is ERC20Capped, Ownable2Step {
     }
 
     Issue[] private _issues;
+    string private _contractURI;
 
     event Issued(uint256 indexed number, address indexed to, uint256 amount, bytes32 recordHash, string recordURI);
+    event ContractURIUpdated();
+    event ProjectPageUpdated(string uri);
 
     /// @param maxCoins maximum number of whole coins that can ever exist
-    constructor(string memory name_, string memory symbol_, uint256 maxCoins)
+    constructor(string memory name_, string memory symbol_, uint256 maxCoins, string memory uri_)
         ERC20(name_, symbol_)
         ERC20Capped(maxCoins * 1e18)
         Ownable(msg.sender)
-    {}
+    {
+        _contractURI = uri_;
+    }
+
+    /// @notice Description, picture and links of the coin (ERC-7572).
+    function contractURI() external view returns (string memory) {
+        return _contractURI;
+    }
+
+    /// @notice Update the description, picture and links. Does not touch the cap, balances or past issues.
+    function setContractURI(string calldata uri_) external onlyOwner {
+        _contractURI = uri_;
+        emit ContractURIUpdated();
+        emit ProjectPageUpdated(uri_);
+    }
 
     /// @notice Issue whole coins for one recorded event.
     function issue(address to, uint256 coins, bytes32 recordHash, string calldata recordURI) external onlyOwner {
