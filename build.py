@@ -68,5 +68,5 @@ for i, (k, v) in enumerate(L.items()):
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(s)
 today = datetime.date.today().isoformat()
 x = '\n'.join(f'    <xhtml:link rel="alternate" hreflang="{k}" href="{BASE}{v["path"]}"/>' for k, v in L.items()) + f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE}/"/>'
-open('sitemap.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + ''.join(f'  <url><loc>{BASE}{v["path"]}</loc><lastmod>{today}</lastmod>\n{x}\n  </url>\n' for v in L.values()) + f'  <url><loc>{BASE}/manifest/</loc><lastmod>2026-12-31</lastmod></url>\n' + '</urlset>\n')
+open('sitemap.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + ''.join(f'  <url><loc>{BASE}{v["path"]}</loc><lastmod>{today}</lastmod>\n{x}\n  </url>\n' for v in L.values()) + f'  <url><loc>{BASE}/manifest/</loc><lastmod>2026-12-31</lastmod></url>\n' + f'  <url><loc>{BASE}/podlinnost/</loc><lastmod>2026-12-31</lastmod></url>\n' + '</urlset>\n')
 print('ok')
